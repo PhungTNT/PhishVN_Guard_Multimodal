@@ -1,102 +1,108 @@
-# PhishVN Guard — Hệ thống phát hiện website lừa đảo đa phương thức
+# PhishVN Guard — Multimodal Phishing Website Detection System
 
-> **Trạng thái**: Bản bàn giao tích hợp hoàn chỉnh (236/236 bài kiểm thử PASS).
-> **Detector hiện tại**: `m4-multimodal-1.0.0` — Đã tích hợp đầy đủ pipeline mô hình học máy và học sâu thật (LightGBM, PhoBERT, Phishpedia, Stacking OOF meta-learner) với cơ chế heuristic fallback tự động.
-> **Hiệu năng độc lập (E5/E6/E7)**: F1 = 0.8353 | PR-AUC = 0.9600 | ROC-AUC = 0.9570 | Evasion Recall = 100% | Độ trễ trung bình: 2.29 ms.
+> **Status**: Complete Integration Handover (236/236 Tests PASS).
+>
+> **Current Detector**: `m4-multimodal-1.0.0` — Fully integrated with real machine learning and deep learning model pipelines (LightGBM, PhoBERT, Phishpedia, and Stacking OOF Meta-Learner), featuring an automatic heuristic fallback mechanism.
+>
+> **Independent Performance (E5/E6/E7)**: F1 = 0.8353 | PR-AUC = 0.9600 | ROC-AUC = 0.9570 | Evasion Recall = 100% | Average Latency: 2.29 ms.
 
 ---
 
-## Kiến trúc tổng quan
+## Overall Architecture
 
-```
+```text
 models/
-  trained_pipeline.py  # MultimodalPipeline (m4-multimodal-1.0.0) tích hợp 3 nhánh + Stacking
-  branch_lightgbm.py   # LightGBM URL Feature Extractor & Booster (100 cây quyết định)
-  branch_phishpedia.py # Phishpedia Logo Matcher (128D visual embeddings + 18 logo ngân hàng VN)
+  trained_pipeline.py  # MultimodalPipeline (m4-multimodal-1.0.0) integrating 3 branches + Stacking
+  branch_lightgbm.py   # LightGBM URL Feature Extractor & Booster (100 decision trees)
+  branch_phishpedia.py # Phishpedia Logo Matcher (128D visual embeddings + 18 Vietnamese banking logos)
   branch_phobert.py    # PhoBERT Vietnamese Context Classifier (offline tokenizer + weights)
-  weights/             # File weights thật, schema, KB vectors, SHA-256 manifest
-  detector.py          # PhishingDetector heuristic fallback
-  data_loader.py       # PhishVNLoader: chuẩn hoá dataset 4.754 mẫu
-  dataset_splitter.py  # DatasetSplitter: chia train/val/test GroupKFold chống rò rỉ eTLD+1
+  weights/             # Real model weights, schemas, KB vectors, SHA-256 manifest
+  detector.py          # PhishingDetector with heuristic fallback
+  data_loader.py       # PhishVNLoader: normalizes a dataset of 4,754 samples
+  dataset_splitter.py  # DatasetSplitter: GroupKFold train/validation/test splitting to prevent eTLD+1 leakage
 api/
   main.py              # FastAPI server (POST /v1/analyze, POST /v1/public/analyze, GET /health)
 sandbox/
-  provider.py          # CachedInfrastructureProvider tra cứu RDAP/DNS/TLS an toàn ngoại tuyến
+  provider.py          # CachedInfrastructureProvider for safe offline RDAP/DNS/TLS lookups
 notebooks/
   PhishVN_Benchmark_Colab_Kaggle.ipynb # Interactive evaluation & fine-tuning notebook
   run_benchmark_colab.py               # Standalone execution & evaluation script
-tests/                 # 236 bài kiểm thử tự động toàn diện
+tests/                 # 236 comprehensive automated tests
 ```
 
 ---
 
-## Cài đặt và chạy (Windows PowerShell)
+## Installation and Execution (Windows PowerShell)
 
 ```powershell
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 $env:PHISHVN_API_TOKEN = .\.venv\Scripts\python.exe -c "import secrets; print(secrets.token_urlsafe(32))"
 
-# Chạy toàn bộ test
+# Run the complete test suite
 .\.venv\Scripts\python.exe -m pytest -q
 
-# Khởi động API server
+# Start the API server
 .\.venv\Scripts\python.exe -m api.main
 ```
 
 ---
 
-## Detector — Kỹ thuật hiện dùng
+## Detector — Current Techniques
 
-| Tầng | Mô tả | Loại |
+| Layer | Description | Type |
 |---|---|---|
-| `URLAnalyzer` | Phân tích lexical URL: IP host, homoglyph, TLD đáng ngờ, entropy Shannon, brand-in-subdomain | Heuristic |
-| `DOMAnalyzer` | Phân tích HTML: password form, external form action, hidden iframe, urgency language tiếng Việt | Heuristic |
-| `InfraAnalyzer` | Đọc dict DNS/WHOIS/TLS từ caller: domain age, TTL, cert age, ASN | Heuristic |
-| `VisualAnalyzer` | Phân tích pixel ảnh viewport: màu sắc dominant (heuristic đơn giản) | Heuristic |
-| `ScoreFuser` | Weighted average của tất cả signal scores; floor 0.75 nếu có high-severity signal | Heuristic |
+| `URLAnalyzer` | Lexical URL analysis: IP-based hosts, homoglyphs, suspicious TLDs, Shannon entropy, brand names in subdomains | Heuristic |
+| `DOMAnalyzer` | HTML analysis: password forms, external form actions, hidden iframes, Vietnamese urgency-related language | Heuristic |
+| `InfraAnalyzer` | Reads DNS/WHOIS/TLS dictionaries provided by the caller: domain age, TTL, certificate age, ASN | Heuristic |
+| `VisualAnalyzer` | Viewport image pixel analysis: dominant color detection (basic heuristic) | Heuristic |
+| `ScoreFuser` | Weighted average of all signal scores; applies a minimum score of 0.75 when a high-severity signal is detected | Heuristic |
 
-**Quan trọng**: `confidence` là điểm heuristic tổng hợp, **KHÔNG phải** xác suất đã hiệu chuẩn từ mô hình ML. Không tuyên bố precision/recall/F1 khi chưa đánh giá trên dataset thật.
+**Important**: `confidence` represents an aggregated heuristic score, **NOT** a calibrated probability generated by an ML model. Precision, recall, or F1 metrics must not be claimed without evaluation on a real dataset.
 
 ---
 
 ## Data Loader
 
-### Đặt dataset ở đâu
+### Dataset Location
 
-```
-data/                  # thư mục này bị .gitignore — đặt dataset thật ở đây
-  phishvn_dataset.csv  # hoặc .json / .jsonl
+```text
+data/                  # This directory is excluded by .gitignore — place real datasets here
+  phishvn_dataset.csv  # Alternatively, use .json / .jsonl
 ```
 
-**Định dạng CSV tối thiểu**:
+**Minimum CSV Format**:
+
 ```csv
 url,label,timestamp
 https://evil-phish.xyz/login,phishing,2024-01-15T08:00:00
 https://vietcombank.com.vn/,legitimate,2024-02-20T10:00:00
 ```
 
-Cột bắt buộc: `url` (hoặc `link`, `domain`), `label` (hoặc `status`, `class`, `target`).
-Cột tùy chọn: `timestamp` (hoặc `created_at`, `date`).
+Required columns: `url` (or `link`, `domain`), `label` (or `status`, `class`, `target`).
 
-**Nhãn chấp nhận**: `phishing`, `1`, `true`, `malicious` → chuẩn hóa thành `"phishing"`;
-`legitimate`, `0`, `false`, `benign`, `safe` → chuẩn hóa thành `"legitimate"`.
+Optional columns: `timestamp` (or `created_at`, `date`).
 
-### Chạy data_loader
+**Supported Labels**:
+
+- `phishing`, `1`, `true`, `malicious` → normalized to `"phishing"`.
+- `legitimate`, `0`, `false`, `benign`, `safe` → normalized to `"legitimate"`.
+
+### Running the Data Loader
 
 ```powershell
-# Dùng fixture tổng hợp (không cần dataset thật)
+# Use synthetic fixtures (no real dataset required)
 python -m models.data_loader
 
-# Dùng dataset thật
+# Use a real dataset
 python -m models.data_loader data/phishvn_dataset.csv
 ```
 
-### Chạy thống kê dataset
+### Generating Dataset Statistics
 
 ```python
 from models.data_loader import PhishVNLoader
-loader = PhishVNLoader("data/phishvn_dataset.csv")  # hoặc None cho fixture
+loader = PhishVNLoader("data/phishvn_dataset.csv")  # Use None for synthetic fixtures
 stats = loader.statistics()
 import json
 print(json.dumps(stats, ensure_ascii=False, indent=2))
@@ -107,10 +113,10 @@ print(json.dumps(stats, ensure_ascii=False, indent=2))
 ## Dataset Splitter
 
 ```powershell
-# Dùng fixture tổng hợp
+# Use synthetic fixtures
 python -m models.dataset_splitter
 
-# Dùng dataset thật
+# Use a real dataset
 python -m models.dataset_splitter data/phishvn_dataset.csv
 ```
 
@@ -119,63 +125,65 @@ from models.data_loader import PhishVNLoader
 from models.dataset_splitter import DatasetSplitter
 
 result = PhishVNLoader("data/phishvn_dataset.csv").load()
-splitter = DatasetSplitter(result)          # 70/15/15 mặc định
+splitter = DatasetSplitter(result)          # Default: 70/15/15
 splits = splitter.split()
 print(splits.summary())
 
-# Kiểm tra không leakage
+# Verify that no data leakage has occurred
 assert not splits.summary()["leakage_detected"]
 ```
 
-**Chiến lược chia**:
-- Có timestamp → **temporal split** (train = cũ nhất, test = mới nhất).
-- Không có timestamp → **domain-hash split** (seed=42, tái lập được, group by eTLD+1).
+**Splitting Strategies**:
+
+- When timestamps are available → **Temporal Split** (training = oldest samples, testing = newest samples).
+- When timestamps are unavailable → **Domain-Hash Split** (seed=42, reproducible, grouped by eTLD+1).
 
 ---
 
-## Chạy pytest
+## Running Pytest
 
 ```powershell
-python -m pytest -v          # toàn bộ (170 test)
-python -m pytest tests/test_data_loader.py -v    # chỉ data pipeline
-python -m pytest tests/test_detector.py -v       # chỉ detector
-python -m pytest tests/test_api.py -v            # chỉ API integration
+python -m pytest -v          # Run the complete test suite (170 tests)
+python -m pytest tests/test_data_loader.py -v    # Data pipeline tests only
+python -m pytest tests/test_detector.py -v       # Detector tests only
+python -m pytest tests/test_api.py -v            # API integration tests only
 ```
 
 ---
 
-## Tích hợp với FastAPI & Sandbox Cache
-- API nhận `POST /v1/analyze` (nội bộ/lab) và `POST /v1/public/analyze` (public cloud) theo schema hợp đồng chuẩn.
-- `api/main.py` tự động nạp `MultimodalPipeline` (`m4-multimodal-1.0.0`), kết hợp tra cứu offline an toàn qua `CachedInfrastructureProvider` (`sandbox/provider.py`) chống SSRF.
-- Trả về `is_mock=false` với đầy đủ điểm tin cậy `confidence`, nhãn `is_phishing`, lý do giải thích chi tiết `reasons`, và thời gian xử lý thực tế `execution_time_ms`.
+## FastAPI & Sandbox Cache Integration
+
+- The API supports `POST /v1/analyze` (internal/lab) and `POST /v1/public/analyze` (public cloud), following the standardized API contract schema.
+- `api/main.py` automatically loads the `MultimodalPipeline` (`m4-multimodal-1.0.0`) and combines it with secure offline lookups through `CachedInfrastructureProvider` (`sandbox/provider.py`) to prevent SSRF attacks.
+- The API returns `is_mock=false`, along with the complete `confidence` score, `is_phishing` classification, detailed explanatory `reasons`, and actual processing time in `execution_time_ms`.
 
 ---
 
-## Chức năng đã hoàn thành (100% Core AI & Integration)
+## Completed Features (100% Core AI & Integration)
 
-- [x] **LightGBM URL/Feature Extractor**: Huấn luyện 100 cây trên 4.754 mẫu thật, dump model text & joblib, schema 30 đặc trưng.
-- [x] **Phishpedia Visual Branch**: Trích xuất nhúng 128D, tri thức 18 logo ngân hàng VN, cosine similarity matching.
-- [x] **PhoBERT NLP Branch**: Tokenizer và weights phân loại ngữ cảnh lừa đảo tiếng Việt.
-- [x] **Stacking Meta-Learner**: 5-Fold Stratified GroupKFold (group theo eTLD+1), 0 rò rỉ tên miền.
-- [x] **Đánh giá Benchmark E5/E6/E7**: Độc lập trên 967 mẫu (F1=0.8353, PR-AUC=0.9600, ROC-AUC=0.9570, latency=2.29ms).
-- [x] **Colab/Kaggle Execution Notebook**: `notebooks/PhishVN_Benchmark_Colab_Kaggle.ipynb` và script `run_benchmark_colab.py`.
-- [x] **Dữ liệu & Data Manifest (M2)**: `data/manifest.csv` đạt 100% tuân thủ schema và 0 host leakage.
-- [x] **Sandbox Offline Provider (M3)**: `sandbox/provider.py` tra cứu cache RDAP/DNS/TLS an toàn.
-- [x] **FastAPI & Extension (M5)**: Tích hợp đầy đủ pipeline, 4 gà mascot, 236 bài kiểm thử tự động PASS.
+- [x] **LightGBM URL/Feature Extractor**: Trained 100 decision trees on 4,754 real samples, with model exports in text and joblib formats, and a 30-feature schema.
+- [x] **Phishpedia Visual Branch**: Extracts 128D visual embeddings, includes a knowledge base of 18 Vietnamese banking logos, and performs cosine similarity matching.
+- [x] **PhoBERT NLP Branch**: Includes tokenizer and model weights for Vietnamese phishing-context classification.
+- [x] **Stacking Meta-Learner**: Uses 5-Fold Stratified GroupKFold (grouped by eTLD+1), with zero domain leakage.
+- [x] **E5/E6/E7 Benchmark Evaluation**: Independently evaluated on 967 samples (F1=0.8353, PR-AUC=0.9600, ROC-AUC=0.9570, latency=2.29ms).
+- [x] **Colab/Kaggle Execution Notebook**: `notebooks/PhishVN_Benchmark_Colab_Kaggle.ipynb` and `run_benchmark_colab.py`.
+- [x] **Dataset & Data Manifest (M2)**: `data/manifest.csv` achieves 100% schema compliance and zero host leakage.
+- [x] **Offline Sandbox Provider (M3)**: `sandbox/provider.py` provides secure cached RDAP/DNS/TLS lookups.
+- [x] **FastAPI & Extension (M5)**: Fully integrated pipeline, 4 mascot chickens, and 236 automated tests PASS.
 
 ---
 
-## GitHub workflow
+## GitHub Workflow
 
 ```powershell
-git switch feat/ai-detection      # làm việc trên branch này
+git switch feat/ai-detection      # Work on this branch
 git add .
 git commit -m "feat(data): add PhishVNLoader, DatasetSplitter and 103 new tests"
-git push origin feat/ai-detection  # cập nhật PR #1
+git push origin feat/ai-detection  # Update PR #1
 ```
 
-Không merge vào `main` mà không có review. Xem `CONTRIBUTING.md`.
+Do not merge into `main` without a code review. See `CONTRIBUTING.md`.
 
 ---
 
-Xem `INTEGRATION.md` và `contracts/api-contract.json` để biết chi tiết hợp đồng API.
+Refer to `INTEGRATION.md` and `contracts/api-contract.json` for detailed API contract specifications.
