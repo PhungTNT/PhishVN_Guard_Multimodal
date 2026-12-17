@@ -1,0 +1,16 @@
+{
+  "model_name": "LightGBM_Baseline_PhishVN",
+  "version": "1.0.0",
+  "algorithm": "LightGBM GBDT",
+  "n_features": 30,
+  "threshold": 0.5,
+  "is_fitted": true,
+  "test_metrics": {
+    "accuracy": 0.9191,
+    "precision": 0.9431,
+    "recall": 0.8884,
+    "f1_score": 0.9149,
+    "roc_auc": 0.9694,
+    "pr_auc": 0.9727
+  }
+}

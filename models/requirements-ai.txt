@@ -1,0 +1,28 @@
+# Requirements cho module AI và mô hình M4 (PhishVN Guard Multimodal Pipeline)
+# Tác giả: Gia Bảo (M4 AI & Detection Lead)
+# Đồng bộ với: Thùy Linh (M3 Infrastructure) & Thịnh (M2 Crawler)
+
+# 1. Baseline URL & Infrastructure Branch
+lightgbm>=4.1.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 2. Branch A: Phishpedia & Visual Brand Verification
+Pillow>=10.0.0
+ImageHash>=4.3.1
+opencv-python>=4.8.0
+
+# 3. Branch B: PhoBERT-base Vietnamese NLP from DOM
+torch>=2.0.0
+transformers>=4.35.0
+tokenizers>=0.14.0
+pyvi>=0.1.1
+sentencepiece>=0.1.99
+
+# 4. Utilities, Data Processing & Evaluation
+pandas>=2.0.0
+matplotlib>=3.7.0
+tqdm>=4.66.0
+joblib>=1.3.0
+pytest>=8.0.0

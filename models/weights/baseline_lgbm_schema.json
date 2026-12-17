@@ -1,0 +1,383 @@
+{
+  "model_name": "PhishVN_Baseline_LightGBM",
+  "algorithm": "LightGBM Gradient Boosted Decision Trees",
+  "anti_leakage_certification": {
+    "passed": true,
+    "domain_group_key": "registered_domain (eTLD+1)",
+    "train_test_overlap_count": 0,
+    "m3_lookup_receives_label": false,
+    "missing_handling": "symmetric_imputation_both_labels"
+  },
+  "m3_infrastructure_statistics": {
+    "total_samples": 4754,
+    "m3_present_count": 203,
+    "m3_missing_count": 4551,
+    "m3_missing_rate": 0.9573,
+    "m3_missing_by_label": {
+      "0": 2221,
+      "1": 2330
+    },
+    "m3_present_by_label": {
+      "0": 203,
+      "1": 0
+    }
+  },
+  "experiment_comparison_on_held_out_test": {
+    "baseline_url_only": {
+      "f1_score": 0.9047,
+      "pr_auc": 0.9694,
+      "roc_auc": 0.9638,
+      "precision": 0.9239,
+      "recall": 0.8863
+    },
+    "baseline_url_plus_m3": {
+      "f1_score": 0.9149,
+      "pr_auc": 0.9727,
+      "roc_auc": 0.9694,
+      "precision": 0.9431,
+      "recall": 0.8884,
+      "confusion_matrix": [
+        [
+          461,
+          25
+        ],
+        [
+          52,
+          414
+        ]
+      ]
+    }
+  },
+  "features": [
+    {
+      "index": 2,
+      "name": "path_length",
+      "category": "lexical",
+      "importance_gain": 17039.297400043673,
+      "split_count": 245,
+      "min": 0.0,
+      "max": 295.0,
+      "mean": 20.503154754638672,
+      "std": 29.011037826538086
+    },
+    {
+      "index": 9,
+      "name": "num_subdomains",
+      "category": "lexical",
+      "importance_gain": 6504.516385294643,
+      "split_count": 190,
+      "min": 0.0,
+      "max": 15.0,
+      "mean": 0.5431215763092041,
+      "std": 1.2319936752319336
+    },
+    {
+      "index": 5,
+      "name": "num_hyphens",
+      "category": "lexical",
+      "importance_gain": 1793.9007142832706,
+      "split_count": 99,
+      "min": 0.0,
+      "max": 8.0,
+      "mean": 0.29112327098846436,
+      "std": 0.7757750749588013
+    },
+    {
+      "index": 16,
+      "name": "num_sensitive_words",
+      "category": "lexical",
+      "importance_gain": 1419.6818976402283,
+      "split_count": 103,
+      "min": 0.0,
+      "max": 4.0,
+      "mean": 0.13798905909061432,
+      "std": 0.4131512939929962
+    },
+    {
+      "index": 12,
+      "name": "shannon_entropy",
+      "category": "lexical",
+      "importance_gain": 1207.4845119709257,
+      "split_count": 768,
+      "min": 2.9528000354766846,
+      "max": 5.814799785614014,
+      "mean": 4.163549900054932,
+      "std": 0.3855040967464447
+    },
+    {
+      "index": 8,
+      "name": "num_digits_host",
+      "category": "lexical",
+      "importance_gain": 1065.113132118741,
+      "split_count": 142,
+      "min": 0.0,
+      "max": 48.0,
+      "mean": 0.5534287095069885,
+      "std": 2.1385011672973633
+    },
+    {
+      "index": 1,
+      "name": "host_length",
+      "category": "lexical",
+      "importance_gain": 992.4652319800825,
+      "split_count": 380,
+      "min": 4.0,
+      "max": 138.0,
+      "mean": 19.165334701538086,
+      "std": 11.824050903320312
+    },
+    {
+      "index": 0,
+      "name": "url_length",
+      "category": "lexical",
+      "importance_gain": 955.5554515246022,
+      "split_count": 424,
+      "min": 13.0,
+      "max": 561.0,
+      "mean": 50.799747467041016,
+      "std": 36.998226165771484
+    },
+    {
+      "index": 7,
+      "name": "num_slashes",
+      "category": "lexical",
+      "importance_gain": 864.8904796484276,
+      "split_count": 157,
+      "min": 0.0,
+      "max": 14.0,
+      "mean": 1.671644926071167,
+      "std": 1.7292819023132324
+    },
+    {
+      "index": 11,
+      "name": "is_suspicious_tld",
+      "category": "lexical",
+      "importance_gain": 581.0552704334259,
+      "split_count": 40,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.051325198262929916,
+      "std": 0.22066019475460052
+    },
+    {
+      "index": 17,
+      "name": "has_infra",
+      "category": "infrastructure",
+      "importance_gain": 280.43475818634033,
+      "split_count": 46,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.042700883001089096,
+      "std": 0.2021818906068802
+    },
+    {
+      "index": 3,
+      "name": "query_length",
+      "category": "lexical",
+      "importance_gain": 251.76798379421234,
+      "split_count": 39,
+      "min": 0.0,
+      "max": 523.0,
+      "mean": 3.8605384826660156,
+      "std": 20.073972702026367
+    },
+    {
+      "index": 4,
+      "name": "num_dots",
+      "category": "lexical",
+      "importance_gain": 44.19879569659589,
+      "split_count": 55,
+      "min": 0.0,
+      "max": 16.0,
+      "mean": 1.6232646703720093,
+      "std": 1.2685532569885254
+    },
+    {
+      "index": 15,
+      "name": "has_brand_in_path",
+      "category": "lexical",
+      "importance_gain": 31.67635989189148,
+      "split_count": 8,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.014934792183339596,
+      "std": 0.12129197269678116
+    },
+    {
+      "index": 22,
+      "name": "dns_ttl",
+      "category": "infrastructure",
+      "importance_gain": 22.770551055669785,
+      "split_count": 18,
+      "min": -1.0,
+      "max": 81914.0,
+      "mean": 78.1533432006836,
+      "std": 2091.059326171875
+    },
+    {
+      "index": 18,
+      "name": "domain_age_days",
+      "category": "infrastructure",
+      "importance_gain": 1.57464799284935,
+      "split_count": 5,
+      "min": -1.0,
+      "max": 12979.0,
+      "mean": 308.61212158203125,
+      "std": 1740.3585205078125
+    },
+    {
+      "index": 6,
+      "name": "num_underscores",
+      "category": "lexical",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.00021034918609075248,
+      "std": 0.014501894824206829
+    },
+    {
+      "index": 10,
+      "name": "has_ip_host",
+      "category": "lexical",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.001893142587505281,
+      "std": 0.04346905276179314
+    },
+    {
+      "index": 13,
+      "name": "has_homoglyph",
+      "category": "lexical",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.000631047529168427,
+      "std": 0.025112733244895935
+    },
+    {
+      "index": 14,
+      "name": "has_brand_in_subdomain",
+      "category": "lexical",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.01619688607752323,
+      "std": 0.1262321174144745
+    },
+    {
+      "index": 19,
+      "name": "is_domain_under_7d",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "index": 20,
+      "name": "is_domain_under_30d",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "index": 21,
+      "name": "is_domain_under_90d",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "index": 23,
+      "name": "is_low_ttl",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.022507362067699432,
+      "std": 0.14832660555839539
+    },
+    {
+      "index": 24,
+      "name": "missing_ns",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.007362221367657185,
+      "std": 0.08548694849014282
+    },
+    {
+      "index": 25,
+      "name": "cert_age_days",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": -1.0,
+      "max": 358.0,
+      "mean": 2.814051389694214,
+      "std": 27.143341064453125
+    },
+    {
+      "index": 26,
+      "name": "is_new_cert",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 0.0,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "index": 27,
+      "name": "is_cheap_registrar",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.0008413967443630099,
+      "std": 0.028994634747505188
+    },
+    {
+      "index": 28,
+      "name": "is_risky_asn",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.0016827934887260199,
+      "std": 0.04098733514547348
+    },
+    {
+      "index": 29,
+      "name": "is_free_ssl",
+      "category": "infrastructure",
+      "importance_gain": 0.0,
+      "split_count": 0,
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.005469078663736582,
+      "std": 0.07375071942806244
+    }
+  ]
+}

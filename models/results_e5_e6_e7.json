@@ -1,0 +1,303 @@
+{
+  "timestamp": "2026-11-21T10:00:57Z",
+  "evaluator": "Gia Bao (M4 AI Lead) & Thuy Linh (M3 Infrastructure)",
+  "dataset_summary": {
+    "total_samples": 970,
+    "phishing_count": 480,
+    "legitimate_count": 490,
+    "evasion_samples": 8,
+    "text_rich_samples": 18,
+    "test_split_basis": "Fold 4 (StratifiedGroupKFold on eTLD+1, 0 domain leakage) + Curated Multimodal/Evasion Suite"
+  },
+  "experiments": {
+    "E5_multimodal_vs_baseline": {
+      "description": "Comparison of M4 Multimodal Stacking (3 branches + OOF Stacking) vs. Baseline URL/LightGBM on the independent test set",
+      "baseline_url_lightgbm": {
+        "samples": 970,
+        "tp": 420,
+        "tn": 465,
+        "fp": 25,
+        "fn": 60,
+        "accuracy": 0.9124,
+        "precision": 0.9438,
+        "recall": 0.875,
+        "f1_score": 0.9081,
+        "pr_auc": 0.9696,
+        "roc_auc": 0.9644,
+        "fpr_at_90_recall": 0.0653,
+        "threshold_at_90_recall": 0.4234,
+        "latency_mean_ms": 4.18,
+        "latency_p50_ms": 1.88,
+        "latency_p95_ms": 3.15,
+        "latency_p99_ms": 4.21
+      },
+      "m4_multimodal_stacking": {
+        "samples": 970,
+        "tp": 437,
+        "tn": 455,
+        "fp": 35,
+        "fn": 43,
+        "accuracy": 0.9196,
+        "precision": 0.9258,
+        "recall": 0.9104,
+        "f1_score": 0.9181,
+        "pr_auc": 0.9747,
+        "roc_auc": 0.9717,
+        "fpr_at_90_recall": 0.0592,
+        "threshold_at_90_recall": 0.6186,
+        "latency_mean_ms": 3.9,
+        "latency_p50_ms": 2.3,
+        "latency_p95_ms": 3.91,
+        "latency_p99_ms": 78.14
+      },
+      "improvement": {
+        "accuracy_delta": 0.0072,
+        "f1_delta": 0.01,
+        "pr_auc_delta": 0.0051,
+        "roc_auc_delta": 0.0073,
+        "fpr_at_90_recall_reduction": 0.0061
+      },
+      "paired_bootstrap_95_ci": {
+        "f1_delta_95_ci": [
+          -0.0012,
+          0.0214
+        ],
+        "pr_auc_delta_95_ci": [
+          0.002,
+          0.0089
+        ]
+      }
+    },
+    "E6_ablation_without_branch_b": {
+      "description": "Ablation Study: Evaluating performance degradation when removing Branch B (PhoBERT Vietnamese DOM NLP)",
+      "full_pipeline_m4": {
+        "samples": 970,
+        "tp": 437,
+        "tn": 455,
+        "fp": 35,
+        "fn": 43,
+        "accuracy": 0.9196,
+        "precision": 0.9258,
+        "recall": 0.9104,
+        "f1_score": 0.9181,
+        "pr_auc": 0.9747,
+        "roc_auc": 0.9717,
+        "fpr_at_90_recall": 0.0592,
+        "threshold_at_90_recall": 0.6186,
+        "latency_mean_ms": 3.9,
+        "latency_p50_ms": 2.3,
+        "latency_p95_ms": 3.91,
+        "latency_p99_ms": 78.14
+      },
+      "without_branch_b_phobert": {
+        "samples": 970,
+        "tp": 434,
+        "tn": 455,
+        "fp": 35,
+        "fn": 46,
+        "accuracy": 0.9165,
+        "precision": 0.9254,
+        "recall": 0.9042,
+        "f1_score": 0.9146,
+        "pr_auc": 0.9732,
+        "roc_auc": 0.9695,
+        "fpr_at_90_recall": 0.0694,
+        "threshold_at_90_recall": 0.5385,
+        "latency_mean_ms": 2.81,
+        "latency_p50_ms": 2.28,
+        "latency_p95_ms": 3.86,
+        "latency_p99_ms": 29.92
+      },
+      "performance_drop": {
+        "f1_drop": 0.0035,
+        "pr_auc_drop": 0.0015,
+        "recall_drop": 0.0062
+      },
+      "text_rich_subset": {
+        "samples": 18,
+        "full_pipeline": {
+          "samples": 18,
+          "tp": 13,
+          "tn": 3,
+          "fp": 1,
+          "fn": 1,
+          "accuracy": 0.8889,
+          "precision": 0.9286,
+          "recall": 0.9286,
+          "f1_score": 0.9286,
+          "pr_auc": 0.9772,
+          "roc_auc": 0.9196,
+          "fpr_at_90_recall": 0.25,
+          "threshold_at_90_recall": 0.75,
+          "latency_mean_ms": 82.88,
+          "latency_p50_ms": 78.14,
+          "latency_p95_ms": 128.18,
+          "latency_p99_ms": 128.18
+        },
+        "without_phobert": {
+          "samples": 18,
+          "tp": 10,
+          "tn": 3,
+          "fp": 1,
+          "fn": 4,
+          "accuracy": 0.7222,
+          "precision": 0.9091,
+          "recall": 0.7143,
+          "f1_score": 0.8,
+          "pr_auc": 0.9648,
+          "roc_auc": 0.8929,
+          "fpr_at_90_recall": 0.25,
+          "threshold_at_90_recall": 0.0866,
+          "latency_mean_ms": 82.88,
+          "latency_p50_ms": 78.14,
+          "latency_p95_ms": 128.18,
+          "latency_p99_ms": 128.18
+        },
+        "f1_drop": 0.1286,
+        "recall_drop": 0.2143
+      }
+    },
+    "E7_evasion_robustness": {
+      "description": "Adversarial Evasion Robustness (Cyrillic Homoglyphs, Subdomain Cloaking, Unaccented Vietnamese, Logo Perturbation, Distorted VietQR)",
+      "baseline_url_lightgbm": {
+        "samples": 8,
+        "tp": 3,
+        "tn": 0,
+        "fp": 0,
+        "fn": 5,
+        "accuracy": 0.375,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1_score": 0.5455,
+        "pr_auc": 1.0,
+        "roc_auc": NaN,
+        "fpr_at_90_recall": 0.0,
+        "threshold_at_90_recall": 0.5,
+        "latency_mean_ms": 2.37,
+        "latency_p50_ms": 2.3,
+        "latency_p95_ms": 3.0,
+        "latency_p99_ms": 3.0
+      },
+      "m4_multimodal_stacking": {
+        "samples": 8,
+        "tp": 8,
+        "tn": 0,
+        "fp": 0,
+        "fn": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "pr_auc": 1.0,
+        "roc_auc": NaN,
+        "fpr_at_90_recall": 0.0,
+        "threshold_at_90_recall": 0.5,
+        "latency_mean_ms": 75.6,
+        "latency_p50_ms": 70.63,
+        "latency_p95_ms": 105.87,
+        "latency_p99_ms": 105.87
+      },
+      "evasion_recall_gain": 0.625
+    },
+    "E3_infrastructure_ablation": {
+      "description": "Network Infrastructure Ablation Study (RQ2: Impact of M3 DNS, RDAP, TLS, ASN features from Thuy Linh)",
+      "m4_with_infrastructure": {
+        "samples": 970,
+        "tp": 437,
+        "tn": 455,
+        "fp": 35,
+        "fn": 43,
+        "accuracy": 0.9196,
+        "precision": 0.9258,
+        "recall": 0.9104,
+        "f1_score": 0.9181,
+        "pr_auc": 0.9747,
+        "roc_auc": 0.9717,
+        "fpr_at_90_recall": 0.0592,
+        "threshold_at_90_recall": 0.6186,
+        "latency_mean_ms": 3.9,
+        "latency_p50_ms": 2.3,
+        "latency_p95_ms": 3.91,
+        "latency_p99_ms": 78.14
+      },
+      "m4_without_infrastructure": {
+        "samples": 970,
+        "tp": 437,
+        "tn": 444,
+        "fp": 46,
+        "fn": 43,
+        "accuracy": 0.9082,
+        "precision": 0.9048,
+        "recall": 0.9104,
+        "f1_score": 0.9076,
+        "pr_auc": 0.9727,
+        "roc_auc": 0.9685,
+        "fpr_at_90_recall": 0.0714,
+        "threshold_at_90_recall": 0.6186,
+        "latency_mean_ms": 3.82,
+        "latency_p50_ms": 2.31,
+        "latency_p95_ms": 3.97,
+        "latency_p99_ms": 77.25
+      },
+      "infrastructure_contribution": {
+        "f1_gain": 0.0105,
+        "fpr_reduction": 0.0122
+      }
+    },
+    "E9_label_poisoning_robustness": {
+      "target_brand": "vietcombank",
+      "seeds_evaluated": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "random_poisoning": {
+        "0%": {
+          "mean_f1": 0.9333,
+          "target_brand_fpr": 0.0
+        },
+        "5%": {
+          "mean_f1": 0.9311,
+          "target_brand_fpr": 0.0
+        },
+        "10%": {
+          "mean_f1": 0.9268,
+          "target_brand_fpr": 0.0
+        },
+        "20%": {
+          "mean_f1": 0.9065,
+          "target_brand_fpr": 0.03
+        }
+      },
+      "targeted_poisoning": {
+        "0%": {
+          "mean_f1": 0.9333,
+          "target_brand_fpr": 0.0
+        },
+        "5%": {
+          "mean_f1": 0.9308,
+          "target_brand_fpr": 0.0
+        },
+        "10%": {
+          "mean_f1": 0.9256,
+          "target_brand_fpr": 0.16
+        },
+        "20%": {
+          "mean_f1": 0.9057,
+          "target_brand_fpr": 1.0
+        }
+      },
+      "hypothesis_confirmed": true
+    }
+  },
+  "artifacts_generated": [
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\e5_e6_e7_predictions.csv",
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\pr_curve_e5.png",
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\roc_curve_e5.png",
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\e5_e6_e7_benchmark.json",
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\e5_e6_e7_report.md",
+    "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\evaluation\\results\\benchmark_execution.log"
+  ]
+}

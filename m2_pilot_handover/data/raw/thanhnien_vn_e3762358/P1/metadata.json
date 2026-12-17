@@ -1,0 +1,20 @@
+{
+  "sample_id": "thanhnien_vn_e3762358",
+  "requested_url": "https://thanhnien.vn",
+  "final_url": "https://thanhnien.vn/",
+  "redirect_chain": [
+    "https://thanhnien.vn/"
+  ],
+  "observed_at": "2026-11-03T14:27:27.434741+00:00",
+  "profile": "P1",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "js_enabled": true,
+  "ip_class": "foreign_ip",
+  "http_status": 200,
+  "status": "success",
+  "error": null
+}

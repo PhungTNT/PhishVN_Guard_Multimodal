@@ -1,0 +1,20 @@
+{
+  "sample_id": "vietnamnet_vn_bf296051",
+  "requested_url": "https://vietnamnet.vn",
+  "final_url": "https://vietnamnet.vn/",
+  "redirect_chain": [
+    "https://vietnamnet.vn/"
+  ],
+  "observed_at": "2026-11-03T14:28:14.282984+00:00",
+  "profile": "P2",
+  "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "js_enabled": true,
+  "ip_class": "vn_lab_ip",
+  "http_status": 200,
+  "status": "success",
+  "error": null
+}

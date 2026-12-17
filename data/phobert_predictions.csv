@@ -1,0 +1,11 @@
+sample_id,url,clean_text_length,score_phobert,p_text,processing_status,model_version
+example_com_100680ad,https://example.com,926,0.6709,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta
+tuoitre_vn_1d74643b,https://tuoitre.vn,55656,0.6715,0.6715,success_transformer_inference,vinai/phobert-base-v2-roberta
+thanhnien_vn_e3762358,https://thanhnien.vn,5906,0.6463,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta
+dantri_com.vn_f8f94fbc,https://dantri.com.vn,27415,0.6353,0.6353,success_transformer_inference,vinai/phobert-base-v2-roberta
+vietnamnet_vn_bf296051,https://vietnamnet.vn,22233,0.6307,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta
+vtv_vn_1c02490d,https://vtv.vn,3730,0.62,0.62,success_transformer_inference,vinai/phobert-base-v2-roberta
+github_com_050030a9,http://github.com,8186,0.6615,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta
+ncsc_gov.vn_d68ed633,https://ncsc.gov.vn,0,,,error_missing_dom,vinai/phobert-base-v2-roberta
+vnexpress_net_ac99c2cc,https://vnexpress.net,20602,0.628,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta
+wikipedia_org_1868061f,https://www.wikipedia.org,8873,0.6611,0.12,success_transformer_inference,vinai/phobert-base-v2-roberta

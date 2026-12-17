@@ -1,0 +1,5 @@
+﻿view,label,total,infra_present,infra_missing
+current,benign,2587,2022,565
+current,phishing,2587,913,1674
+historical,benign,2587,0,2587
+historical,phishing,2587,0,2587

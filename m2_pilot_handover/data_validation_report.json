@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-04T14:03:47.871793+00:00",
+  "dataset_name": "Thinh_M2_To_Bao_Current.zip",
+  "evaluator": "Gia Bảo (M4 AI Lead)",
+  "summary": {
+    "total_manifest_samples": 7,
+    "valid_manifest_samples": 7,
+    "total_raw_folders": 10,
+    "successful_raw_folders": 9,
+    "failed_crawl_samples": 1,
+    "unmanifested_raw_samples": 3,
+    "missing_screenshot_samples": 1,
+    "missing_dom_samples": 1,
+    "missing_label_samples": 3,
+    "phishing_samples_count": 0,
+    "legitimate_samples_count": 7
+  },
+  "profiles_checked": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "domain_leakage_audit": {
+    "train_domains": [
+      "dantri.com.vn",
+      "example.com",
+      "thanhnien.vn",
+      "tuoitre.vn",
+      "vietnamnet.vn"
+    ],
+    "test_domains": [
+      "github.com",
+      "vtv.vn"
+    ],
+    "overlap_count": 0,
+    "overlap_domains": [],
+    "is_clean_domain_split": true
+  },
+  "provenance_and_security_status": {
+    "source_provenance_verified": false,
+    "provenance_note": "DATA_PROVENANCE.md xác nhận dữ liệu sơ bộ pha trộn, chưa có tài liệu xác minh nguồn từng dòng.",
+    "phishing_evidence_available": false,
+    "official_research_eligibility": "KHÔNG ĐỦ ĐIỀU KIỆN — Cấm dùng tập dữ liệu thiếu nhãn phishing này để công bố kết quả nghiên cứu chính thức."
+  },
+  "missing_samples_count": 5
+}

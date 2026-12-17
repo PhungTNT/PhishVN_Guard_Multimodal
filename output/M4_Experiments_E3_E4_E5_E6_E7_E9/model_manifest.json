@@ -1,0 +1,82 @@
+{
+  "manifest_version": "1.1.0",
+  "model_name": "PhishVN Guard Multimodal Pipeline M4",
+  "model_version": "m4-multimodal-1.0.0",
+  "kb_version": "vn-brands-100-v1.0",
+  "author": "Gia Bảo (M4 - AI & Detection Lead)",
+  "handover_recipients": [
+    "Tiểu Phụng (Project Lead)",
+    "Thùy Linh (M3 Infrastructure)",
+    "Công Thịnh (M2 Crawler)"
+  ],
+  "release_date": "2026-11-04",
+  "architecture": {
+    "baseline_branch": {
+      "name": "URL & Infrastructure Classifier",
+      "model": "LightGBM Classifier (100 decision trees)",
+      "features": "30 features (17 lexical + 13 infrastructure schema from Linh M3)",
+      "weights_txt": "weights/baseline_lgbm.txt",
+      "weights_joblib": "weights/baseline_lgbm.joblib",
+      "schema_file": "weights/baseline_lgbm_schema.json"
+    },
+    "branch_a_phishpedia": {
+      "name": "Phishpedia Visual Brand Verification",
+      "embedding_dim": 128,
+      "distance_metric": "cosine",
+      "match_threshold": 0.78,
+      "kb_brands_count": 100,
+      "kb_logos_dir": "kb_logos/",
+      "kb_file": "vn_brands_kb.json",
+      "embeddings_file": "weights/logo_embeddings.joblib",
+      "manifest_file": "weights/logo_embeddings_manifest.json"
+    },
+    "branch_b_phobert": {
+      "name": "PhoBERT-base Vietnamese DOM NLP",
+      "base_model": "vinai/phobert-base-v2",
+      "tokenizer_dir": "weights/phobert_tokenizer/",
+      "transformer_weights": "weights/phobert_weights/model.safetensors",
+      "config_file": "weights/phobert_weights/config.json",
+      "cues_detected": [
+        "zalo_redirect",
+        "telegram_support",
+        "bank_account_stk",
+        "vietqr_payment",
+        "malicious_apk_prompt",
+        "urgency_lexicon"
+      ]
+    },
+    "meta_learner": {
+      "name": "Stacking Meta-Classifier",
+      "model": "Logistic Regression with Platt Scaling",
+      "training_scheme": "5-Fold Stratified Group K-Fold (grouped by eTLD+1), strictly ZERO domain contamination",
+      "weights_joblib": "weights/stacking_meta.joblib",
+      "weights_json": "weights/stacking_meta.json",
+      "decision_threshold": 0.5
+    }
+  },
+  "checksums_sha256": {
+    "weights/baseline_lgbm.txt": "425a7fbe96b0b018d8cf5fee204b63c7a3b5ea5df0895ebcbea48b9488aaf13c",
+    "weights/baseline_lgbm.joblib": "fb6f575a91d2a69af5d12638057eacfe6637e24dc0e53f8e60427762eb84ee47",
+    "weights/baseline_lgbm_schema.json": "75eec95fe91e37f8e50021f7f621a2872c843c28d8f3b0c505513e3b0e014ff3",
+    "weights/deep_visual_backbone.pt": "eedd5a84993a8c7487e7c53c87a5ed0b0f69f16bdacf170b9ff0b3b74c15188f",
+    "weights/logo_embeddings.joblib": "ef3791e3868bf6444725c6cdc904bf5d22eced32e7dc660ccea27f5684a53296",
+    "weights/logo_embeddings_manifest.json": "4155ab29588c67ff891471e2af47f44002e5cf275ca472125049b25a42d3bf57",
+    "weights/phobert_weights/config.json": "e9db1e9ea6ae20a422c0b72a0dc553f1101e6ed99e1690529d3108a4ac61970f",
+    "weights/stacking_meta.joblib": "8a094a9f46f161e4127e6c0fb3f36e85cf9d2b55143b7126daecc5b7a4ded7a1",
+    "weights/stacking_meta.json": "2b80aee8f2c2f803479855325df0bf7d47f5ff068f5041897b2e8595a979e396",
+    "vn_brands_kb.json": "c0c6dd9a20958e5bad1f215ba74553432e7bd9c5fae8cff9008c1e7e3edca45e"
+  },
+  "leakage_prevention_policy": {
+    "grouping_key": "registered_domain (eTLD+1)",
+    "anti_contamination_audit": "data/dataset_split_info.json",
+    "leaked_domains_count": 0,
+    "oof_predictions_file": "data/oof_predictions.csv"
+  },
+  "runtime_requirements": {
+    "python_version": ">=3.10",
+    "cpu_compatible": true,
+    "max_inference_latency_target_ms": 2000,
+    "measured_latency_p50_ms": 2.36,
+    "measured_latency_p95_ms": 2.81
+  }
+}

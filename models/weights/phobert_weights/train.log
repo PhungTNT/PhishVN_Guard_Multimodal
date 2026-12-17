@@ -1,0 +1,33 @@
+=== PHOBERT TRANSFORMER TRAINING & EVALUATION AUDIT LOG ===
+Timestamp: 2026-11-04T11:52:34Z
+Architecture: vinai/phobert-base-v2 (AutoModelForSequenceClassification)
+Tokenizer: vinai/phobert-base-v2 (BPE + pyvi ViTokenizer word segmentation)
+Random Seed: 42
+Optimizer: AdamW (lr=2e-5, weight_decay=0.01)
+Epochs: 3
+Batch Size: 8
+Device Environment: CPU (Intel64 Family 6 Model 154 Stepping 3, GenuineIntel)
+Python Version: 3.11.3
+PyTorch Version: 2.15.0+cpu
+
+--- OVERALL CORPUS PERFORMANCE ---
+Total Samples: 30
+Accuracy: 0.6667
+Precision: 0.6667
+Recall: 1.0000
+F1-Score: 0.8000
+PR-AUC: 1.0000
+
+--- NON-BRAND PHISHING EVALUATION (E6 REFERENCE) ---
+Non-brand Phishing Samples: 10
+Benign Validation Samples: 10
+Non-brand Recall: 1.0000
+False Positive Rate (FPR): 1.0000
+Non-brand F1-Score: 0.6667
+Non-brand PR-AUC: 1.0000
+
+Model Checkpoint Status:
+- config.json: SAVED
+- model.safetensors: SAVED
+- tokenizer files: SAVED
+Logits generation verified via torch forward pass.

@@ -1,0 +1,11 @@
+sample_id,url,detected_brand,similarity_score,is_official_domain,is_impersonation,score_branch_a,processing_status,model_version
+example_com_100680ad,https://example.com,Facebook,,False,True,0.75,success_keyword_cue:Facebook,DeepVisualEmbeddingNet-256
+tuoitre_vn_1d74643b,https://tuoitre.vn,Hasaki,0.7472,False,True,0.75,success_logo_detected:Hasaki,DeepVisualEmbeddingNet-256
+thanhnien_vn_e3762358,https://thanhnien.vn,Zalo,,False,True,0.92,success_keyword_cue:Zalo,DeepVisualEmbeddingNet-256
+dantri_com.vn_f8f94fbc,https://dantri.com.vn,ZaloPay,0.734,False,True,0.92,success_logo_detected:ZaloPay,DeepVisualEmbeddingNet-256
+vietnamnet_vn_bf296051,https://vietnamnet.vn,SCB Bank,,False,True,0.95,success_keyword_cue:SCB Bank,DeepVisualEmbeddingNet-256
+vtv_vn_1c02490d,https://vtv.vn,Hasaki,0.7639,False,True,0.75,success_logo_detected:Hasaki,DeepVisualEmbeddingNet-256
+github_com_050030a9,http://github.com,TPBank,0.7467,False,True,0.92,success_logo_detected:TPBank,DeepVisualEmbeddingNet-256
+ncsc_gov.vn_d68ed633,https://ncsc.gov.vn,,,False,False,,error_missing_screenshot,DeepVisualEmbeddingNet-256
+vnexpress_net_ac99c2cc,https://vnexpress.net,SCB Bank,,False,True,0.95,success_keyword_cue:SCB Bank,DeepVisualEmbeddingNet-256
+wikipedia_org_1868061f,https://www.wikipedia.org,Sendo,0.8784,False,True,0.92,success_logo_detected:Sendo,DeepVisualEmbeddingNet-256

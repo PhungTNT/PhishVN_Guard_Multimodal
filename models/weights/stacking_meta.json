@@ -1,0 +1,52 @@
+{
+  "model_type": "LogisticRegressionMetaLearner",
+  "feature_names": [
+    "p_baseline",
+    "p_visual",
+    "p_text",
+    "is_impersonation",
+    "is_official_domain",
+    "has_apk",
+    "urgency_score"
+  ],
+  "coefficients": [
+    6.2899,
+    0.2495,
+    -0.115,
+    0.458,
+    -1.4638,
+    0.0,
+    0.0
+  ],
+  "intercept": -2.7863,
+  "threshold": 0.5,
+  "is_fitted": true,
+  "calibration": "Platt-Sigmoid",
+  "anti_leakage_policy": {
+    "group_split": "registered_domain (eTLD+1)",
+    "leaked_domains": 0,
+    "no_y_true_mock_dom": true,
+    "fold_hashes": {
+      "fold_0": "bd7e0837d149f11a6d01781504bf9d074d5ae663a08209360f46de51e1367a9a",
+      "fold_1": "c27b24eac6e664cbe33928f2c027b392c777b0843468b1b52c1819e58e48bea2",
+      "fold_2": "f5bfb8922078996d918795bc5f9ace0517101a9c12c56a3d54e16796aaf806f1",
+      "fold_3": "4a2db015a378c074f8ca65fa6f0a6d08b790bf215abae6d5a813e92b36e3cdb4"
+    }
+  },
+  "oof_validation_metrics": {
+    "accuracy": 0.9016,
+    "precision": 0.919,
+    "recall": 0.8766,
+    "f1_score": 0.8973,
+    "roc_auc": 0.9557,
+    "pr_auc": 0.9623
+  },
+  "held_out_test_metrics": {
+    "accuracy": 0.9349,
+    "precision": 0.9449,
+    "recall": 0.9206,
+    "f1_score": 0.9326,
+    "roc_auc": 0.9737,
+    "pr_auc": 0.9755
+  }
+}

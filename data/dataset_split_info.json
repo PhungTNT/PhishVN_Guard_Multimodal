@@ -1,0 +1,18 @@
+{
+  "method": "StratifiedGroupKFold on registered_domain (eTLD+1)",
+  "anti_leakage": "Zero domain overlap between train, val, and test splits",
+  "total_samples": 4754,
+  "distinct_domains": 3095,
+  "train_samples": 2852,
+  "val_samples": 950,
+  "test_samples": 952,
+  "train_domains_count": 1850,
+  "val_domains_count": 618,
+  "test_domains_count": 627,
+  "leaked_domains_count": 0,
+  "splits_sha256": {
+    "train": "4a2db015a378c074f8ca65fa6f0a6d08b790bf215abae6d5a813e92b36e3cdb4",
+    "val": "c7e7e0dfcc30556517044999871bd9d6b468c8f7e3eccbbc2b9851c4e7c6c78b",
+    "test": "01f242cf980e46e59347a11bc80a43e6b98b4e358e29c5b4fc73ecc7bae65e4d"
+  }
+}

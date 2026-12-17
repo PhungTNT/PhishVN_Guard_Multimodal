@@ -1,0 +1,654 @@
+{
+  "brands": [
+    {
+      "name": "Vietcombank",
+      "keywords": [
+        "vietcombank",
+        "vcbdigibank",
+        "vcb"
+      ]
+    },
+    {
+      "name": "VietinBank",
+      "keywords": [
+        "vietinbank",
+        "viettinbank"
+      ]
+    },
+    {
+      "name": "BIDV",
+      "keywords": [
+        "bidv"
+      ]
+    },
+    {
+      "name": "Agribank",
+      "keywords": [
+        "agribank"
+      ]
+    },
+    {
+      "name": "Techcombank",
+      "keywords": [
+        "techcombank",
+        "tcb"
+      ]
+    },
+    {
+      "name": "MB Bank",
+      "keywords": [
+        "mbbank"
+      ]
+    },
+    {
+      "name": "VPBank",
+      "keywords": [
+        "vpbank"
+      ]
+    },
+    {
+      "name": "ACB",
+      "keywords": [
+        "acb"
+      ]
+    },
+    {
+      "name": "Sacombank",
+      "keywords": [
+        "sacombank"
+      ]
+    },
+    {
+      "name": "TPBank",
+      "keywords": [
+        "tpbank"
+      ]
+    },
+    {
+      "name": "VIB",
+      "keywords": [
+        "vib"
+      ]
+    },
+    {
+      "name": "SHB",
+      "keywords": [
+        "shb"
+      ]
+    },
+    {
+      "name": "HDBank",
+      "keywords": [
+        "hdbank"
+      ]
+    },
+    {
+      "name": "OCB",
+      "keywords": [
+        "ocb"
+      ]
+    },
+    {
+      "name": "MSB",
+      "keywords": [
+        "msb",
+        "maritimebank"
+      ]
+    },
+    {
+      "name": "SeABank",
+      "keywords": [
+        "seabank"
+      ]
+    },
+    {
+      "name": "Eximbank",
+      "keywords": [
+        "eximbank"
+      ]
+    },
+    {
+      "name": "LPBank",
+      "keywords": [
+        "lpbank",
+        "lienvietpostbank",
+        "lienviet"
+      ]
+    },
+    {
+      "name": "SCB",
+      "keywords": [
+        "scb"
+      ]
+    },
+    {
+      "name": "ABBANK",
+      "keywords": [
+        "abbank"
+      ]
+    },
+    {
+      "name": "BAC A BANK",
+      "keywords": [
+        "bacabank",
+        "baca-bank"
+      ]
+    },
+    {
+      "name": "Nam A Bank",
+      "keywords": [
+        "namabank"
+      ]
+    },
+    {
+      "name": "PVcomBank",
+      "keywords": [
+        "pvcombank"
+      ]
+    },
+    {
+      "name": "VietABank",
+      "keywords": [
+        "vietabank"
+      ]
+    },
+    {
+      "name": "KienlongBank",
+      "keywords": [
+        "kienlongbank"
+      ]
+    },
+    {
+      "name": "Saigonbank",
+      "keywords": [
+        "saigonbank"
+      ]
+    },
+    {
+      "name": "NCB",
+      "keywords": [
+        "ncbbank",
+        "ncb-bank"
+      ]
+    },
+    {
+      "name": "BAOVIET Bank",
+      "keywords": [
+        "baovietbank"
+      ]
+    },
+    {
+      "name": "Vietbank",
+      "keywords": [
+        "vietbank"
+      ]
+    },
+    {
+      "name": "BVBank",
+      "keywords": [
+        "bvbank",
+        "vietcapitalbank"
+      ]
+    },
+    {
+      "name": "PGBank",
+      "keywords": [
+        "pgbank"
+      ]
+    },
+    {
+      "name": "Cake by VPBank",
+      "keywords": [
+        "cakebank",
+        "cake-bank"
+      ]
+    },
+    {
+      "name": "Timo",
+      "keywords": [
+        "timobank",
+        "timo-bank"
+      ]
+    },
+    {
+      "name": "Shinhan Bank Việt Nam",
+      "keywords": [
+        "shinhan"
+      ]
+    },
+    {
+      "name": "HSBC Việt Nam",
+      "keywords": [
+        "hsbc"
+      ]
+    },
+    {
+      "name": "UOB Việt Nam",
+      "keywords": [
+        "uob"
+      ]
+    },
+    {
+      "name": "NAPAS",
+      "keywords": [
+        "napas"
+      ]
+    },
+    {
+      "name": "Ngân hàng Nhà nước",
+      "keywords": [
+        "sbv",
+        "nganhangnhanuoc"
+      ]
+    },
+    {
+      "name": "MoMo",
+      "keywords": [
+        "momo"
+      ]
+    },
+    {
+      "name": "ZaloPay",
+      "keywords": [
+        "zalopay"
+      ]
+    },
+    {
+      "name": "VNPAY",
+      "keywords": [
+        "vnpay"
+      ]
+    },
+    {
+      "name": "ShopeePay",
+      "keywords": [
+        "shopeepay"
+      ]
+    },
+    {
+      "name": "Viettel Money",
+      "keywords": [
+        "viettelmoney",
+        "viettelpay"
+      ]
+    },
+    {
+      "name": "VNPT Money",
+      "keywords": [
+        "vnptmoney",
+        "vnptpay"
+      ]
+    },
+    {
+      "name": "FE CREDIT",
+      "keywords": [
+        "fecredit"
+      ]
+    },
+    {
+      "name": "Home Credit",
+      "keywords": [
+        "homecredit"
+      ]
+    },
+    {
+      "name": "F88",
+      "keywords": [
+        "f88"
+      ]
+    },
+    {
+      "name": "Cổng Dịch vụ công quốc gia",
+      "keywords": [
+        "dichvucong",
+        "dvcqg"
+      ]
+    },
+    {
+      "name": "VNeID",
+      "keywords": [
+        "vneid"
+      ]
+    },
+    {
+      "name": "Bộ Công an",
+      "keywords": [
+        "bocongan",
+        "congan"
+      ]
+    },
+    {
+      "name": "Thuế (Bộ Tài chính)",
+      "keywords": [
+        "thuedientu",
+        "tongcucthue",
+        "gdt",
+        "hoantienthue",
+        "hoanthue"
+      ]
+    },
+    {
+      "name": "Bảo hiểm xã hội Việt Nam",
+      "keywords": [
+        "baohiemxahoi",
+        "bhxh",
+        "vssid"
+      ]
+    },
+    {
+      "name": "Cổng TTĐT Chính phủ",
+      "keywords": [
+        "chinhphu"
+      ]
+    },
+    {
+      "name": "Cục CSGT",
+      "keywords": [
+        "csgt",
+        "phatnguoi"
+      ]
+    },
+    {
+      "name": "Cục Đăng kiểm Việt Nam",
+      "keywords": [
+        "dangkiem"
+      ]
+    },
+    {
+      "name": "Cục Quản lý xuất nhập cảnh",
+      "keywords": [
+        "xuatnhapcanh",
+        "evisa"
+      ]
+    },
+    {
+      "name": "Hải quan Việt Nam",
+      "keywords": [
+        "haiquan",
+        "customs"
+      ]
+    },
+    {
+      "name": "Toà án nhân dân",
+      "keywords": [
+        "toaan"
+      ]
+    },
+    {
+      "name": "Viện kiểm sát nhân dân tối cao",
+      "keywords": [
+        "vksndtc",
+        "vienkiemsat"
+      ]
+    },
+    {
+      "name": "Bộ Y tế",
+      "keywords": [
+        "boyte"
+      ]
+    },
+    {
+      "name": "Shopee",
+      "keywords": [
+        "shopee"
+      ]
+    },
+    {
+      "name": "Lazada",
+      "keywords": [
+        "lazada"
+      ]
+    },
+    {
+      "name": "Tiki",
+      "keywords": [
+        "tiki"
+      ]
+    },
+    {
+      "name": "TikTok",
+      "keywords": [
+        "tiktok",
+        "tiktokshop"
+      ]
+    },
+    {
+      "name": "Sendo",
+      "keywords": [
+        "sendo"
+      ]
+    },
+    {
+      "name": "Thế Giới Di Động",
+      "keywords": [
+        "thegioididong",
+        "tgdd"
+      ]
+    },
+    {
+      "name": "Điện Máy Xanh",
+      "keywords": [
+        "dienmayxanh"
+      ]
+    },
+    {
+      "name": "FPT Shop",
+      "keywords": [
+        "fptshop"
+      ]
+    },
+    {
+      "name": "Bách Hoá Xanh",
+      "keywords": [
+        "bachhoaxanh"
+      ]
+    },
+    {
+      "name": "WinMart",
+      "keywords": [
+        "winmart",
+        "vinmart"
+      ]
+    },
+    {
+      "name": "Co.opmart",
+      "keywords": [
+        "coopmart",
+        "co-opmart"
+      ]
+    },
+    {
+      "name": "Giao Hàng Nhanh",
+      "keywords": [
+        "ghn",
+        "giaohangnhanh"
+      ]
+    },
+    {
+      "name": "Giao Hàng Tiết Kiệm",
+      "keywords": [
+        "ghtk",
+        "giaohangtietkiem"
+      ]
+    },
+    {
+      "name": "Viettel Post",
+      "keywords": [
+        "viettelpost",
+        "vtpost",
+        "vtp"
+      ]
+    },
+    {
+      "name": "Bưu điện Việt Nam",
+      "keywords": [
+        "vnpost",
+        "buudien"
+      ]
+    },
+    {
+      "name": "J&T Express",
+      "keywords": [
+        "jtexpress",
+        "jnt"
+      ]
+    },
+    {
+      "name": "Ninja Van",
+      "keywords": [
+        "ninjavan"
+      ]
+    },
+    {
+      "name": "Be",
+      "keywords": [
+        "begroup",
+        "be-group"
+      ]
+    },
+    {
+      "name": "Viettel",
+      "keywords": [
+        "viettel"
+      ]
+    },
+    {
+      "name": "VinaPhone",
+      "keywords": [
+        "vinaphone"
+      ]
+    },
+    {
+      "name": "MobiFone",
+      "keywords": [
+        "mobifone"
+      ]
+    },
+    {
+      "name": "VNPT",
+      "keywords": [
+        "vnpt"
+      ]
+    },
+    {
+      "name": "FPT Telecom",
+      "keywords": [
+        "fpttelecom",
+        "fpt"
+      ]
+    },
+    {
+      "name": "EVN",
+      "keywords": [
+        "evn",
+        "dienluc",
+        "tiendien"
+      ]
+    },
+    {
+      "name": "Vietnam Airlines",
+      "keywords": [
+        "vietnamairlines",
+        "vnairlines"
+      ]
+    },
+    {
+      "name": "Vietjet Air",
+      "keywords": [
+        "vietjet"
+      ]
+    },
+    {
+      "name": "VinFast",
+      "keywords": [
+        "vinfast"
+      ]
+    },
+    {
+      "name": "Vinhomes",
+      "keywords": [
+        "vinhomes"
+      ]
+    },
+    {
+      "name": "Garena (Free Fire",
+      "keywords": [
+        "garena",
+        "freefire",
+        "lienquan"
+      ]
+    },
+    {
+      "name": "VNG / Zing",
+      "keywords": [
+        "zingplay",
+        "zingid",
+        "vng"
+      ]
+    },
+    {
+      "name": "Vietlott",
+      "keywords": [
+        "vietlott"
+      ]
+    },
+    {
+      "name": "Prudential Việt Nam",
+      "keywords": [
+        "prudential"
+      ]
+    },
+    {
+      "name": "Bảo Việt",
+      "keywords": [
+        "baoviet"
+      ]
+    },
+    {
+      "name": "SSI",
+      "keywords": [
+        "ssi"
+      ]
+    },
+    {
+      "name": "VNDIRECT",
+      "keywords": [
+        "vndirect"
+      ]
+    },
+    {
+      "name": "Facebook",
+      "keywords": [
+        "facebook"
+      ]
+    },
+    {
+      "name": "Zalo",
+      "keywords": [
+        "zalo"
+      ]
+    },
+    {
+      "name": "Google",
+      "keywords": [
+        "google",
+        "gmail"
+      ]
+    },
+    {
+      "name": "Apple (iCloud)",
+      "keywords": [
+        "icloud",
+        "appleid"
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "keywords": [
+        "microsoft",
+        "outlook",
+        "office365"
+      ]
+    }
+  ]
+}

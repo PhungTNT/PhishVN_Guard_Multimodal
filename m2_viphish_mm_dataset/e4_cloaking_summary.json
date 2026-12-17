@@ -1,0 +1,29 @@
+{
+  "generated_at_utc": "2026-12-04T18:13:55.368530+00:00",
+  "experiment": "E4_RQ3_Cloaking_Measurement_P1_vs_P2",
+  "total_pairs_evaluated": 301,
+  "overall_cloaked_count": 59,
+  "overall_cloaking_rate_pct": 19.6,
+  "phishing": {
+    "count": 201,
+    "cloaked_count": 44,
+    "cloaking_rate_pct": 21.89,
+    "p1_blocked_or_failed": 18,
+    "login_form_only_in_p2": 3,
+    "low_dom_sim": 25,
+    "low_visual_sim": 3,
+    "mean_dom_sim_p1_p2": 0.7924,
+    "mean_visual_sim_p1_p2": 0.8901
+  },
+  "benign": {
+    "count": 100,
+    "cloaked_count": 15,
+    "cloaking_rate_pct": 15.0,
+    "p1_blocked_or_failed": 11,
+    "login_form_only_in_p2": 9,
+    "low_dom_sim": 1,
+    "low_visual_sim": 2,
+    "mean_dom_sim_p1_p2": 0.8736,
+    "mean_visual_sim_p1_p2": 0.8775
+  }
+}

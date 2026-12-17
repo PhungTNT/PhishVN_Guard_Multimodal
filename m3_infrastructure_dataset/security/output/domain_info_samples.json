@@ -1,0 +1,843 @@
+[
+  {
+    "domain": "example.com",
+    "queried_at": "2026-10-19T17:32:54.812678+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "104.20.23.154",
+        "172.66.147.243"
+      ],
+      "aaaa": [
+        "2606:4700:10::6814:179a",
+        "2606:4700:10::ac42:93f3"
+      ],
+      "ns": [
+        "elliott.ns.cloudflare.com",
+        "hera.ns.cloudflare.com"
+      ],
+      "mx": [
+        ""
+      ],
+      "ttl": 234,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "example.com",
+      "registrar": "RESERVED-Internet Assigned Numbers Authority",
+      "created_at": "1995-08-14T04:00:00Z",
+      "expires_at": "2027-08-13T04:00:00Z",
+      "updated_at": "2026-08-14T08:01:43Z",
+      "domain_age_days": 11389,
+      "nameservers": [
+        "elliott.ns.cloudflare.com",
+        "hera.ns.cloudflare.com"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 13335,
+      "as_org": "CLOUDFLARENET",
+      "country": "CA",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "SSL Corporation",
+      "not_before": "2026-09-26T22:49:11+00:00",
+      "cert_age_days": 22,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "104.20.23.154",
+      "172.66.147.243"
+    ],
+    "ns_records": [
+      "elliott.ns.cloudflare.com",
+      "hera.ns.cloudflare.com"
+    ],
+    "mx_records": [
+      ""
+    ],
+    "domain_age_days": 11389,
+    "registrar": "RESERVED-Internet Assigned Numbers Authority",
+    "asn": 13335,
+    "ca_name": "SSL Corporation"
+  },
+  {
+    "domain": "google.com",
+    "queried_at": "2026-10-19T17:32:57.951508+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "142.250.197.46"
+      ],
+      "aaaa": [
+        "2404:6800:4003:c04::65",
+        "2404:6800:4003:c04::71",
+        "2404:6800:4003:c04::8a",
+        "2404:6800:4003:c04::8b"
+      ],
+      "ns": [
+        "ns1.google.com",
+        "ns2.google.com",
+        "ns3.google.com",
+        "ns4.google.com"
+      ],
+      "mx": [
+        "smtp.google.com"
+      ],
+      "ttl": 285,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "google.com",
+      "registrar": "MarkMonitor Inc.",
+      "created_at": "1997-09-15T04:00:00Z",
+      "expires_at": "2028-09-14T04:00:00Z",
+      "updated_at": "2019-09-09T15:39:04Z",
+      "domain_age_days": 10626,
+      "nameservers": [
+        "ns1.google.com",
+        "ns2.google.com",
+        "ns3.google.com",
+        "ns4.google.com"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited",
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 15169,
+      "as_org": "GOOGLE",
+      "country": "US",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Google Trust Services",
+      "not_before": "2026-09-28T18:38:01+00:00",
+      "cert_age_days": 20,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "142.250.197.46"
+    ],
+    "ns_records": [
+      "ns1.google.com",
+      "ns2.google.com",
+      "ns3.google.com",
+      "ns4.google.com"
+    ],
+    "mx_records": [
+      "smtp.google.com"
+    ],
+    "domain_age_days": 10626,
+    "registrar": "MarkMonitor Inc.",
+    "asn": 15169,
+    "ca_name": "Google Trust Services"
+  },
+  {
+    "domain": "github.com",
+    "queried_at": "2026-10-19T17:33:00.049827+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "20.205.243.166"
+      ],
+      "aaaa": [],
+      "ns": [
+        "dns1.p08.nsone.net",
+        "dns2.p08.nsone.net",
+        "dns3.p08.nsone.net",
+        "dns4.p08.nsone.net",
+        "ns-1283.awsdns-32.org",
+        "ns-1707.awsdns-21.co.uk",
+        "ns-421.awsdns-52.com",
+        "ns-520.awsdns-01.net"
+      ],
+      "mx": [
+        "github-com.mail.protection.outlook.com"
+      ],
+      "ttl": 36,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "github.com",
+      "registrar": "MarkMonitor Inc.",
+      "created_at": "2007-10-09T18:20:50Z",
+      "expires_at": "2028-10-09T18:20:50Z",
+      "updated_at": "2026-09-07T09:22:52Z",
+      "domain_age_days": 6949,
+      "nameservers": [
+        "dns1.p08.nsone.net",
+        "dns2.p08.nsone.net",
+        "dns3.p08.nsone.net",
+        "dns4.p08.nsone.net",
+        "ns-1283.awsdns-32.org",
+        "ns-1707.awsdns-21.co.uk",
+        "ns-421.awsdns-52.com",
+        "ns-520.awsdns-01.net"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 8075,
+      "as_org": "MICROSOFT-CORP-MSN-AS-BLOCK",
+      "country": "SG",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Sectigo Limited",
+      "not_before": "2026-09-01T00:00:00+00:00",
+      "cert_age_days": 48,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "20.205.243.166"
+    ],
+    "ns_records": [
+      "dns1.p08.nsone.net",
+      "dns2.p08.nsone.net",
+      "dns3.p08.nsone.net",
+      "dns4.p08.nsone.net",
+      "ns-1283.awsdns-32.org",
+      "ns-1707.awsdns-21.co.uk",
+      "ns-421.awsdns-52.com",
+      "ns-520.awsdns-01.net"
+    ],
+    "mx_records": [
+      "github-com.mail.protection.outlook.com"
+    ],
+    "domain_age_days": 6949,
+    "registrar": "MarkMonitor Inc.",
+    "asn": 8075,
+    "ca_name": "Sectigo Limited"
+  },
+  {
+    "domain": "cloudflare.com",
+    "queried_at": "2026-10-19T17:33:02.625983+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "104.16.132.229",
+        "104.16.133.229"
+      ],
+      "aaaa": [
+        "2606:4700::6810:84e5",
+        "2606:4700::6810:85e5"
+      ],
+      "ns": [
+        "ns3.cloudflare.com",
+        "ns4.cloudflare.com",
+        "ns5.cloudflare.com",
+        "ns6.cloudflare.com",
+        "ns7.cloudflare.com"
+      ],
+      "mx": [
+        "mxa-canary.global.inbound.cf-emailsecurity.net",
+        "mxb-canary.global.inbound.cf-emailsecurity.net",
+        "mxa.global.inbound.cf-emailsecurity.net",
+        "mxb.global.inbound.cf-emailsecurity.net"
+      ],
+      "ttl": 230,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "cloudflare.com",
+      "registrar": "Cloudflare, Inc.",
+      "created_at": "2009-02-17T22:07:54Z",
+      "expires_at": "2033-02-17T22:07:54Z",
+      "updated_at": "2024-01-09T16:45:28Z",
+      "domain_age_days": 6452,
+      "nameservers": [
+        "ns3.cloudflare.com",
+        "ns4.cloudflare.com",
+        "ns5.cloudflare.com",
+        "ns6.cloudflare.com",
+        "ns7.cloudflare.com"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited",
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 13335,
+      "as_org": "CLOUDFLARENET",
+      "country": "CA",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Google Trust Services",
+      "not_before": "2026-09-05T22:29:39+00:00",
+      "cert_age_days": 43,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "104.16.132.229",
+      "104.16.133.229"
+    ],
+    "ns_records": [
+      "ns3.cloudflare.com",
+      "ns4.cloudflare.com",
+      "ns5.cloudflare.com",
+      "ns6.cloudflare.com",
+      "ns7.cloudflare.com"
+    ],
+    "mx_records": [
+      "mxa-canary.global.inbound.cf-emailsecurity.net",
+      "mxb-canary.global.inbound.cf-emailsecurity.net",
+      "mxa.global.inbound.cf-emailsecurity.net",
+      "mxb.global.inbound.cf-emailsecurity.net"
+    ],
+    "domain_age_days": 6452,
+    "registrar": "Cloudflare, Inc.",
+    "asn": 13335,
+    "ca_name": "Google Trust Services"
+  },
+  {
+    "domain": "wikipedia.org",
+    "queried_at": "2026-10-19T17:33:04.699378+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "103.102.166.224"
+      ],
+      "aaaa": [
+        "2001:df2:e500:ed1a::1"
+      ],
+      "ns": [
+        "ns0.wikimedia.org",
+        "ns1.wikimedia.org",
+        "ns2.wikimedia.org"
+      ],
+      "mx": [
+        "mx-in1001.wikimedia.org",
+        "mx-in2001.wikimedia.org"
+      ],
+      "ttl": 32,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "wikipedia.org",
+      "registrar": "MarkMonitor Inc.",
+      "created_at": "2001-01-13T00:12:14.754Z",
+      "expires_at": "2027-01-13T00:12:14Z",
+      "updated_at": "2026-08-12T08:47:19.41Z",
+      "domain_age_days": 9410,
+      "nameservers": [
+        "ns0.wikimedia.org",
+        "ns1.wikimedia.org",
+        "ns2.wikimedia.org"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 14907,
+      "as_org": "WIKIMEDIA",
+      "country": "US",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Let's Encrypt",
+      "not_before": "2026-10-04T18:34:51+00:00",
+      "cert_age_days": 14,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "103.102.166.224"
+    ],
+    "ns_records": [
+      "ns0.wikimedia.org",
+      "ns1.wikimedia.org",
+      "ns2.wikimedia.org"
+    ],
+    "mx_records": [
+      "mx-in1001.wikimedia.org",
+      "mx-in2001.wikimedia.org"
+    ],
+    "domain_age_days": 9410,
+    "registrar": "MarkMonitor Inc.",
+    "asn": 14907,
+    "ca_name": "Let's Encrypt"
+  },
+  {
+    "domain": "python.org",
+    "queried_at": "2026-10-19T17:33:07.154022+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "151.101.0.223",
+        "151.101.128.223",
+        "151.101.192.223",
+        "151.101.64.223"
+      ],
+      "aaaa": [
+        "2a04:4e42:200::223",
+        "2a04:4e42:400::223",
+        "2a04:4e42:600::223",
+        "2a04:4e42::223"
+      ],
+      "ns": [
+        "ns-1134.awsdns-13.org",
+        "ns-2046.awsdns-63.co.uk",
+        "ns-484.awsdns-60.com",
+        "ns-981.awsdns-58.net"
+      ],
+      "mx": [
+        "mail.python.org"
+      ],
+      "ttl": 300,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "python.org",
+      "registrar": "Gandi SAS",
+      "created_at": "1995-03-27T05:00:00.545Z",
+      "expires_at": "2033-03-28T05:00:00Z",
+      "updated_at": "2026-08-12T05:01:11.536Z",
+      "domain_age_days": 11529,
+      "nameservers": [
+        "ns-1134.awsdns-13.org",
+        "ns-2046.awsdns-63.co.uk",
+        "ns-484.awsdns-60.com",
+        "ns-981.awsdns-58.net"
+      ],
+      "domain_status": [
+        "client transfer prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 54113,
+      "as_org": "FASTLY",
+      "country": "CA",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "GlobalSign nv-sa",
+      "not_before": "2026-01-13T13:03:46+00:00",
+      "cert_age_days": 279,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "151.101.0.223",
+      "151.101.128.223",
+      "151.101.192.223",
+      "151.101.64.223"
+    ],
+    "ns_records": [
+      "ns-1134.awsdns-13.org",
+      "ns-2046.awsdns-63.co.uk",
+      "ns-484.awsdns-60.com",
+      "ns-981.awsdns-58.net"
+    ],
+    "mx_records": [
+      "mail.python.org"
+    ],
+    "domain_age_days": 11529,
+    "registrar": "Gandi SAS",
+    "asn": 54113,
+    "ca_name": "GlobalSign nv-sa"
+  },
+  {
+    "domain": "microsoft.com",
+    "queried_at": "2026-10-19T17:33:10.274215+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "150.171.110.101"
+      ],
+      "aaaa": [
+        "2603:1061:14:166::1"
+      ],
+      "ns": [
+        "ns1-39.azure-dns.com",
+        "ns2-39.azure-dns.net",
+        "ns3-39.azure-dns.org",
+        "ns4-39.azure-dns.info"
+      ],
+      "mx": [
+        "microsoft-com.mail.protection.outlook.com"
+      ],
+      "ttl": 550,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "microsoft.com",
+      "registrar": "MarkMonitor Inc.",
+      "created_at": "1991-05-02T04:00:00Z",
+      "expires_at": "2027-05-03T04:00:00Z",
+      "updated_at": "2026-01-29T18:46:57Z",
+      "domain_age_days": 12954,
+      "nameservers": [
+        "ns1-39.azure-dns.com",
+        "ns2-39.azure-dns.net",
+        "ns3-39.azure-dns.org",
+        "ns4-39.azure-dns.info"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited",
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 8075,
+      "as_org": "MICROSOFT-CORP-MSN-AS-BLOCK",
+      "country": "US",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Microsoft Corporation",
+      "not_before": "2026-06-23T09:04:17+00:00",
+      "cert_age_days": 118,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "150.171.110.101"
+    ],
+    "ns_records": [
+      "ns1-39.azure-dns.com",
+      "ns2-39.azure-dns.net",
+      "ns3-39.azure-dns.org",
+      "ns4-39.azure-dns.info"
+    ],
+    "mx_records": [
+      "microsoft-com.mail.protection.outlook.com"
+    ],
+    "domain_age_days": 12954,
+    "registrar": "MarkMonitor Inc.",
+    "asn": 8075,
+    "ca_name": "Microsoft Corporation"
+  },
+  {
+    "domain": "apple.com",
+    "queried_at": "2026-10-19T17:33:12.546772+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "17.253.144.10"
+      ],
+      "aaaa": [
+        "2620:149:af0::10"
+      ],
+      "ns": [
+        "a.ns.apple.com",
+        "b.ns.apple.com",
+        "c.ns.apple.com",
+        "d.ns.apple.com"
+      ],
+      "mx": [
+        "mx-in.g.apple.com",
+        "mx-in-ma.apple.com",
+        "mx-in-rn.apple.com",
+        "mx-in-sg.apple.com",
+        "mx-in-hfd.apple.com",
+        "mx-in-vib.apple.com"
+      ],
+      "ttl": 860,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "apple.com",
+      "registrar": "Nom-iq Ltd. dba COM LAUDE",
+      "created_at": "1987-02-19T05:00:00Z",
+      "expires_at": "2027-02-20T05:00:00Z",
+      "updated_at": "2026-02-09T15:41:53Z",
+      "domain_age_days": 14487,
+      "nameservers": [
+        "a.ns.apple.com",
+        "b.ns.apple.com",
+        "c.ns.apple.com",
+        "d.ns.apple.com"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited",
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 714,
+      "as_org": "APPLE-ENGINEERING",
+      "country": "US",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Apple Inc.",
+      "not_before": "2026-09-30T15:28:37+00:00",
+      "cert_age_days": 19,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "17.253.144.10"
+    ],
+    "ns_records": [
+      "a.ns.apple.com",
+      "b.ns.apple.com",
+      "c.ns.apple.com",
+      "d.ns.apple.com"
+    ],
+    "mx_records": [
+      "mx-in.g.apple.com",
+      "mx-in-ma.apple.com",
+      "mx-in-rn.apple.com",
+      "mx-in-sg.apple.com",
+      "mx-in-hfd.apple.com",
+      "mx-in-vib.apple.com"
+    ],
+    "domain_age_days": 14487,
+    "registrar": "Nom-iq Ltd. dba COM LAUDE",
+    "asn": 714,
+    "ca_name": "Apple Inc."
+  },
+  {
+    "domain": "amazon.com",
+    "queried_at": "2026-10-19T17:33:14.989302+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "98.82.161.185",
+        "98.87.170.71",
+        "98.87.170.74"
+      ],
+      "aaaa": [],
+      "ns": [
+        "ns-1447.awsdns-52.org",
+        "ns-1707.awsdns-21.co.uk",
+        "ns-264.awsdns-33.com",
+        "ns-521.awsdns-01.net"
+      ],
+      "mx": [
+        "amazon-smtp.amazon.com"
+      ],
+      "ttl": 132,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "amazon.com",
+      "registrar": "MarkMonitor Inc.",
+      "created_at": "1994-11-01T05:00:00Z",
+      "expires_at": "2027-10-31T04:00:00Z",
+      "updated_at": "2026-07-31T19:44:05Z",
+      "domain_age_days": 11675,
+      "nameservers": [
+        "ns-1447.awsdns-52.org",
+        "ns-1707.awsdns-21.co.uk",
+        "ns-264.awsdns-33.com",
+        "ns-521.awsdns-01.net"
+      ],
+      "domain_status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited",
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 14618,
+      "as_org": "AMAZON-AES",
+      "country": "US",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "DigiCert Inc",
+      "not_before": "2026-09-20T00:00:00+00:00",
+      "cert_age_days": 29,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "98.82.161.185",
+      "98.87.170.71",
+      "98.87.170.74"
+    ],
+    "ns_records": [
+      "ns-1447.awsdns-52.org",
+      "ns-1707.awsdns-21.co.uk",
+      "ns-264.awsdns-33.com",
+      "ns-521.awsdns-01.net"
+    ],
+    "mx_records": [
+      "amazon-smtp.amazon.com"
+    ],
+    "domain_age_days": 11675,
+    "registrar": "MarkMonitor Inc.",
+    "asn": 14618,
+    "ca_name": "DigiCert Inc"
+  },
+  {
+    "domain": "ietf.org",
+    "queried_at": "2026-10-19T17:33:17.999737+00:00",
+    "cached": false,
+    "is_safe_target": true,
+    "block_reason": null,
+    "dns": {
+      "a": [
+        "104.16.44.99",
+        "104.16.45.99"
+      ],
+      "aaaa": [
+        "2606:4700::6810:2c63",
+        "2606:4700::6810:2d63"
+      ],
+      "ns": [
+        "jill.ns.cloudflare.com",
+        "ken.ns.cloudflare.com"
+      ],
+      "mx": [
+        "mx.ietf.org"
+      ],
+      "ttl": 300,
+      "status": "success",
+      "error": null
+    },
+    "rdap": {
+      "status": "success",
+      "domain": "ietf.org",
+      "registrar": "Cloudflare, Inc.",
+      "created_at": "1995-03-11T05:00:00.698Z",
+      "expires_at": "2031-03-12T05:00:00Z",
+      "updated_at": "2026-08-12T07:21:53.402Z",
+      "domain_age_days": 11545,
+      "nameservers": [
+        "jill.ns.cloudflare.com",
+        "ken.ns.cloudflare.com"
+      ],
+      "domain_status": [
+        "server delete prohibited",
+        "client transfer prohibited"
+      ],
+      "error": null
+    },
+    "whois_supplementary": null,
+    "network": {
+      "asn": 13335,
+      "as_org": "CLOUDFLARENET",
+      "country": "CA",
+      "status": "success",
+      "error": null
+    },
+    "tls": {
+      "issuer": "Google Trust Services",
+      "not_before": "2026-10-13T20:38:29+00:00",
+      "cert_age_days": 5,
+      "status": "success",
+      "error": null
+    },
+    "a_records": [
+      "104.16.44.99",
+      "104.16.45.99"
+    ],
+    "ns_records": [
+      "jill.ns.cloudflare.com",
+      "ken.ns.cloudflare.com"
+    ],
+    "mx_records": [
+      "mx.ietf.org"
+    ],
+    "domain_age_days": 11545,
+    "registrar": "Cloudflare, Inc.",
+    "asn": 13335,
+    "ca_name": "Google Trust Services"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "input": "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\LINH_TO_BAO_M3_REBUILT_NEW\\input\\thinh_m2_manifest.csv",
+  "current": {
+    "rows": 7,
+    "with_infrastructure": 0,
+    "rows_with_snapshot_evidence": 0,
+    "rows_with_failed_or_empty_infra_snapshot": 0,
+    "without_infrastructure": 7,
+    "by_label": {
+      "legit": 7
+    },
+    "infra_by_label": {
+      "legit": 0
+    },
+    "invalid_url_rows": 0,
+    "temporal_violation_count": 0,
+    "non_historical_snapshots": 0,
+    "usable_for_history": 0
+  },
+  "historical_snapshot_accepted": 0
+}

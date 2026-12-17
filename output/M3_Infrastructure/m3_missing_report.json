@@ -1,0 +1,81 @@
+{
+  "csv_rows": 5174,
+  "countries_filled": 2484,
+  "with_infrastructure": 2935,
+  "by_label": {
+    "benign": {
+      "rows": 2587,
+      "with_country": 1866,
+      "with_infrastructure": 2022
+    },
+    "phishing": {
+      "rows": 2587,
+      "with_country": 618,
+      "with_infrastructure": 913
+    }
+  },
+  "missing_values": {
+    "country": 2690,
+    "registrar": 4042,
+    "asn": 3077,
+    "as_org": 3091,
+    "ca_name": 3561,
+    "domain_age_days": 4029,
+    "dns_ttl": 2288,
+    "cert_age_days": 3561,
+    "dns_a_count": 2288,
+    "dns_ns_count": 2301,
+    "dns_mx_count": 2300
+  },
+  "statuses": {
+    "dns_status": {
+      "success": 2869,
+      "nxdomain": 2242,
+      "no_answer": 16,
+      "partial": 17,
+      "timeout": 18,
+      "error": 10,
+      "not_collected": 2
+    },
+    "rdap_status": {
+      "not_found": 4018,
+      "success": 1152,
+      "not_collected": 2,
+      "skipped": 2
+    },
+    "asn_status": {
+      "success": 2097,
+      "skipped": 2686,
+      "unavailable": 381,
+      "not_collected": 2,
+      "timeout": 8
+    },
+    "ca_status": {
+      "invalid_cert": 269,
+      "skipped": 2691,
+      "success": 1613,
+      "error": 89,
+      "timeout": 510,
+      "not_collected": 2
+    }
+  },
+  "csv_path": "F:\\DO AN\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA_FIXED\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA\\dist\\LINH_TO_BAO_M3_REBUILT\\infrastructure_features.csv",
+  "zip_path": "F:\\DO AN\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA_FIXED\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA\\dist\\LINH_TO_BAO_M3_REBUILT.zip",
+  "snapshot_lines": 12410,
+  "unique_hosts": 5170,
+  "hosts_needing_country_with_public_ip": 2486,
+  "hosts_without_public_ip": 2684,
+  "unique_ips_to_lookup": 1583,
+  "country_snapshots_appended": 2482,
+  "geoip_queries": {
+    "ripe": 1583,
+    "freeipapi": 441
+  },
+  "lookup_errors": {
+    "ripe: no unique country | freeipapi: ReadTimeout: The read operation timed out": 4
+  },
+  "rate_limited": false,
+  "backup_path": "F:\\DO AN\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA_FIXED\\PhishVN_Guard_Linh_M3_SNAPSHOT_IN_INFRA\\data\\processed\\m3_live_snapshots.jsonl.before_geoip.bak",
+  "not_historical_e3": true,
+  "note": "Null means not observed; IP geolocation is current, not a historical domain/owner country"
+}

@@ -1,0 +1,10 @@
+sample_id,url,label,split,dom_path,screenshot_path,observed_at
+viphish_tr_001,https://www.vietcombank.com.vn/personal,legitimate,train,samples/viphish_tr_001_dom.html,samples/viphish_tr_001_screenshot.png,2026-01-10T08:00:00Z
+viphish_tr_002,http://vietcombank-digibank-login.xyz/auth,phishing,train,samples/viphish_tr_002_dom.html,samples/viphish_tr_002_screenshot.png,2026-01-11T09:30:00Z
+viphish_tr_003,https://techcombank.com.vn/home,legitimate,train,samples/viphish_tr_003_dom.html,samples/viphish_tr_003_screenshot.png,2026-01-12T10:15:00Z
+viphish_tr_004,http://techcombank-smart-otp.top/xacnhan,phishing,train,samples/viphish_tr_004_dom.html,samples/viphish_tr_004_screenshot.png,2026-01-13T11:45:00Z
+viphish_val_001,https://dichvucong.gov.vn/p/home,legitimate,val,samples/viphish_val_001_dom.html,samples/viphish_val_001_screenshot.png,2026-01-20T14:20:00Z
+viphish_val_002,http://dichvucong-vneid-capnhat.online/install,phishing,val,samples/viphish_val_002_dom.html,samples/viphish_val_002_screenshot.png,2026-01-21T15:00:00Z
+viphish_te_001,https://momo.vn/chuyen-tien,legitimate,test,samples/viphish_te_001_dom.html,samples/viphish_te_001_screenshot.png,2026-02-01T09:00:00Z
+viphish_te_002,http://nhanthuong-trian-momo.cfd/qua-tang,phishing,test,samples/viphish_te_002_dom.html,samples/viphish_te_002_screenshot.png,2026-02-02T10:30:00Z
+viphish_te_003,http://thuedientu-gdt-hoanthue.club/app,phishing,test,samples/viphish_te_003_dom.html,samples/viphish_te_003_screenshot.png,2026-02-03T11:15:00Z

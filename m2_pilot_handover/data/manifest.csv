@@ -1,0 +1,8 @@
+sample_id,url,label,split,dom_path,screenshot_path,observed_at
+example_com_100680ad,https://example.com,legit,train,data/raw/example_com_100680ad/P2/DOM.html,data/raw/example_com_100680ad/P2/screenshot.png,2026-11-03T14:26:43.845011+00:00
+tuoitre_vn_1d74643b,https://tuoitre.vn,legit,train,data/raw/tuoitre_vn_1d74643b/P2/DOM.html,data/raw/tuoitre_vn_1d74643b/P2/screenshot.png,2026-11-03T14:27:15.366615+00:00
+thanhnien_vn_e3762358,https://thanhnien.vn,legit,train,data/raw/thanhnien_vn_e3762358/P2/DOM.html,data/raw/thanhnien_vn_e3762358/P2/screenshot.png,2026-11-03T14:27:31.360991+00:00
+dantri_com.vn_f8f94fbc,https://dantri.com.vn,legit,train,data/raw/dantri_com.vn_f8f94fbc/P2/DOM.html,data/raw/dantri_com.vn_f8f94fbc/P2/screenshot.png,2026-11-03T14:27:54.586609+00:00
+vietnamnet_vn_bf296051,https://vietnamnet.vn,legit,train,data/raw/vietnamnet_vn_bf296051/P2/DOM.html,data/raw/vietnamnet_vn_bf296051/P2/screenshot.png,2026-11-03T14:28:14.282984+00:00
+vtv_vn_1c02490d,https://vtv.vn,legit,test,data/raw/vtv_vn_1c02490d/P2/DOM.html,data/raw/vtv_vn_1c02490d/P2/screenshot.png,2026-11-03T14:28:40.421599+00:00
+github_com_050030a9,http://github.com,legit,test,data/raw/github_com_050030a9/P2/DOM.html,data/raw/github_com_050030a9/P2/screenshot.png,2026-11-03T14:29:12.554464+00:00

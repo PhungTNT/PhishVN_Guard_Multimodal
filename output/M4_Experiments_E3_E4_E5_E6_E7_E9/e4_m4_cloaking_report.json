@@ -1,0 +1,11 @@
+{
+  "generated_at_utc": "2026-12-04T19:08:39.974998+00:00",
+  "experiment": "E4_Full_RQ3_M4_Cloaking_Impact_301_Pairs",
+  "total_pairs": 301,
+  "phishing_cloaked_count": 44,
+  "phishing_non_cloaked_count": 157,
+  "recall_on_cloaked_phishing_p1_bot": 0.4545,
+  "recall_on_cloaked_phishing_p2_vn_desktop": 0.7955,
+  "recall_gain_p2_over_p1_on_cloaked": 0.3409,
+  "recall_on_non_cloaked_phishing_p2": 0.9299
+}

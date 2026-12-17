@@ -1,0 +1,600 @@
+{
+  "sample_id": "github_com_050030a9",
+  "requested_url": "http://github.com",
+  "final_url": "https://github.com/",
+  "redirect_chain": [
+    "http://github.com/",
+    "https://github.com/"
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://github.githubassets.com/assets/react-fa5e2e82e6e0ecc0.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-compiler-runtime-4610bd6d3de9c049.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/scheduler-58b860b049ca307c.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-dom-c7f52540bb6b77ed.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-dom-client-35b308126995de85.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-is-e0b593954b4706d8.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-jsx-runtime-4915cb0f5b3aff04.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-reconciler-8e99e505c4429605.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/global-banner-disable-132ae0025c23f8b4.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/light-0011b1fed09cb294.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/light_high_contrast-267ab2e12d3b7ade.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/dark-37b5e41810563d82.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/dark_high_contrast-d69295870cb5f203.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-primitives-bd624c4ec96b42e9.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-5e94d7f3a59af8da.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/global-539b2d66aef1a211.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/github-d4a7053a1b3b1731.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-6a35771d57d396aa.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/home-df64966d2549e9a4.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/high-contrast-cookie-e033406c222180ad.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/wp-runtime-7bd191d23c443eee.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-foundation-dd53b02b71f7faf7.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-runtime-8c5e7b5d752ad42c.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/fetch-utilities-3afb595febc068ae.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ser-009a75438b01406e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/environment-0514e851290b2c08.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-runtime.07f0637992b053e9.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/catalyst-0ca8f1578bf1bd4b.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/selector-observer-42724bb4b8f8adcf.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/relative-time-element-ffd9cc1f9a1b1b46.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/c0-1e2e19384081848f.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ja9-d90a5ec1e611d1be.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/zrm-d33a5ce7f7be61f7.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/3h2-f0248a66dc1114ab.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/t2x-17166e7f249ec20e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/z8j-0c47eec530dace42.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/hj-8a4bfcf7fc4787ca.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/wc-62fabfa4b66f8e67.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/github-elements-b8917aae4a033820.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/element-registry-0233761e5aebb966.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/runtime-helpers-1df5d39ea9266ff5.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/aria-live-fc4ba1ff17098d52.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/hotkey-f7545adaec1ac7c5.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-core-0df1a5e5e7d9887f.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/cc-0a15a77a12c8760d.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ew-588039f6544d8467.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/4t-5dc6ed557671109b.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/pb0-0f4c47eff91a1dd4.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/6ny-dcd7cc9a6df27d9e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/a5-1b5bd8436cfff69e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/9ks-183aa9f2861cc7c6.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/0r-fe57050c9f3c2b46.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/05-2391b2fdf5fcb8db.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/owj-b599b81d1df666b4.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/mv1-8b5f744a198b752d.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/eou-34136ba740c682ff.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/eon-d52204abd78bbf6e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/yga-8d5fd4c98a54145b.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/behaviors-2d77f5dccf47ad5c.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-core.d25dd785b12177b1.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/moy-96226f842ec983d3.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-essentials-5190746f71afff82.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-923d2f297b09b4c2.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/nc-6e35367516feac9c.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/qmp-b8679e4280db550a.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/t7l-107b97b3f9d70212.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/4u-a79db1ca3536547e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ns-c72fe4f574d397ec.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/sa-7351c88df97bc4fd.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/a3-1ee4aa02b48a7f29.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/t1r-e2b3144f606ac360.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/tjn-4dc355b6b4efbf9e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/h3-837c8aa2cf11ef54.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/qz-676110443ceae3d3.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/97-bdbace66b1cbf138.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/fz-55f0b57c183a7f39.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/mz-4889d46f2943a105.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/hlz-d85feaea6e7cabd1.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/d8-945c9b828736dfcd.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/b3h-92773b839d32690b.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ek-7310098d18371ca9.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/rxr-2be44cc93165ba15.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/mn-1ec9a1c3d75878df.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/g0-b4aad6fd935fb809.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/g40-20703e9677362050.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/zxp-5234157e10f2faf2.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/yg2-d897f14cc1db1af0.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/h4-2e0a88fff7dadc97.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/4n-c850568f6beb6d7d.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/d3-dda86d3f874545c4.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/l3-3992c0b9626ee4ca.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ls-8d5849fa667732ed.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/landing-pages-452e96cbff2094f1.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.ba034927734f385e.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-brand-css.786214fc545ca1a7.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/landing-pages.23046a2f5019c545.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/gw-df618921569ecccd.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/jf-12efc49f16a85bf2.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/keyboard-shortcuts-dialog-36887ef30f12e763.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/keyboard-shortcuts-dialog.1ad1273ae5264cb8.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/6m-84c7107c283bcd2e.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/j6-ae0331e2eb9211bc.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-global-banner-b1bb52cf36899c69.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-global-banner.8409e3631749850b.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-install-banner-partial-1259ad91eadcc2de.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-install-banner-partial.d69307e21a036c5b.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/xck-5c5d7c9bd76775c9.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/oc2-9bb47370035ab482.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/5m-99c562397bc31183.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/b1v-fd9d040a6f556b9a.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-header-01346175aae52184.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-header.471bea9bc316058f.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/platform-4ce65ae0bf273ce2.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/platform-dark-ac89fbf373737ed3.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/copilot-e2b89335a66dba00.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/copilot-dark-2b28403b6080e898.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/changelog-fd687bff072883b0.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/changelog-dark-b1c25ae971bd641b.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/universe-a98cd54821b27569.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.ba034927734f385e.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-brand-css.786214fc545ca1a7.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.ba034927734f385e.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.ba034927734f385e.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-brand-css.786214fc545ca1a7.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/universe-a98cd54821b27569.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-9ccb55275227c79b036824fc/b44aaf40a80735ae613a6db469af23c1/ducky-shadows.png",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ducky-4e03ac3720f4beec.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://videos.ctfassets.net/8aevphvgewt8/home2026-3dcc2aca8e40da43ab84976a/5f02591047cc01c623fc6f88cac45f04/hero-light.mp4",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-54f60880b50fc4f3dd58664c/93f6ece677753bd92783c83be822c11a/customerStories-logo-1.png",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-ee80fe7e404e91c8cc36a694/305e5172e2be7c8f4fe892749b6ef1f7/customerStories-logo-2.png",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-83dad3db95e672cf42b0b8a7/257d4c955412f570cd0887fb6416807d/customerStories-logo-3.png",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/dor-964c39fb780ab61c.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/k0-ef1b3dbe18212832.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-footer-fbc0debb7e31f055.js",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.ba034927734f385e.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-9ccb55275227c79b036824fc/b44aaf40a80735ae613a6db469af23c1/ducky-shadows.png",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-brand-css.786214fc545ca1a7.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-footer.4eb04e94eae889cd.module.css",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ducky-4e03ac3720f4beec.png",
+      "reason": "Domain githubassets.com not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-b17779d9c397600fd2e474ec/7e8d52a5198a249bb43e75264315aa46/features-platform-1-light.jpg",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-f082bde14020cf9a254ad301/0f22c55bd03d2a22e5d10a107ef6c7c3/features-platform-2-light.jpg",
+      "reason": "Domain ctfassets.net not in allowlist"
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-f219a9a3d6c0f82c274b944d/0488e71e548eb40d92d9c7b292cd9dd7/features-ways-1-light.jpg",
+      "reason": "Domain ctfassets.net not in allowlist"
+    }
+  ],
+  "observed_at": "2026-11-03T17:34:11.573907+00:00",
+  "profile": "P4",
+  "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "js_enabled": true,
+  "ip_class": "vn_lab_ip",
+  "ip_class_verified": false,
+  "http_status": 200,
+  "status": "success",
+  "error": null,
+  "artifacts": {
+    "dom": "success",
+    "screenshot": "success"
+  }
+}

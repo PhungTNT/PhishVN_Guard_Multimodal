@@ -1,0 +1,440 @@
+{
+  "contract": "phishvn-guard-api",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "servers": [
+    {
+      "url": "http://127.0.0.1:8765",
+      "note": "Chỉ loopback; không bind 0.0.0.0"
+    }
+  ],
+  "endpoints": {
+    "POST /v1/analyze": {
+      "content_type": "application/json",
+      "request": "#/schemas/AnalyzeRequest",
+      "responses": {
+        "200": "#/schemas/AnalyzeResponse",
+        "400": "#/schemas/ErrorResponse",
+        "413": "#/schemas/ErrorResponse",
+        "500": "#/schemas/ErrorResponse",
+        "429": "#/schemas/ErrorResponse"
+      }
+    },
+    "GET /health": {
+      "response": {
+        "status": "ok|degraded",
+        "version": "object như AnalyzeResponse.version"
+      }
+    }
+  },
+  "limits": {
+    "url_max_chars": 2048,
+    "dom_max_chars": 1000000,
+    "image_base64_max_chars": 4000000,
+    "body_max_bytes": 6000000,
+    "target_latency_ms": 2000
+  },
+  "schemas": {
+    "AnalyzeRequest": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "AnalyzeRequest",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "token",
+        "url"
+      ],
+      "properties": {
+        "token": {
+          "type": "string",
+          "minLength": 32,
+          "maxLength": 128,
+          "description": "Token sinh khi cài đặt tiện ích; so sánh hằng thời gian ở server."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
+          "maxLength": 2048
+        },
+        "dom": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 1000000,
+          "description": "outerHTML sau khi render (document.documentElement.outerHTML)."
+        },
+        "viewport_image": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "mime",
+            "data_base64"
+          ],
+          "properties": {
+            "mime": {
+              "enum": [
+                "image/png",
+                "image/jpeg"
+              ]
+            },
+            "data_base64": {
+              "type": "string",
+              "maxLength": 4000000,
+              "description": "Base64 thuần, không có tiền tố data:"
+            },
+            "width": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4096
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4096
+            }
+          }
+        }
+      }
+    },
+    "AnalyzeResponse": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "AnalyzeResponse",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request_id",
+        "is_phishing",
+        "confidence",
+        "reasons",
+        "infrastructure",
+        "version",
+        "latency_ms",
+        "is_mock"
+      ],
+      "properties": {
+        "request_id": {
+          "type": "string"
+        },
+        "is_phishing": {
+          "type": "boolean",
+          "description": "true => tiện ích hiện cảnh báo."
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Xác suất lừa đảo từ mô hình hợp nhất."
+        },
+        "brand": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Thương hiệu bị mạo danh (nếu nhận ra)."
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "message",
+              "severity"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "pattern": "^[A-Z][A-Z0-9_]{2,40}$"
+              },
+              "message": {
+                "type": "string",
+                "maxLength": 300,
+                "description": "Tiếng Việt, hiển thị trực tiếp cho người dùng."
+              },
+              "severity": {
+                "enum": [
+                  "low",
+                  "medium",
+                  "high"
+                ]
+              },
+              "evidence": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "infrastructure": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "domain": {
+              "type": "string",
+              "description": "Tên miền đăng ký (eTLD+1)"
+            },
+            "dns": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "properties": {
+                "a": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "format": "ipv4"
+                  }
+                },
+                "aaaa": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "format": "ipv6"
+                  }
+                },
+                "ns": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "ttl": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "whois": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "properties": {
+                "registrar": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "created_at": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date-time"
+                },
+                "domain_age_days": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            },
+            "network": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "properties": {
+                "asn": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "as_org": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "country": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "pattern": "^[A-Z]{2}$"
+                }
+              }
+            },
+            "tls": {
+              "type": [
+                "object",
+                "null"
+              ],
+              "properties": {
+                "issuer": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "not_before": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date-time"
+                },
+                "cert_age_days": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              }
+            },
+            "source": {
+              "enum": [
+                "live",
+                "cache",
+                "unavailable"
+              ],
+              "description": "Nguồn dữ liệu; 'unavailable' nghĩa là mọi trường trên có thể null."
+            }
+          }
+        },
+        "version": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "api",
+            "schema",
+            "model",
+            "kb"
+          ],
+          "properties": {
+            "api": {
+              "type": "string",
+              "pattern": "^\\d+\\.\\d+\\.\\d+$"
+            },
+            "schema": {
+              "type": "string"
+            },
+            "model": {
+              "type": "string"
+            },
+            "kb": {
+              "type": "string"
+            }
+          }
+        },
+        "latency_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "is_mock": {
+          "type": "boolean",
+          "description": "true = kết quả giả lập (mock); false = mô hình AI đã chạy thật."
+        }
+      }
+    },
+    "ErrorResponse": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "title": "ErrorResponse",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error"
+      ],
+      "properties": {
+        "error": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "code",
+            "message",
+            "request_id"
+          ],
+          "properties": {
+            "code": {
+              "type": "string"
+            },
+            "message": {
+              "type": "string"
+            },
+            "request_id": {
+              "type": "string"
+            },
+            "details": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "field": {
+                    "type": "string"
+                  },
+                  "issue": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "errors": {
+    "400": {
+      "codes": [
+        "INVALID_REQUEST",
+        "INVALID_URL",
+        "INVALID_TOKEN",
+        "UNSUPPORTED_SCHEMA"
+      ],
+      "meaning": "Request sai định dạng, thiếu trường, URL không phải http(s), token sai hoặc schema_version không hỗ trợ.",
+      "client_action": "Không retry. Hiện trạng thái 'chưa kiểm tra', ghi log cục bộ (request_id). INVALID_TOKEN → mở trang cài đặt lại."
+    },
+    "413": {
+      "codes": [
+        "PAYLOAD_TOO_LARGE"
+      ],
+      "meaning": "Body vượt giới hạn (DOM > 1.000.000 ký tự, ảnh > 4.000.000 ký tự base64, hoặc tổng > ~6 MB).",
+      "client_action": "Gửi lại 1 lần theo thang giảm dần: bỏ dom → bỏ ảnh → chỉ url. Nếu vẫn 413, bỏ qua trang."
+    },
+    "500": {
+      "codes": [
+        "INTERNAL_ERROR"
+      ],
+      "meaning": "Lỗi phía server (mô hình, parser, dịch vụ DNS).",
+      "client_action": "Retry tối đa 1 lần sau 500–1000 ms (jitter). Vẫn lỗi → fail-open: không chặn trang, báo 'chưa kiểm tra được'. Không retry liên tục."
+    }
+  },
+  "examples": {
+    "request": {
+      "token": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "url": "https://example.com",
+      "dom": "<html></html>",
+      "viewport_image": null
+    },
+    "response_note": "is_mock=true; confidence=0 không phải xác suất từ mô hình"
+  },
+  "error_codes": {
+    "INVALID_REQUEST": 400,
+    "INVALID_URL": 400,
+    "INVALID_TOKEN": 400,
+    "PAYLOAD_TOO_LARGE": 413,
+    "RATE_LIMITED": 429,
+    "INTERNAL_ERROR": 500,
+    "HTTP_ERROR": "404/405"
+  }
+}

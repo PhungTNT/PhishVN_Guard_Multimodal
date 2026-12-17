@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PhishVN Guard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body data-mode="welcome">
+  <main class="app">
+    <header class="header">
+      <img class="brand-icon" src="assets/icons/icon_default_48.png" alt="">
+      <div class="brand"><strong>PhishVN Guard</strong><small>Bảo vệ duyệt web thời gian thực</small></div>
+      <button id="reload" class="icon-btn" type="button" title="Quét lại trang hiện tại" aria-label="Quét lại trang hiện tại">↻</button>
+    </header>
+    <section id="statusCard" class="hero" aria-live="polite">
+      <div id="statusSymbol" class="symbol">?</div>
+      <div class="hero-text"><h1 id="statusTitle">Chưa phân tích</h1><p id="statusDescription">Đang khởi tạo kiểm tra trang web…</p></div>
+    </section>
+    <div class="mascot-wrap"><img id="mascot" src="assets/mascots/mascot_welcome.png" alt="PhishVN Guard"></div>
+    <section class="url-box">
+      <div class="eyebrow">WEBSITE HIỆN TẠI</div>
+      <div class="hostline"><span class="globe">◎</span><strong id="hostname">Đang đọc URL…</strong></div>
+      <p id="url" class="url" title=""></p>
+    </section>
+    <button id="scanBtn" class="scan-btn" type="button">Quét lại trang này <span>→</span></button>
+    <section class="result-box">
+      <div class="score-line"><b>Mức độ rủi ro</b><strong id="score">—<small>/100</small></strong></div>
+      <div class="track"><div id="progress" class="progress"></div></div>
+      <div class="reasons-title">Chi tiết đánh giá</div>
+      <ul id="reasons"><li>Đang chờ kết quả phân tích.</li></ul>
+      <button id="detailBtn" class="detail-btn" type="button" hidden>Thông số kỹ thuật <span>›</span></button>
+      <div id="details" class="details" hidden></div>
+      <button id="allowBtn" class="allow-btn" type="button" hidden>Báo cáo trang hợp lệ (Cho phép tên miền)</button>
+    </section>
+    <p class="privacy" id="privacy">🔒 Dữ liệu trang web được phân tích cục bộ trên thiết bị, không gửi ra máy chủ bên ngoài.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "active_count": 2935,
+  "total": 5174,
+  "by_label": {
+    "benign": {
+      "all": 2587,
+      "active": 2022
+    },
+    "phishing": {
+      "all": 2587,
+      "active": 913
+    }
+  },
+  "warning": "Active-only subset is selection-biased and post-observation; NOT valid historical E3 evaluation."
+}

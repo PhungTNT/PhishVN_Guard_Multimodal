@@ -1,0 +1,9 @@
+﻿sample_id,profile,status,retry_count,error,metadata_path
+ncsc_gov.vn_1e292e90,P1,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://covid19.ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_1e292e90/P1/metadata.json
+ncsc_gov.vn_1e292e90,P2,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://covid19.ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_1e292e90/P2/metadata.json
+ncsc_gov.vn_1e292e90,P3,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://covid19.ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_1e292e90/P3/metadata.json
+ncsc_gov.vn_1e292e90,P4,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://covid19.ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_1e292e90/P4/metadata.json
+ncsc_gov.vn_d68ed633,P1,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_d68ed633/P1/metadata.json
+ncsc_gov.vn_d68ed633,P2,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_d68ed633/P2/metadata.json
+ncsc_gov.vn_d68ed633,P3,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_d68ed633/P3/metadata.json
+ncsc_gov.vn_d68ed633,P4,error,2,"Page.goto: Timeout 20000ms exceeded. Call log:   - navigating to ""https://ncsc.gov.vn/"", waiting until ""domcontentloaded"" ",data/phishvn_crawl_test/ncsc_gov.vn_d68ed633/P4/metadata.json

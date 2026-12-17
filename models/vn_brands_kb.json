@@ -1,0 +1,808 @@
+{
+  "version": "1.0.0",
+  "total_brands": 100,
+  "last_updated": "2026-11-03",
+  "description": "Knowledge Base 100 thương hiệu Việt Nam hay bị mạo danh (Ngân hàng, Fintech, TMĐT, OTT, Dịch vụ công, Chứng khoán)",
+  "brands": [
+    {
+      "id": "vietcombank",
+      "name": "Vietcombank",
+      "category": "banking",
+      "official_domains": ["vietcombank.com.vn", "vcb.com.vn"],
+      "keywords": ["vietcombank", "vcb", "digibank", "vcb digibank"],
+      "logo_signature": "vcb_green_lotus"
+    },
+    {
+      "id": "bidv",
+      "name": "BIDV",
+      "category": "banking",
+      "official_domains": ["bidv.com.vn"],
+      "keywords": ["bidv", "smartbanking", "bidv smartbanking"],
+      "logo_signature": "bidv_cyan_star"
+    },
+    {
+      "id": "vietinbank",
+      "name": "VietinBank",
+      "category": "banking",
+      "official_domains": ["vietinbank.vn", "vietinbank.com.vn"],
+      "keywords": ["vietinbank", "viettinbank", "ipay", "vietinbank ipay"],
+      "logo_signature": "vietinbank_blue_red"
+    },
+    {
+      "id": "agribank",
+      "name": "Agribank",
+      "category": "banking",
+      "official_domains": ["agribank.com.vn"],
+      "keywords": ["agribank", "emobile banking", "nong nghiep"],
+      "logo_signature": "agribank_maroon_rice"
+    },
+    {
+      "id": "techcombank",
+      "name": "Techcombank",
+      "category": "banking",
+      "official_domains": ["techcombank.com", "techcombank.com.vn"],
+      "keywords": ["techcombank", "tcb", "techcombank mobile", "fastebank"],
+      "logo_signature": "techcombank_red_two_squares"
+    },
+    {
+      "id": "mbbank",
+      "name": "MB Bank",
+      "category": "banking",
+      "official_domains": ["mbbank.com.vn"],
+      "keywords": ["mbbank", "mb bank", "ngan hang quan doi"],
+      "logo_signature": "mbbank_blue_red_star"
+    },
+    {
+      "id": "vpbank",
+      "name": "VPBank",
+      "category": "banking",
+      "official_domains": ["vpbank.com.vn", "neo.vpbank.com.vn"],
+      "keywords": ["vpbank", "vpbank neo", "neo vpbank"],
+      "logo_signature": "vpbank_green_flower"
+    },
+    {
+      "id": "acb",
+      "name": "ACB",
+      "category": "banking",
+      "official_domains": ["acb.com.vn"],
+      "keywords": ["acb", "acb one", "a chau", "ngan hang a chau"],
+      "logo_signature": "acb_blue_circle"
+    },
+    {
+      "id": "tpbank",
+      "name": "TPBank",
+      "category": "banking",
+      "official_domains": ["tpb.vn", "tpbank.com.vn"],
+      "keywords": ["tpbank", "tien phong", "tpb"],
+      "logo_signature": "tpbank_purple_triangle"
+    },
+    {
+      "id": "sacombank",
+      "name": "Sacombank",
+      "category": "banking",
+      "official_domains": ["sacombank.com.vn", "sacombank.com"],
+      "keywords": ["sacombank", "mplus", "sacombank pay"],
+      "logo_signature": "sacombank_blue_gold"
+    },
+    {
+      "id": "hdbank",
+      "name": "HDBank",
+      "category": "banking",
+      "official_domains": ["hdbank.com.vn"],
+      "keywords": ["hdbank", "hd bank", "phat trien tp hcm"],
+      "logo_signature": "hdbank_red_yellow_star"
+    },
+    {
+      "id": "vib",
+      "name": "VIB",
+      "category": "banking",
+      "official_domains": ["vib.com.vn"],
+      "keywords": ["vib", "vib myonline", "quoc te vib"],
+      "logo_signature": "vib_blue_orange"
+    },
+    {
+      "id": "shb",
+      "name": "SHB",
+      "category": "banking",
+      "official_domains": ["shb.com.vn"],
+      "keywords": ["shb", "sai gon ha noi"],
+      "logo_signature": "shb_orange_blue"
+    },
+    {
+      "id": "msb",
+      "name": "MSB",
+      "category": "banking",
+      "official_domains": ["msb.com.vn"],
+      "keywords": ["msb", "hang hai", "maritime bank"],
+      "logo_signature": "msb_orange_dot"
+    },
+    {
+      "id": "ocb",
+      "name": "OCB",
+      "category": "banking",
+      "official_domains": ["ocb.com.vn"],
+      "keywords": ["ocb", "phuong dong", "ocb omni"],
+      "logo_signature": "ocb_green_gold"
+    },
+    {
+      "id": "seabank",
+      "name": "SeABank",
+      "category": "banking",
+      "official_domains": ["seabank.com.vn"],
+      "keywords": ["seabank", "dong nam a"],
+      "logo_signature": "seabank_red_white"
+    },
+    {
+      "id": "namabank",
+      "name": "Nam A Bank",
+      "category": "banking",
+      "official_domains": ["namabank.com.vn"],
+      "keywords": ["namabank", "nam a bank"],
+      "logo_signature": "namabank_yellow_blue"
+    },
+    {
+      "id": "bacabank",
+      "name": "Bac A Bank",
+      "category": "banking",
+      "official_domains": ["baca-bank.vn", "bacabank.com.vn"],
+      "keywords": ["bacabank", "bac a bank"],
+      "logo_signature": "bacabank_brown_gold"
+    },
+    {
+      "id": "vietcapital",
+      "name": "BVBank",
+      "category": "banking",
+      "official_domains": ["bvbank.net.vn", "vietcapitalbank.com.vn"],
+      "keywords": ["bvbank", "vietcapital", "ban viet"],
+      "logo_signature": "bvbank_blue_gradient"
+    },
+    {
+      "id": "lpbank",
+      "name": "LPBank",
+      "category": "banking",
+      "official_domains": ["lpbank.com.vn", "lienvietpostbank.com.vn"],
+      "keywords": ["lpbank", "lienvietpostbank", "loc phat"],
+      "logo_signature": "lpbank_gold_yellow"
+    },
+    {
+      "id": "kienlongbank",
+      "name": "Kienlongbank",
+      "category": "banking",
+      "official_domains": ["kienlongbank.com"],
+      "keywords": ["kienlongbank", "kien long"],
+      "logo_signature": "kienlong_red_green"
+    },
+    {
+      "id": "baovietbank",
+      "name": "BAOVIET Bank",
+      "category": "banking",
+      "official_domains": ["baovietbank.com.vn"],
+      "keywords": ["baovietbank", "bao viet bank"],
+      "logo_signature": "baoviet_blue_triangle"
+    },
+    {
+      "id": "pvcombank",
+      "name": "PVcomBank",
+      "category": "banking",
+      "official_domains": ["pvcombank.com.vn"],
+      "keywords": ["pvcombank", "dai chung"],
+      "logo_signature": "pvcom_yellow_blue"
+    },
+    {
+      "id": "saigonbank",
+      "name": "Saigonbank",
+      "category": "banking",
+      "official_domains": ["saigonbank.com.vn"],
+      "keywords": ["saigonbank", "sai gon cong thuong"],
+      "logo_signature": "saigonbank_red_gold"
+    },
+    {
+      "id": "pgbank",
+      "name": "PG Bank",
+      "category": "banking",
+      "official_domains": ["pgbank.com.vn"],
+      "keywords": ["pgbank", "xang dau petrolimex"],
+      "logo_signature": "pgbank_blue_orange"
+    },
+    {
+      "id": "ncb",
+      "name": "NCB",
+      "category": "banking",
+      "official_domains": ["ncb-bank.vn"],
+      "keywords": ["ncb", "quoc dan", "navi bank"],
+      "logo_signature": "ncb_blue_red"
+    },
+    {
+      "id": "shinhanbank",
+      "name": "Shinhan Bank VN",
+      "category": "banking",
+      "official_domains": ["shinhan.com.vn"],
+      "keywords": ["shinhan", "shinhanbank"],
+      "logo_signature": "shinhan_blue_bird"
+    },
+    {
+      "id": "wooribank",
+      "name": "Woori Bank VN",
+      "category": "banking",
+      "official_domains": ["woori.com.vn"],
+      "keywords": ["wooribank", "woori"],
+      "logo_signature": "woori_cyan_circle"
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC Vietnam",
+      "category": "banking",
+      "official_domains": ["hsbc.com.vn"],
+      "keywords": ["hsbc", "hsbc vietnam"],
+      "logo_signature": "hsbc_red_white_hex"
+    },
+    {
+      "id": "standardchartered",
+      "name": "Standard Chartered VN",
+      "category": "banking",
+      "official_domains": ["sc.com"],
+      "keywords": ["standard chartered", "scb global"],
+      "logo_signature": "sc_blue_green"
+    },
+    {
+      "id": "uob",
+      "name": "UOB Vietnam",
+      "category": "banking",
+      "official_domains": ["uob.com.vn"],
+      "keywords": ["uob", "uob vietnam"],
+      "logo_signature": "uob_red_blue_stripes"
+    },
+    {
+      "id": "scb",
+      "name": "SCB Bank",
+      "category": "banking",
+      "official_domains": ["scb.com.vn"],
+      "keywords": ["scb", "sai gon thuong tin"],
+      "logo_signature": "scb_blue_square"
+    },
+    {
+      "id": "dongabank",
+      "name": "DongA Bank",
+      "category": "banking",
+      "official_domains": ["dongabank.com.vn"],
+      "keywords": ["dongabank", "dong a"],
+      "logo_signature": "dongabank_blue_sun"
+    },
+    {
+      "id": "momo",
+      "name": "MoMo",
+      "category": "fintech",
+      "official_domains": ["momo.vn"],
+      "keywords": ["momo", "vi momo", "vi dien tu momo"],
+      "logo_signature": "momo_pink_square"
+    },
+    {
+      "id": "zalopay",
+      "name": "ZaloPay",
+      "category": "fintech",
+      "official_domains": ["zalopay.vn"],
+      "keywords": ["zalopay", "zalo pay", "vi zalopay"],
+      "logo_signature": "zalopay_blue_green"
+    },
+    {
+      "id": "vnpay",
+      "name": "VNPay",
+      "category": "fintech",
+      "official_domains": ["vnpay.vn", "vnpayqr.vn"],
+      "keywords": ["vnpay", "vnpayqr", "cong thanh toan vnpay"],
+      "logo_signature": "vnpay_blue_red_v"
+    },
+    {
+      "id": "viettelmoney",
+      "name": "Viettel Money",
+      "category": "fintech",
+      "official_domains": ["viettelmoney.vn", "viettelpay.vn"],
+      "keywords": ["viettel money", "viettelpay", "viettel pay"],
+      "logo_signature": "viettel_red_v"
+    },
+    {
+      "id": "shopeepay",
+      "name": "ShopeePay",
+      "category": "fintech",
+      "official_domains": ["shopeepay.vn", "airpay.vn"],
+      "keywords": ["shopeepay", "shopee pay", "airpay"],
+      "logo_signature": "shopeepay_orange_wallet"
+    },
+    {
+      "id": "moca",
+      "name": "Moca",
+      "category": "fintech",
+      "official_domains": ["moca.vn"],
+      "keywords": ["moca", "grab moca"],
+      "logo_signature": "moca_green_circle"
+    },
+    {
+      "id": "payoo",
+      "name": "Payoo",
+      "category": "fintech",
+      "official_domains": ["payoo.vn"],
+      "keywords": ["payoo", "vi payoo"],
+      "logo_signature": "payoo_blue_p"
+    },
+    {
+      "id": "vnptmoney",
+      "name": "VNPT Money",
+      "category": "fintech",
+      "official_domains": ["vnptmoney.vn", "vnptpay.vn"],
+      "keywords": ["vnpt money", "vnpt pay"],
+      "logo_signature": "vnpt_blue_globe"
+    },
+    {
+      "id": "vimo",
+      "name": "VIMO",
+      "category": "fintech",
+      "official_domains": ["vimo.vn"],
+      "keywords": ["vimo", "vi dien tu vimo"],
+      "logo_signature": "vimo_blue_v"
+    },
+    {
+      "id": "gpay",
+      "name": "G-Pay",
+      "category": "fintech",
+      "official_domains": ["g-pay.vn"],
+      "keywords": ["g-pay", "gpay"],
+      "logo_signature": "gpay_red_letter"
+    },
+    {
+      "id": "smartpay",
+      "name": "SmartPay",
+      "category": "fintech",
+      "official_domains": ["smartpayvn.com"],
+      "keywords": ["smartpay", "smart pay"],
+      "logo_signature": "smartpay_blue_wave"
+    },
+    {
+      "id": "appotapay",
+      "name": "AppotaPay",
+      "category": "fintech",
+      "official_domains": ["appotapay.com"],
+      "keywords": ["appotapay", "appota"],
+      "logo_signature": "appota_orange_shield"
+    },
+    {
+      "id": "ninepay",
+      "name": "9Pay",
+      "category": "fintech",
+      "official_domains": ["9pay.vn"],
+      "keywords": ["9pay", "vi 9pay"],
+      "logo_signature": "9pay_cyan_nine"
+    },
+    {
+      "id": "timo",
+      "name": "Timo",
+      "category": "fintech",
+      "official_domains": ["timo.vn"],
+      "keywords": ["timo", "timo digital bank"],
+      "logo_signature": "timo_purple_heart"
+    },
+    {
+      "id": "cake",
+      "name": "Cake by VPBank",
+      "category": "fintech",
+      "official_domains": ["cake.vn"],
+      "keywords": ["cake by vpbank", "cake"],
+      "logo_signature": "cake_pink_yellow"
+    },
+    {
+      "id": "tnex",
+      "name": "TNEX",
+      "category": "fintech",
+      "official_domains": ["tnex.com.vn"],
+      "keywords": ["tnex", "tnex msv"],
+      "logo_signature": "tnex_cyan_blue"
+    },
+    {
+      "id": "finhay",
+      "name": "Finhay",
+      "category": "fintech",
+      "official_domains": ["finhay.com.vn"],
+      "keywords": ["finhay", "dau tu finhay"],
+      "logo_signature": "finhay_green_plant"
+    },
+    {
+      "id": "tikop",
+      "name": "Tikop",
+      "category": "fintech",
+      "official_domains": ["tikop.vn"],
+      "keywords": ["tikop", "tich luy tikop"],
+      "logo_signature": "tikop_blue_circle"
+    },
+    {
+      "id": "infina",
+      "name": "Infina",
+      "category": "fintech",
+      "official_domains": ["infina.vn"],
+      "keywords": ["infina", "dau tu infina"],
+      "logo_signature": "infina_purple_i"
+    },
+    {
+      "id": "vietqr",
+      "name": "VietQR",
+      "category": "fintech",
+      "official_domains": ["vietqr.vn", "napas.com.vn"],
+      "keywords": ["vietqr", "chuyen khoan vietqr", "ma vietqr", "napas"],
+      "logo_signature": "vietqr_blue_red"
+    },
+    {
+      "id": "shopee",
+      "name": "Shopee",
+      "category": "ecommerce",
+      "official_domains": ["shopee.vn"],
+      "keywords": ["shopee", "shopee mall", "shopee vietnam"],
+      "logo_signature": "shopee_orange_bag"
+    },
+    {
+      "id": "lazada",
+      "name": "Lazada",
+      "category": "ecommerce",
+      "official_domains": ["lazada.vn"],
+      "keywords": ["lazada", "lazmall", "lazada vietnam"],
+      "logo_signature": "lazada_blue_heart"
+    },
+    {
+      "id": "tiki",
+      "name": "Tiki",
+      "category": "ecommerce",
+      "official_domains": ["tiki.vn"],
+      "keywords": ["tiki", "tikinow", "tiki trading"],
+      "logo_signature": "tiki_blue_smile"
+    },
+    {
+      "id": "sendo",
+      "name": "Sendo",
+      "category": "ecommerce",
+      "official_domains": ["sendo.vn"],
+      "keywords": ["sendo", "sen do", "sen mall"],
+      "logo_signature": "sendo_red_lotus"
+    },
+    {
+      "id": "tiktokshop",
+      "name": "TikTok Shop",
+      "category": "ecommerce",
+      "official_domains": ["tiktok.com"],
+      "keywords": ["tiktok shop", "shop tiktok"],
+      "logo_signature": "tiktok_music_note"
+    },
+    {
+      "id": "thegioididong",
+      "name": "The Gioi Di Dong",
+      "category": "retail",
+      "official_domains": ["thegioididong.com"],
+      "keywords": ["thegioididong", "tgdd"],
+      "logo_signature": "tgdd_yellow_circle_person"
+    },
+    {
+      "id": "dienmayxanh",
+      "name": "Dien May Xanh",
+      "category": "retail",
+      "official_domains": ["dienmayxanh.com"],
+      "keywords": ["dienmayxanh", "dmx"],
+      "logo_signature": "dmx_blue_circle_person"
+    },
+    {
+      "id": "fptshop",
+      "name": "FPT Shop",
+      "category": "retail",
+      "official_domains": ["fptshop.com.vn", "fpt.com.vn"],
+      "keywords": ["fptshop", "fpt shop", "fpt telecom"],
+      "logo_signature": "fpt_tricolor_blue_orange_green"
+    },
+    {
+      "id": "cellphones",
+      "name": "CellphoneS",
+      "category": "retail",
+      "official_domains": ["cellphones.com.vn"],
+      "keywords": ["cellphones", "cellphone s", "schannel"],
+      "logo_signature": "cellphones_red_white"
+    },
+    {
+      "id": "viettelstore",
+      "name": "Viettel Store",
+      "category": "retail",
+      "official_domains": ["viettelstore.vn"],
+      "keywords": ["viettelstore", "viettel store"],
+      "logo_signature": "viettel_red_store"
+    },
+    {
+      "id": "hoanghamobile",
+      "name": "Hoang Ha Mobile",
+      "category": "retail",
+      "official_domains": ["hoanghamobile.com"],
+      "keywords": ["hoanghamobile", "hoang ha"],
+      "logo_signature": "hoangha_green_logo"
+    },
+    {
+      "id": "bachhoaxanh",
+      "name": "Bach Hoa Xanh",
+      "category": "retail",
+      "official_domains": ["bachhoaxanh.com"],
+      "keywords": ["bachhoaxanh", "bhx"],
+      "logo_signature": "bhx_green_gold"
+    },
+    {
+      "id": "winmart",
+      "name": "WinMart",
+      "category": "retail",
+      "official_domains": ["winmart.vn"],
+      "keywords": ["winmart", "vinmart", "masan winmart"],
+      "logo_signature": "winmart_red_white"
+    },
+    {
+      "id": "hasaki",
+      "name": "Hasaki",
+      "category": "retail",
+      "official_domains": ["hasaki.vn"],
+      "keywords": ["hasaki", "my pham hasaki"],
+      "logo_signature": "hasaki_green_white"
+    },
+    {
+      "id": "concung",
+      "name": "Con Cung",
+      "category": "retail",
+      "official_domains": ["concung.com"],
+      "keywords": ["concung", "con cung"],
+      "logo_signature": "concung_pink_white"
+    },
+    {
+      "id": "zalo",
+      "name": "Zalo",
+      "category": "social",
+      "official_domains": ["zalo.me", "id.zalo.me", "chat.zalo.me"],
+      "keywords": ["zalo", "zalo chat", "zalo web", "vng zalo"],
+      "logo_signature": "zalo_blue_cloud"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "social",
+      "official_domains": ["telegram.org", "t.me", "web.telegram.org"],
+      "keywords": ["telegram", "t.me", "telegram messenger"],
+      "logo_signature": "telegram_blue_paperplane"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "category": "social",
+      "official_domains": ["facebook.com", "fb.com", "m.facebook.com"],
+      "keywords": ["facebook", "meta", "fb login"],
+      "logo_signature": "fb_blue_circle_f"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "category": "platform",
+      "official_domains": ["google.com", "google.com.vn", "accounts.google.com"],
+      "keywords": ["google", "gmail", "google account"],
+      "logo_signature": "google_four_color_g"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "platform",
+      "official_domains": ["apple.com", "icloud.com", "appleid.apple.com"],
+      "keywords": ["apple", "icloud", "apple id"],
+      "logo_signature": "apple_silhouette"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "category": "platform",
+      "official_domains": ["microsoft.com", "live.com", "login.microsoftonline.com"],
+      "keywords": ["microsoft", "outlook", "office365"],
+      "logo_signature": "microsoft_four_squares"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "category": "social",
+      "official_domains": ["tiktok.com"],
+      "keywords": ["tiktok", "tik tok"],
+      "logo_signature": "tiktok_note_glow"
+    },
+    {
+      "id": "dichvucong",
+      "name": "Cổng Dịch vụ công Quốc gia",
+      "category": "government",
+      "official_domains": ["dichvucong.gov.vn"],
+      "keywords": ["dichvucong", "dich vu cong", "cong dich vu cong"],
+      "logo_signature": "gov_national_emblem"
+    },
+    {
+      "id": "vneid",
+      "name": "VNeID (Bộ Công An)",
+      "category": "government",
+      "official_domains": ["vneid.gov.vn", "bocongan.gov.vn"],
+      "keywords": ["vneid", "dinh danh dien tu", "can cuoc cong dan", "bo cong an"],
+      "logo_signature": "vneid_red_star_shield"
+    },
+    {
+      "id": "chinhphu",
+      "name": "Cổng Thông tin Chính phủ",
+      "category": "government",
+      "official_domains": ["chinhphu.vn", "baochinhphu.vn"],
+      "keywords": ["chinhphu", "thong tin chinh phu"],
+      "logo_signature": "gov_emblem_gold"
+    },
+    {
+      "id": "thuedientu",
+      "name": "Thuế điện tử (Tổng cục Thuế)",
+      "category": "government",
+      "official_domains": ["thuedientu.gdt.gov.vn", "gdt.gov.vn"],
+      "keywords": ["thuedientu", "tong cuc thue", "etax", "nop thue"],
+      "logo_signature": "gdt_yellow_seal"
+    },
+    {
+      "id": "baohiemxahoi",
+      "name": "Bảo hiểm Xã hội VN (VssID)",
+      "category": "government",
+      "official_domains": ["baohiemxahoi.gov.vn", "vssid.baohiemxahoi.gov.vn"],
+      "keywords": ["baohiemxahoi", "bhxh", "vssid"],
+      "logo_signature": "bhxh_blue_lotus"
+    },
+    {
+      "id": "bocongan",
+      "name": "Bộ Công An",
+      "category": "government",
+      "official_domains": ["bocongan.gov.vn"],
+      "keywords": ["bocongan", "bo cong an", "canh sat"],
+      "logo_signature": "bca_shield_gold_star"
+    },
+    {
+      "id": "mic",
+      "name": "Bộ Thông tin và Truyền thông",
+      "category": "government",
+      "official_domains": ["mic.gov.vn", "ais.gov.vn", "chongluadao.vn"],
+      "keywords": ["mic", "bo tt&tt", "cuc an toan thong tin"],
+      "logo_signature": "mic_blue_emblem"
+    },
+    {
+      "id": "moh",
+      "name": "Bộ Y tế",
+      "category": "government",
+      "official_domains": ["moh.gov.vn"],
+      "keywords": ["moh", "bo y te", "tiem chung"],
+      "logo_signature": "moh_caduceus_red"
+    },
+    {
+      "id": "qltt",
+      "name": "Tổng cục Quản lý Thị trường",
+      "category": "government",
+      "official_domains": ["dms.gov.vn"],
+      "keywords": ["quan ly thi truong", "qltt"],
+      "logo_signature": "qltt_shield_star"
+    },
+    {
+      "id": "evn",
+      "name": "Tập đoàn Điện lực Việt Nam (EVN)",
+      "category": "utility",
+      "official_domains": ["evn.com.vn", "cskh.evnhcmc.vn", "cskh.evnhanoi.vn", "cskh.evnspc.vn", "cskh.evnnpc.vn", "cskh.evncpc.vn"],
+      "keywords": ["evn", "dien luc", "hoa don tien dien", "cskh evn"],
+      "logo_signature": "evn_blue_yellow_lighting"
+    },
+    {
+      "id": "vnpt",
+      "name": "Tập đoàn Bưu chính Viễn thông (VNPT)",
+      "category": "telecom",
+      "official_domains": ["vnpt.com.vn", "vinaphone.com.vn"],
+      "keywords": ["vnpt", "vinaphone", "vina phone"],
+      "logo_signature": "vnpt_blue_orbit"
+    },
+    {
+      "id": "viettel",
+      "name": "Tập đoàn Viettel",
+      "category": "telecom",
+      "official_domains": ["viettel.vn", "vietteltelecom.vn"],
+      "keywords": ["viettel", "viettel telecom", "my viettel"],
+      "logo_signature": "viettel_red_oval"
+    },
+    {
+      "id": "mobifone",
+      "name": "Tổng công ty Mobifone",
+      "category": "telecom",
+      "official_domains": ["mobifone.vn"],
+      "keywords": ["mobifone", "mobi", "my mobifone"],
+      "logo_signature": "mobi_blue_red_dot"
+    },
+    {
+      "id": "vietnamobile",
+      "name": "Vietnamobile",
+      "category": "telecom",
+      "official_domains": ["vietnamobile.com.vn"],
+      "keywords": ["vietnamobile", "vietnam mobile"],
+      "logo_signature": "vnm_orange_circle"
+    },
+    {
+      "id": "ssi",
+      "name": "Chứng khoán SSI",
+      "category": "securities",
+      "official_domains": ["ssi.com.vn"],
+      "keywords": ["ssi", "chung khoan ssi", "iboard"],
+      "logo_signature": "ssi_blue_gold"
+    },
+    {
+      "id": "vndirect",
+      "name": "Chứng khoán VNDIRECT",
+      "category": "securities",
+      "official_domains": ["vndirect.com.vn"],
+      "keywords": ["vndirect", "chung khoan vndirect", "dstock"],
+      "logo_signature": "vndirect_orange_circle"
+    },
+    {
+      "id": "vps",
+      "name": "Chứng khoán VPS",
+      "category": "securities",
+      "official_domains": ["vps.com.vn"],
+      "keywords": ["vps", "smartone", "chung khoan vps"],
+      "logo_signature": "vps_red_white"
+    },
+    {
+      "id": "tcbs",
+      "name": "Techcom Securities (TCBS)",
+      "category": "securities",
+      "official_domains": ["tcbs.com.vn"],
+      "keywords": ["tcbs", "tcopen", "tcmarket"],
+      "logo_signature": "tcbs_red_squares"
+    },
+    {
+      "id": "mbs",
+      "name": "Chứng khoán MB (MBS)",
+      "category": "securities",
+      "official_domains": ["mbs.com.vn"],
+      "keywords": ["mbs", "chung khoan mb"],
+      "logo_signature": "mbs_blue_red"
+    },
+    {
+      "id": "hsc",
+      "name": "Chứng khoán TP.HCM (HSC)",
+      "category": "securities",
+      "official_domains": ["hsc.com.vn"],
+      "keywords": ["hsc", "chung khoan hsc", "myhsc"],
+      "logo_signature": "hsc_blue_white"
+    },
+    {
+      "id": "baoviet",
+      "name": "Tập đoàn Bảo Việt",
+      "category": "insurance",
+      "official_domains": ["baoviet.com.vn"],
+      "keywords": ["baoviet", "bao viet", "bao hiem bao viet"],
+      "logo_signature": "baoviet_blue_triangle"
+    },
+    {
+      "id": "prudential",
+      "name": "Prudential Vietnam",
+      "category": "insurance",
+      "official_domains": ["prudential.com.vn"],
+      "keywords": ["prudential", "bao hiem prudential"],
+      "logo_signature": "prudential_red_face"
+    },
+    {
+      "id": "manulife",
+      "name": "Manulife Vietnam",
+      "category": "insurance",
+      "official_domains": ["manulife.com.vn"],
+      "keywords": ["manulife", "bao hiem manulife"],
+      "logo_signature": "manulife_green_box"
+    },
+    {
+      "id": "daiichi",
+      "name": "Dai-ichi Life Vietnam",
+      "category": "insurance",
+      "official_domains": ["dai-ichi-life.com.vn"],
+      "keywords": ["dai-ichi", "dai ichi life"],
+      "logo_signature": "daiichi_red_shield"
+    },
+    {
+      "id": "sunlife",
+      "name": "Sun Life Vietnam",
+      "category": "insurance",
+      "official_domains": ["sunlife.com.vn"],
+      "keywords": ["sun life", "sunlife"],
+      "logo_signature": "sunlife_yellow_sun"
+    }
+  ]
+}

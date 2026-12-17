@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>PhishVN Guard | Kiểm tra URL</title>
+  <link rel="stylesheet" href="/web/site.css">
+</head>
+<body>
+ <main class="shell">
+   <header><div class="brand"><span class="logo" aria-hidden="true">🛡️</span><span>PhishVN <strong>Guard</strong></span></div><span class="tag">Bản thử nghiệm nghiên cứu</span></header>
+   <section class="hero"><div class="eyebrow">AN TOÀN THÔNG TIN CHO NGƯỜI VIỆT</div><h1>Kiểm tra đường dẫn <em>đáng ngờ</em></h1><p>Nhập một URL để sàng lọc dấu hiệu lừa đảo bằng hệ thống PhishVN Guard. Kết quả chỉ mang tính hỗ trợ, không chứng nhận website an toàn.</p></section>
+   <section class="panel" aria-label="Kiểm tra URL">
+     <form id="check-form"><label for="website-url">Địa chỉ website</label><div class="input-row"><input id="website-url" type="url" required placeholder="https://example.com" autocomplete="url" spellcheck="false" maxlength="2048" inputmode="url"><button id="check-button" type="submit">Kiểm tra <span aria-hidden="true">→</span></button></div></form>
+     <p class="hint">Chỉ gửi địa chỉ URL khi bạn bấm Kiểm tra. Không nhập đường dẫn chứa mật khẩu, mã đăng nhập hay dữ liệu cá nhân.</p>
+   </section>
+   <section class="result" id="result" aria-live="polite" hidden><div class="result-top"><span class="result-icon" id="result-icon" aria-hidden="true">?</span><div><span class="result-label">KẾT QUẢ SÀNG LỌC</span><h2 id="result-title">Đang kiểm tra…</h2></div></div><p id="result-explanation"></p><ul id="reasons"></ul><div class="meta" id="result-meta"></div></section>
+   <footer>PhishVN Guard · Bản nghiên cứu thử nghiệm · Không nhập thông tin nhạy cảm vào trang đáng ngờ. <span>Phiên bản phát hiện đang được phát triển.</span></footer>
+ </main>
+ <script src="/web/site.js" defer></script>
+</body>
+</html>

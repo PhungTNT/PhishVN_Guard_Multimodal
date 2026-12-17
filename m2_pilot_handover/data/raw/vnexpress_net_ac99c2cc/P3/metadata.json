@@ -1,0 +1,20 @@
+{
+  "sample_id": "vnexpress_net_ac99c2cc",
+  "requested_url": "https://vnexpress.net",
+  "final_url": "https://vnexpress.net/",
+  "redirect_chain": [
+    "https://vnexpress.net/"
+  ],
+  "observed_at": "2026-11-03T14:27:01.753936+00:00",
+  "profile": "P3",
+  "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "js_enabled": false,
+  "ip_class": "vn_lab_ip",
+  "http_status": 200,
+  "status": "success",
+  "error": null
+}

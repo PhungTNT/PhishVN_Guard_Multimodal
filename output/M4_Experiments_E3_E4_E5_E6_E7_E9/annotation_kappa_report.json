@@ -1,0 +1,24 @@
+{
+  "computed_at_utc": "2026-12-04T19:16:39.535836+00:00",
+  "protocol": "dual_channel_5fold_oof_multimodal_verification_full_3001",
+  "domain_leakage_pct": 0.0,
+  "verifier_1_description": "Curated threat-intelligence & official VN allowlist provenance channel",
+  "verifier_2_description": "5-Fold StratifiedGroupKFold OOF Multimodal Cross-Verifier (17 URL lexical + PhoBERT DOM + Brand/Form/Hosting, 0% domain overlap)",
+  "total_annotated_count": 3001,
+  "agreement_count": 2917,
+  "agreement_rate_pct": 97.2,
+  "disagreement_adjudicated_count": 84,
+  "cohens_kappa": 0.9371,
+  "meets_proposal_threshold_0_80": true,
+  "confusion_matrix_v1_vs_v2": {
+    "both_phishing_1_1": 960,
+    "both_benign_0_0": 1957,
+    "v1_phishing_v2_benign_1_0": 41,
+    "v1_benign_v2_phishing_0_1": 43
+  },
+  "tier_distribution": {
+    "benign_verified": 2000,
+    "tier_1": 497,
+    "tier_2": 504
+  }
+}

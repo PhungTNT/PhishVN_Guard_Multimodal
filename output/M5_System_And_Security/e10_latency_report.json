@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-04T19:56:06.393154+00:00",
+  "experiment": "E10_EndToEnd_FastAPI_CPU_Latency_500_Pages",
+  "endpoint": "POST /v1/analyze",
+  "device": "CPU",
+  "requests_sent": 500,
+  "http_200_success": 500,
+  "mean_ms": 238.42,
+  "median_p50_ms": 252.21,
+  "p90_ms": 276.32,
+  "p95_ms": 285.43,
+  "p99_ms": 315.43,
+  "max_ms": 410.38,
+  "proposal_target_ms": 2000.0,
+  "meets_proposal_target_under_2s": true
+}

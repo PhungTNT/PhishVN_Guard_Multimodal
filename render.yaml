@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: phishvn-api-preview
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-cloud.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: PHISHVN_PUBLIC_API
+        value: "1"

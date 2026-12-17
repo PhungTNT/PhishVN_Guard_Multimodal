@@ -1,0 +1,139 @@
+{
+  "generated_at_utc": "2026-12-04T19:35:35.154841+00:00",
+  "experiment": "E1_RQ1_CT_Early_Warning_LeadTime_And_Precision",
+  "monitored_vn_brands_count": 100,
+  "official_domains_allowlisted": 143,
+  "lead_time_analysis_vn_phishing_certs": {
+    "evaluated_phishing_certs_with_timestamps": 218,
+    "median_lead_time_hours": 905.5,
+    "median_lead_time_days": 37.73,
+    "median_lead_time_95ci_hours": [
+      823.11,
+      975.45
+    ],
+    "q25_hours": 472.06,
+    "q75_hours": 1960.47,
+    "iqr_hours": 1488.41,
+    "hypothesis_median_gt_0_supported": true,
+    "certs_issued_within_7d_count": 24,
+    "certs_issued_within_30d_count": 82,
+    "certs_issued_within_30d_pct": 37.61,
+    "top_certificate_authorities": [
+      [
+        "Let's Encrypt",
+        80
+      ],
+      [
+        "Google Trust Services",
+        60
+      ],
+      [
+        "none",
+        31
+      ],
+      [
+        "GoDaddy.com",
+        25
+      ],
+      [
+        "DigiCert Inc",
+        7
+      ],
+      [
+        "ZeroSSL GmbH",
+        5
+      ],
+      [
+        "Amazon",
+        3
+      ],
+      [
+        "Sectigo Limited",
+        2
+      ],
+      [
+        "SSL Corporation",
+        2
+      ],
+      [
+        "Aliyun Computing Co, Ltd.",
+        1
+      ]
+    ]
+  },
+  "ct_brand_alert_precision_evaluation": {
+    "total_unique_domains_evaluated": 4866,
+    "alerts_triggered": 225,
+    "true_positives_phishing": 182,
+    "false_positives_benign": 43,
+    "precision": 0.8089,
+    "precision_wilson_95ci_pct": [
+      75.25,
+      85.49
+    ],
+    "false_positive_rate_on_benign": 0.0137,
+    "recall_on_all_phishing_domains": 0.1058,
+    "top_15_alerted_vn_brands": [
+      [
+        "techcombank",
+        29
+      ],
+      [
+        "scb",
+        20
+      ],
+      [
+        "acb",
+        15
+      ],
+      [
+        "garena",
+        13
+      ],
+      [
+        "shopee",
+        12
+      ],
+      [
+        "vpbank",
+        11
+      ],
+      [
+        "dienmayxanh",
+        9
+      ],
+      [
+        "agribank",
+        9
+      ],
+      [
+        "vietinbank",
+        9
+      ],
+      [
+        "tpbank",
+        9
+      ],
+      [
+        "bidv",
+        7
+      ],
+      [
+        "sacombank",
+        5
+      ],
+      [
+        "napas",
+        4
+      ],
+      [
+        "facebook",
+        4
+      ],
+      [
+        "hdbank",
+        3
+      ]
+    ]
+  }
+}

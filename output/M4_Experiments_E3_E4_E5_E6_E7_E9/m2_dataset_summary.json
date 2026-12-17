@@ -1,0 +1,190 @@
+{
+  "generated_at_utc": "2026-12-04T18:13:10.300059+00:00",
+  "dataset_name": "ViPhish-MM_3000_M2_Handover",
+  "collection_window_utc": {
+    "start": "2026-12-04T13:38:10.532908+00:00",
+    "end": "2026-12-04T17:10:37.832240+00:00"
+  },
+  "temporal_holdout_post_2025_02_18": true,
+  "total_unique_live_urls": 3001,
+  "total_profile_captures": 3562,
+  "captures_by_profile": {
+    "P2": 3001,
+    "P1": 273,
+    "P3": 288
+  },
+  "phishing_stats": {
+    "total": 1001,
+    "tier_1_explicit_evidence": 497,
+    "tier_2_suspicious_other": 504,
+    "vn_context_count": 465,
+    "vn_dom_text_count": 277,
+    "has_login_form_count": 269,
+    "brand_identified_count": 266,
+    "novel_vs_m4_train_count": 721,
+    "by_source": {
+      "live_phishtank_online": 761,
+      "local_linh_tinnhiemmang": 110,
+      "live_openphish": 85,
+      "local_goi2_manifest": 31,
+      "live_phishing_db_active": 14
+    },
+    "top_20_brands": [
+      [
+        "google",
+        117
+      ],
+      [
+        "facebook",
+        25
+      ],
+      [
+        "garena",
+        18
+      ],
+      [
+        "apple",
+        13
+      ],
+      [
+        "shopee",
+        13
+      ],
+      [
+        "microsoft",
+        11
+      ],
+      [
+        "roblox",
+        10
+      ],
+      [
+        "amazon",
+        7
+      ],
+      [
+        "telegram",
+        6
+      ],
+      [
+        "viettel",
+        6
+      ],
+      [
+        "agribank",
+        6
+      ],
+      [
+        "dienmayxanh",
+        5
+      ],
+      [
+        "binance",
+        3
+      ],
+      [
+        "netflix",
+        3
+      ],
+      [
+        "docusign",
+        3
+      ],
+      [
+        "dhl",
+        2
+      ],
+      [
+        "vnpay",
+        2
+      ],
+      [
+        "techcombank",
+        2
+      ],
+      [
+        "instagram",
+        2
+      ],
+      [
+        "bidv",
+        1
+      ]
+    ],
+    "top_15_vn_brands": [
+      [
+        "google",
+        117
+      ],
+      [
+        "facebook",
+        25
+      ],
+      [
+        "garena",
+        18
+      ],
+      [
+        "apple",
+        13
+      ],
+      [
+        "shopee",
+        13
+      ],
+      [
+        "microsoft",
+        11
+      ],
+      [
+        "viettel",
+        6
+      ],
+      [
+        "agribank",
+        6
+      ],
+      [
+        "dienmayxanh",
+        5
+      ],
+      [
+        "vnpay",
+        2
+      ],
+      [
+        "techcombank",
+        2
+      ],
+      [
+        "bidv",
+        1
+      ],
+      [
+        "tiki",
+        1
+      ],
+      [
+        "mbbank",
+        1
+      ],
+      [
+        "vietnamairlines",
+        1
+      ]
+    ]
+  },
+  "benign_stats": {
+    "total": 2000,
+    "vn_context_count": 2000,
+    "vn_dom_text_count": 1623,
+    "dot_vn_domain_count": 1609,
+    "novel_vs_m4_train_count": 1943,
+    "by_source": {
+      "local_goi2_manifest": 1262,
+      "local_linh_tinnhiem_web": 349,
+      "local_linh_tranco_vn": 305,
+      "local_linh_tinnhiem_org": 84
+    }
+  }
+}

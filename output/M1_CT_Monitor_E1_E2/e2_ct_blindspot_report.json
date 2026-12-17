@@ -1,0 +1,61 @@
+{
+  "generated_at_utc": "2026-12-04T19:35:34.752869+00:00",
+  "experiment": "E2_RQ1_CT_Monitor_BlindSpot_Analysis",
+  "viphish_mm_1001_live_phishing": {
+    "total_phishing": 1001,
+    "http_only_count": 233,
+    "http_only_pct": 23.28,
+    "http_only_wilson_95ci": [
+      20.76,
+      25.99
+    ],
+    "shared_wildcard_hosting_count": 278,
+    "shared_wildcard_hosting_pct": 27.77,
+    "shared_wildcard_wilson_95ci": [
+      25.09,
+      30.63
+    ],
+    "dedicated_https_observable_count": 490,
+    "dedicated_https_observable_pct": 48.95,
+    "total_ct_blindspot_count": 511,
+    "total_ct_blindspot_pct": 51.05,
+    "total_ct_blindspot_wilson_95ci": [
+      47.95,
+      54.14
+    ]
+  },
+  "viphish_mm_vn_context_phishing": {
+    "total_phishing": 465,
+    "http_only_count": 155,
+    "http_only_pct": 33.33,
+    "http_only_wilson_95ci": [
+      29.2,
+      37.74
+    ],
+    "shared_wildcard_hosting_count": 113,
+    "shared_wildcard_hosting_pct": 24.3,
+    "shared_wildcard_wilson_95ci": [
+      20.62,
+      28.4
+    ],
+    "dedicated_https_observable_count": 197,
+    "dedicated_https_observable_pct": 42.37,
+    "total_ct_blindspot_count": 268,
+    "total_ct_blindspot_pct": 57.63,
+    "total_ct_blindspot_wilson_95ci": [
+      53.1,
+      62.05
+    ]
+  },
+  "m3_913_active_vn_phishing_tls_probe": {
+    "total_domains": 913,
+    "tls_certificate_present_count": 167,
+    "tls_certificate_present_pct": 18.29,
+    "no_tls_or_failed_handshake_count": 746,
+    "no_tls_or_failed_handshake_pct": 81.71,
+    "no_tls_wilson_95ci": [
+      79.07,
+      84.08
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="PhishVN Guard default chick icon">
+  <defs>
+    <linearGradient id="hatGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9E6BF"/>
+      <stop offset="100%" stop-color="#E8C28A"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF4B3"/>
+      <stop offset="100%" stop-color="#F4D56A"/>
+    </linearGradient>
+    <linearGradient id="beakGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFA726"/>
+      <stop offset="100%" stop-color="#F57C00"/>
+    </linearGradient>
+    <clipPath id="faceClip">
+      <ellipse cx="128" cy="136" rx="88" ry="76"/>
+    </clipPath>
+  </defs>
+
+  <!-- Hat -->
+  <path d="M24 92 Q128 8 232 92 L212 100 Q128 54 44 100 Z" fill="url(#hatGrad)" stroke="#8A5428" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M44 100 Q128 54 212 100" fill="none" stroke="#F2D1A1" stroke-width="4"/>
+  <path d="M128 22 L128 94" fill="none" stroke="#E5BE89" stroke-width="2.5" opacity="0.85"/>
+  <path d="M92 34 L114 96 M164 34 L142 96 M66 48 L102 98 M190 48 L154 98" fill="none" stroke="#E5BE89" stroke-width="2.5" opacity="0.7"/>
+
+  <!-- Face -->
+  <ellipse cx="128" cy="136" rx="88" ry="76" fill="url(#faceGrad)" stroke="#8A5428" stroke-width="6"/>
+  <path d="M52 166 Q40 148 46 128 Q44 150 62 166" fill="#F3CF6B" opacity="0.75"/>
+  <path d="M204 166 Q216 148 210 128 Q212 150 194 166" fill="#F3CF6B" opacity="0.75"/>
+
+  <!-- Scarf -->
+  <path d="M88 182 C110 170, 146 170, 168 182 L160 196 C148 190, 140 188, 128 188 C116 188, 108 190, 96 196 Z" fill="#2D2D35" opacity="0.9"/>
+  <path d="M92 182 L102 232 H118 L114 182 Z" fill="#E8E8E8"/>
+  <path d="M138 182 L142 232 H158 L164 182 Z" fill="#E8E8E8"/>
+  <g opacity="0.9">
+    <rect x="95" y="182" width="5" height="50" fill="#2D2D35"/>
+    <rect x="104" y="182" width="5" height="50" fill="#2D2D35"/>
+    <rect x="113" y="182" width="5" height="50" fill="#2D2D35"/>
+    <rect x="142" y="182" width="5" height="50" fill="#2D2D35"/>
+    <rect x="151" y="182" width="5" height="50" fill="#2D2D35"/>
+  </g>
+
+  <!-- Shirt top -->
+  <path d="M94 182 Q128 196 162 182 L162 220 Q128 236 94 220 Z" fill="#F1D35F" stroke="#B67A1A" stroke-width="4"/>
+  <circle cx="128" cy="194" r="5" fill="#E2B13A" stroke="#B67A1A" stroke-width="2"/>
+  <circle cx="128" cy="208" r="5" fill="#E2B13A" stroke="#B67A1A" stroke-width="2"/>
+
+  <!-- Eyes -->
+  <ellipse cx="92" cy="128" rx="18" ry="24" fill="#2A0C12"/>
+  <ellipse cx="164" cy="128" rx="18" ry="24" fill="#2A0C12"/>
+  <circle cx="86" cy="118" r="6.5" fill="#FFFFFF"/>
+  <circle cx="158" cy="118" r="6.5" fill="#FFFFFF"/>
+  <circle cx="100" cy="140" r="5" fill="#D88B95" opacity="0.75"/>
+  <circle cx="172" cy="140" r="5" fill="#D88B95" opacity="0.75"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="66" cy="146" rx="18" ry="13" fill="#F4B0A5" opacity="0.8"/>
+  <ellipse cx="190" cy="146" rx="18" ry="13" fill="#F4B0A5" opacity="0.8"/>
+  <path d="M56 146 l12 -6" stroke="#F15A4A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M60 152 l12 -6" stroke="#F15A4A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M180 146 l12 -6" stroke="#F15A4A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M184 152 l12 -6" stroke="#F15A4A" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Beak and mouth -->
+  <path d="M105 143 Q128 124 151 143 Q128 152 105 143 Z" fill="url(#beakGrad)" stroke="#7A330B" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M116 146 Q128 158 140 146 L128 166 Z" fill="#F86C77" stroke="#7A330B" stroke-width="4" stroke-linejoin="round"/>
+</svg>

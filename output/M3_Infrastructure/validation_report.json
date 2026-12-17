@@ -1,0 +1,54 @@
+{
+  "version": "1.1",
+  "generated_at_utc": "2026-11-21T08:29:06.108822+00:00",
+  "input": "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\LINH_TO_BAO_M3_REBUILT_NEW\\input\\reference.csv",
+  "snapshots": "E:\\đồ án\\PhishVN_Guard_Multimodal_BanGiao_215Tests\\PhishVN_Guard_Multimodal_Handover\\LINH_TO_BAO_M3_REBUILT_NEW\\data\\processed\\m3_live_snapshots.jsonl",
+  "source_sha256": "bdfd90e23ba20a60750518b686681e1867727e33902c06209b13a7f64aa641bc",
+  "snapshots_sha256": "3b15967edad5964d6ee4823b333cee43d9360da78b1e14a0572731fc42b41fb6",
+  "extractor_mode": "bao",
+  "current": {
+    "rows": 5174,
+    "with_infrastructure": 2935,
+    "rows_with_snapshot_evidence": 5172,
+    "rows_with_failed_or_empty_infra_snapshot": 2237,
+    "without_infrastructure": 2239,
+    "by_label": {
+      "benign": 2587,
+      "phishing": 2587
+    },
+    "infra_by_label": {
+      "benign": 2022,
+      "phishing": 913
+    },
+    "invalid_url_rows": 2,
+    "temporal_violation_count": 2935,
+    "non_historical_snapshots": 5172,
+    "usable_for_history": 0
+  },
+  "historical": {
+    "rows": 5174,
+    "with_infrastructure": 0,
+    "rows_with_snapshot_evidence": 0,
+    "rows_with_failed_or_empty_infra_snapshot": 0,
+    "without_infrastructure": 5174,
+    "by_label": {
+      "benign": 2587,
+      "phishing": 2587
+    },
+    "infra_by_label": {
+      "benign": 0,
+      "phishing": 0
+    },
+    "invalid_url_rows": 2,
+    "temporal_violation_count": 0,
+    "non_historical_snapshots": 5172,
+    "usable_for_history": 0
+  },
+  "producer": "run_m3_for_bao.py",
+  "brand_keyword_count": 196,
+  "active_domains": 2935,
+  "thinh_m2_joined": true,
+  "exact_bao_feature_parity": true,
+  "official_historical_e3_ready": false,
+  "current_output_scope": "technical integration / current inference, not historical model evaluation"
+}

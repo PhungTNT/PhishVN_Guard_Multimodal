@@ -1,0 +1,21 @@
+{
+  "generated_at_utc": "2026-12-04T16:01:34.426606+00:00",
+  "total_seeds": 11864,
+  "phishing_seeds": 8664,
+  "benign_seeds": 3200,
+  "vn_context_phishing": 113,
+  "vn_context_benign": 2054,
+  "novel_phishing_vs_m4_train": 7264,
+  "novel_benign_vs_m4_train": 3109,
+  "sources": {
+    "local_goi2_manifest": 1396,
+    "local_linh_tinnhiemmang": 913,
+    "live_phishtank_online": 4637,
+    "live_phishing_db_active": 2761,
+    "live_openphish": 300,
+    "local_linh_tinnhiem_web": 487,
+    "local_linh_tranco_vn": 396,
+    "local_linh_tinnhiem_org": 248,
+    "local_linh_tranco": 726
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "samples": 9,
+  "counts": {
+    "label:legitimate": 4,
+    "label:phishing": 5,
+    "split:test": 3,
+    "split:train": 4,
+    "split:val": 2
+  },
+  "distinct_hosts": 9,
+  "errors": [],
+  "limitations": [
+    "Split leakage checked by exact host only, not eTLD+1; pin PSL for final study.",
+    "This is structural validation, not label-quality or model-performance verification."
+  ]
+}

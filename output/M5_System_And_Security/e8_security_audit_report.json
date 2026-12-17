@@ -1,0 +1,38 @@
+{
+  "generated_at_utc": "2026-12-04T19:45:01.372844+00:00",
+  "experiment": "E8_RQ6_System_Security_And_Hardening_Audit",
+  "overall_status": "PASS",
+  "checks": {
+    "automated_security_and_contract_tests": {
+      "passed": 8,
+      "exit_code": 0
+    },
+    "ssrf_and_scheme_blocking": {
+      "blocked": 9,
+      "total_vectors": 9,
+      "pass_rate_pct": 100.0
+    },
+    "cryptographic_integrity_sha256": {
+      "m2_handover": "19/19",
+      "m3_infrastructure": "42/42",
+      "m4_model_weights": "10/10"
+    },
+    "static_security_scan": {
+      "modules_scanned": [
+        "api",
+        "models",
+        "security",
+        "m1_ct_monitor"
+      ],
+      "python_files_scanned": 20,
+      "high_severity_findings": 0,
+      "findings_detail": {
+        "dangerous_eval_exec": [],
+        "shell_true": [],
+        "unsafe_yaml_load": [],
+        "hardcoded_secret": []
+      },
+      "note": "PyTorch nn.Module .eval() calls excluded from Python eval() check."
+    }
+  }
+}

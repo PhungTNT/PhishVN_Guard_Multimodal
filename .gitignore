@@ -1,0 +1,24 @@
+# Python cache & virtual environments
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.coverage
+
+# Secrets & private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# OS / IDE temp files
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+scipy-*.whl
+
+# Temporarily exclude 1.32 GB raw screenshot archive for Commit 1 (pushed separately in Commit 2 / Release)
+m2_viphish_mm_dataset/captures.zip

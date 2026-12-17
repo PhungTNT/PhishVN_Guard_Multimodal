@@ -1,0 +1,731 @@
+{
+  "sample_id": "vnexpress_net_ac99c2cc",
+  "requested_url": "https://vnexpress.net",
+  "final_url": "https://vnexpress.net/",
+  "redirect_chain": [
+    "https://vnexpress.net/"
+  ],
+  "blocked_requests": [
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/mgeneral.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/optimize-2021.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/myvne/c/v501/ls/m_myvne_2019.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/font-Inter.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2_2019/pc/box-vne-go.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/mhome_vne.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v9615/redesign/helper/lazyload.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v9615/eclick/ea3.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v1294/eclick/ea4_imp.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/inventory.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-N3FNJF",
+      "reason": "Domain googletagmanager.com not in allowlist"
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NMB96XWK",
+      "reason": "Domain googletagmanager.com not in allowlist"
+    },
+    {
+      "url": "https://www.google-analytics.com/analytics.js",
+      "reason": "Domain google-analytics.com not in allowlist"
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+      "reason": "Domain doubleclick.net not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/dfpbrand.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/prebid.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/do_mb_vne_home_home.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/zone/1000000/do_mb_home_1000000.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/graphics/logo-vnexpress_tagline.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/TngthngTrump-1793722509-8464-1793723030.png?w=500&h=300&q=100&dpr=1&fit=crop&s=4XmnrOyT05rkUPDNua8wqw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/Trump-1793718433-1689-1793718822.png?w=500&h=300&q=100&dpr=1&fit=crop&s=IRp0X9dSmBO-AR79XABbTQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/wm1-wm1-110326xangdau15hoanggiang-9945-5355-1793716500.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=dhSuFnCz88TXAnSlb0P8og",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/vnuhola-1793683813-3926-1793683857.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=8tLE16XYYbY6-VgNvLja0Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/fonts/Merriweather-Bold.woff",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/202611031653340885-g3194982797-9107-1114-1793701019.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=yd6elc6p_M7MPrHcnqW2GQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/Trump-1793718433-1689-1793718822.png?w=500&h=300&q=100&dpr=1&fit=crop&s=IRp0X9dSmBO-AR79XABbTQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/wm1-wm1-110326xangdau15hoanggiang-9945-5355-1793716500.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=dhSuFnCz88TXAnSlb0P8og",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/vnuhola-1793683813-3926-1793683857.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=8tLE16XYYbY6-VgNvLja0Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/TngthngTrump-1793722509-8464-1793723030.png?w=500&h=300&q=100&dpr=1&fit=crop&s=4XmnrOyT05rkUPDNua8wqw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/fonts/Merriweather-Bold.ttf",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/banner/mb_kyhop2.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/Baltimore-1793713724-6419-1793714208.png?w=380&h=228&q=100&dpr=1&fit=crop&s=Teh2rO-lTOMBY8vfyR-iYw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/30/d2492e05927d4cc582ca0a415a8cf1-2585-7833-1793335663.png?w=500&h=300&q=100&dpr=1&fit=crop&s=M5O2MAXAeGVnG1iBUICHAg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/robot-suy-tu-tru-o-c-ba-ng-hol-3270-3802-1793595411.png?w=140&h=84&q=100&dpr=1&fit=crop&s=8NJ4CHafP7ZJ1b_KqDLXdA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/ndm00962-1793681713-7322-1793682094.jpg?w=140&h=84&q=100&dpr=1&fit=crop&s=fQrRHMf8mIkwyJFv8jK7Cg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/image-1793678466-6963-1793678747.png?w=140&h=84&q=100&dpr=1&fit=crop&s=AXdKltrfzlYZborhBYwBtQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/dsc-jpg-1793612155-3944-1793612186.jpg?w=140&h=84&q=100&dpr=1&fit=crop&s=hfpD9rbBDIRkpEhxeg86QQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/va-cha-m-1793671673-1411-1793671772.gif?w=380&h=228&q=100&dpr=1&fit=crop&s=8Kr1tUGHuv__abReINGGSg&t=image",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/miguel-angel-sanchez-179370747-8355-7159-1793707480.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=L1BzL6KOH-TzQRwc7qrjpg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/nghiansathai2-1793710291-2797-1793710489.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=oEG_TNeFgTMN4j45scL16g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/SETTOP-1793706107-3183-1793706605.gif?w=380&h=228&q=100&dpr=1&fit=crop&s=6VsNY2TxLCehTLo-PsXctQ&t=image",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9873/graphics/vne-go.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v15/graphics/img_blank.gif",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2024/08/18/nguyenpng-1723997231.png?w=180&h=180&q=100&dpr=1&fit=crop&s=HJF5faVd72wjv6Hyqhp5pg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/fnrjvhpql5notbq4gjfxgfgwwq-179-4594-6183-1793720642.png?w=380&h=228&q=100&dpr=1&fit=crop&s=YKk8iMkibfl1XcG9IGt99Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/lu-lut-thai-lan-1793697226-5959-1793697927.webp?w=380&h=228&q=100&dpr=1&fit=crop&s=b7M56R26zkr2GYJmlD9rlg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/30d0b1242bef429a83ebfa358bba76-2596-6169-1793704297.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=20trQPFlB0Fo0wHA0cvCIg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giaitri.vnecdn.net/2026/11/03/son-1793709842-5367-1793709954.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=g3kw0wWvj5_dNKPQ2QTd3w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/4-jpeg-1793696833-2900-1793696942.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=Uk0frdtsjRGpfcfX8FZO8A",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/dsc03453jpg-1793694570-1814-1793695618.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=dbE6mrt6TSpCCVyyrgZhPA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/202611031440326225-g3194982797-1613-1592-1793697032.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=zA0SZd0sTPHsfMjVQZhrJg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/image-1793671341-2256-1793671835.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=unysQO0OJzCy5SfJA6-z3w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/giao-vien-don-co-1793679607-3857-1793679897.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=C0yCb93_GztTcZ4xssrhsA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/ap26306706672250-1793679598-1212-1793680170.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=NCKqpLjp15VGebd5i7cl0g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/img-jpeg-1793686347-4721-1793686367.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=y40Ywq97So_ftScRqA1A1g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/ca-u-thu-a-o-do-giu-a-sa-n-179-8027-1387-1793694981.webp?w=380&h=228&q=100&dpr=1&fit=crop&s=qjZL0K3yfhjj8SoEasYbZg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/chungkhoan-9-JPG-3408-1793696367.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=WQwIGswi77UVYGfsMJHhuQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/toaphuctham-jpg-1793672833-8550-1793674084.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=WJPySCkBFlDL9l0XVvDKjQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/lq-1793695270-5982-1793695297.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=cg1eMYjfGmcd600ZlInYHQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/03/tu-va-n-y-khoa-trong-pho-ng-kh-2698-1627-1793664842.png?w=380&h=228&q=100&dpr=1&fit=crop&s=1Dy-r4xbgBSLa7v0bOfInA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/03/tsm-1793664587-9853-1793664623.png?w=380&h=228&q=100&dpr=1&fit=crop&s=0AotI1HANPzxxEiPOf4Hpg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/fonts/Merriweather-Regular.woff",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/graphics/ico-chat.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/icons/app_vne.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/icons/app_evne.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/icons/app_vm.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/icons/app_ngoisao.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/graphics/logo-vnexpress.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v9615/redesign/require.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v9615/redesign/helper/lazyload.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+      "reason": "Domain doubleclick.net not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/dfpbrand.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/prebid.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/dfp/do_mb_vne_home_home.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/zone/1000000/do_mb_home_1000000.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/mobile_redesign/graphics/logo-vnexpress_tagline.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/TngthngTrump-1793722509-8464-1793723030.png?w=500&h=300&q=100&dpr=1&fit=crop&s=4XmnrOyT05rkUPDNua8wqw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/Trump-1793718433-1689-1793718822.png?w=500&h=300&q=100&dpr=1&fit=crop&s=IRp0X9dSmBO-AR79XABbTQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/wm1-wm1-110326xangdau15hoanggiang-9945-5355-1793716500.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=dhSuFnCz88TXAnSlb0P8og",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/vnuhola-1793683813-3926-1793683857.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=8tLE16XYYbY6-VgNvLja0Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/202611031653340885-g3194982797-9107-1114-1793701019.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=yd6elc6p_M7MPrHcnqW2GQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/banner/mb_kyhop2.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/Baltimore-1793713724-6419-1793714208.png?w=380&h=228&q=100&dpr=1&fit=crop&s=Teh2rO-lTOMBY8vfyR-iYw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/30/d2492e05927d4cc582ca0a415a8cf1-2585-7833-1793335663.png?w=500&h=300&q=100&dpr=1&fit=crop&s=M5O2MAXAeGVnG1iBUICHAg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/robot-suy-tu-tru-o-c-ba-ng-hol-3270-3802-1793595411.png?w=140&h=84&q=100&dpr=1&fit=crop&s=8NJ4CHafP7ZJ1b_KqDLXdA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/ndm00962-1793681713-7322-1793682094.jpg?w=140&h=84&q=100&dpr=1&fit=crop&s=fQrRHMf8mIkwyJFv8jK7Cg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/image-1793678466-6963-1793678747.png?w=140&h=84&q=100&dpr=1&fit=crop&s=AXdKltrfzlYZborhBYwBtQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/dsc-jpg-1793612155-3944-1793612186.jpg?w=140&h=84&q=100&dpr=1&fit=crop&s=hfpD9rbBDIRkpEhxeg86QQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/va-cha-m-1793671673-1411-1793671772.gif?w=380&h=228&q=100&dpr=1&fit=crop&s=8Kr1tUGHuv__abReINGGSg&t=image",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/miguel-angel-sanchez-179370747-8355-7159-1793707480.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=L1BzL6KOH-TzQRwc7qrjpg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/nghiansathai2-1793710291-2797-1793710489.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=oEG_TNeFgTMN4j45scL16g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/SETTOP-1793706107-3183-1793706605.gif?w=380&h=228&q=100&dpr=1&fit=crop&s=6VsNY2TxLCehTLo-PsXctQ&t=image",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9873/graphics/vne-go.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v15/graphics/img_blank.gif",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2024/08/18/nguyenpng-1723997231.png?w=180&h=180&q=100&dpr=1&fit=crop&s=HJF5faVd72wjv6Hyqhp5pg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/fnrjvhpql5notbq4gjfxgfgwwq-179-4594-6183-1793720642.png?w=380&h=228&q=100&dpr=1&fit=crop&s=YKk8iMkibfl1XcG9IGt99Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/lu-lut-thai-lan-1793697226-5959-1793697927.webp?w=380&h=228&q=100&dpr=1&fit=crop&s=b7M56R26zkr2GYJmlD9rlg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/30d0b1242bef429a83ebfa358bba76-2596-6169-1793704297.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=20trQPFlB0Fo0wHA0cvCIg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giaitri.vnecdn.net/2026/11/03/son-1793709842-5367-1793709954.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=g3kw0wWvj5_dNKPQ2QTd3w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/4-jpeg-1793696833-2900-1793696942.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=Uk0frdtsjRGpfcfX8FZO8A",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/dsc03453jpg-1793694570-1814-1793695618.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=dbE6mrt6TSpCCVyyrgZhPA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/202611031440326225-g3194982797-1613-1592-1793697032.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=zA0SZd0sTPHsfMjVQZhrJg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/fonts/Merriweather-Regular.ttf",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/image-1793671341-2256-1793671835.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=unysQO0OJzCy5SfJA6-z3w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/giao-vien-don-co-1793679607-3857-1793679897.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=C0yCb93_GztTcZ4xssrhsA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/ap26306706672250-1793679598-1212-1793680170.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=NCKqpLjp15VGebd5i7cl0g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/img-jpeg-1793686347-4721-1793686367.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=y40Ywq97So_ftScRqA1A1g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/ca-u-thu-a-o-do-giu-a-sa-n-179-8027-1387-1793694981.webp?w=380&h=228&q=100&dpr=1&fit=crop&s=qjZL0K3yfhjj8SoEasYbZg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/chungkhoan-9-JPG-3408-1793696367.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=WQwIGswi77UVYGfsMJHhuQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/toaphuctham-jpg-1793672833-8550-1793674084.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=WJPySCkBFlDL9l0XVvDKjQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/lq-1793695270-5982-1793695297.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=cg1eMYjfGmcd600ZlInYHQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/03/tu-va-n-y-khoa-trong-pho-ng-kh-2698-1627-1793664842.png?w=380&h=228&q=100&dpr=1&fit=crop&s=1Dy-r4xbgBSLa7v0bOfInA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/03/tsm-1793664587-9853-1793664623.png?w=380&h=228&q=100&dpr=1&fit=crop&s=0AotI1HANPzxxEiPOf4Hpg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s.eclick.vn/delivery/eclick.js",
+      "reason": "Domain eclick.vn not in allowlist"
+    },
+    {
+      "url": "https://s4.vnecdn.net/myvne/c/v459/images/graphics/icon-eclick.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/images/graphics/list-icon.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/images/graphics/icon-vne.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2_2019/pc/weather/icon-demo/weather/icon-weather.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v15/graphics/img_blank.gif",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2024/08/18/nguyenpng-1723997231.png?w=180&h=180&q=100&dpr=1&fit=crop&s=HJF5faVd72wjv6Hyqhp5pg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2_2019/pc/widget-investment-business.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/z6311154221723117cf414ed899a56-3781-6987-1793704824.webp?w=500&h=300&q=100&dpr=1&fit=crop&s=KEUsndCyN5U-wA9XSe2Zbg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/l1033221-jpg-1793689273-3101-1793689409.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=oYKNm4shYWYt6-2vdz7xLg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/anh1-1793701109-3095-1793702140.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=dDFjvP8B2FSsgXicCCo23Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/14/usmidtermsoverviewv2-179196844-5896-9867-1791968467.png?w=100&h=100&q=100&dpr=1&fit=crop&s=te-OoLT1wnmasCEpT74Phw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/vang-1793719444-6056-1793719736.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=BJNxWSBpOyjWyUciyXw6rw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/may-bay-1793703299-5062-1793703670.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=8I52mcV25l9UGPbOPGb4_g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/graphics/netzero.png",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/vonxanh-1793697811-6716-1793697827.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=vBZc1Np-3AQpRyCFuOPp3w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/graphics/logo-dnvm.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-kinhdoanh.vnecdn.net/2026/11/03/dji-fly-photo-1793702283-7326-1793702613.jpg?w=380&h=228&q=100&dpr=1&fit=crop&s=VCnwTZ45CHZwiOhU9dSchQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/2-1793691993.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=WQcfm9SN9PmnmUZpZpB8vw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/du-an-ha-long-jpeg-1793706076-2982-1793706514.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=Yt5m2QDqNwxR-5Tav11pQw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giaitri.vnecdn.net/2026/11/02/hovancuong2-1793605556-8975-1793606459.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=CFlvQTHSQF8Bs9mPo250FA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giaitri.vnecdn.net/2026/11/03/kim-ja-yeon-1793717023-4982-1793717259.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=iyZW1pCCuKhD8MBocgLHDQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/jesus-de-miguel-1793712638-8306-1793713386.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=gmh5PyrWO1JNdKUf8248LQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/11/03/1793710757086f8dfc4a864398eca2-7826-7228-1793717240.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=EgOnA0PyqtQPAXYAvBb6kQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/download-1793702028-9352-1793702730.png?w=500&h=300&q=100&dpr=1&fit=crop&s=t2rUImYTXmAplTenwrqgiA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/vks-1793716409-9461-1793716673.png?w=100&h=100&q=100&dpr=1&fit=crop&s=V53hwrR-syN76ImbYqWQgA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/c/v4198/v2/mobile_redesign/m-box-tvol-vs.css",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/j/v9615/v3/production/libs/swiper.min.js",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/khunglong131131695701097-17936-9799-3273-1793617798.webp?w=500&h=300&q=100&dpr=1&fit=crop&s=jL5thGOOQ7ZafCHpRcyNIQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/1793636521873bd6c7d681caab515f-6360-9030-1793638903.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=-5ndkSrS7G45B_-Os7NCdQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/02/glass-water-active-pouring-shi-5004-2663-1793583792.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=Kjb9y7DRfvQc34rYGiRDgA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-suckhoe.vnecdn.net/2026/11/02/cafe-den-1793605871-5446-1793605976.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=X_LkXctSZDpU00EKCje1dw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/banner/logo_tamanh.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giadinh.vnecdn.net/2026/11/02/screenshot-at-1793601176-8830-1793601354.png?w=500&h=300&q=100&dpr=1&fit=crop&s=82j4k_Z3haYuypd7RTUwKQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-giadinh.vnecdn.net/2026/11/03/a-nh-ma-n-hi-nh-lu-c-179369350-9739-5395-1793693586.png?w=100&h=100&q=100&dpr=1&fit=crop&s=AskDQk9QUsA8abIquvbYtA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-dulich.vnecdn.net/2026/11/03/1-1793691945-2539-1793691978.webp?w=500&h=300&q=100&dpr=1&fit=crop&s=KewuyfOzoR4zqb6mbYYqmg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-ngoisao.vnecdn.net/2026/11/03/31-1793684840-3655-1793684907.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=mQwlBS7WA_T-wAloa4BNMw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/YamahaRW3502027100-1793682263-7563-1793682397.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=4ohp3LGaFLja24f8VHqTJA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/hinh-thumb1-1793688457.png?w=100&h=100&q=100&dpr=1&fit=crop&s=gbYEROmxrcS7CAujw3Kwfw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/phobo117930766851793076772-179-8650-1918-1793679457.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=tJ10XgI3RV3ikk0l2NESpA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/atbmatbangkinhdoanhcovid937223-1512-8619-1793675686.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=fbJW5zZUsDPRBzKzKKRAvg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/wm1-2a_1793618257-1793621444-1793622133.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=eH7420dLwD77qt4NPnuX4Q",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/233a1170-1793601708.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=9G66ltN8jJ4ovZm2wrbxwg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/30/dji-1793361967.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=Sw-xwCq8k61JZJMXC8C1ag",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/wm1-anh-jpg-1793610569.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=oqQ1ZNv5E8YdzRE8m3hRZg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/01/ta-u-tua-n-duye-n-my-1793532466.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=jN744ShoSwZkMByMNm6Eeg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/gemini-generated-image-ll946dl-9228-6570-1793698368.png?w=500&h=300&q=100&dpr=1&fit=crop&s=BMi0NN8rSX0Z9mUAd_gELw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/gemini-generated-image-hg62r7h-8860-9788-1793697349.png?w=100&h=100&q=100&dpr=1&fit=crop&s=MfzbJ3Rz1ikTPfkV3LiZdw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/gemini-generated-image-osl0bko-2943-9464-1793697828.png?w=500&h=300&q=100&dpr=1&fit=crop&s=-3T3igAorsutdLA8lYe08g",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/03/1-1793674065-4353-1793674568.jpg?w=100&h=100&q=100&dpr=1&fit=crop&s=vjVd6AQq6JtGpvv6ibYJiw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/11/02/thumb-1793589536.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=m_Z12s65nF-n_doFv1zwlg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/10/31/869316378-1106295588919861-1561319021950578468-n-1793443095.png?w=300&h=180&q=100&dpr=1&fit=crop&s=3TeAeOpPRtXOmnX_lm0XZQ",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-thethao.vnecdn.net/2026/10/30/thumb-1793338392.png?w=300&h=180&q=100&dpr=1&fit=crop&s=ugMC089nkhUopCOSBfn54w",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/30/DSCF0755-1793346184.jpg?w=300&h=180&q=100&dpr=1&fit=crop&s=I3mftNT0JFJPpIscZ2YJlw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-vnexpress.vnecdn.net/2026/10/27/so-sanh-xe-1793084997.png?w=300&h=180&q=100&dpr=1&fit=crop&s=EfPW4VmiElaibKnAFOrKEw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/icons/vne.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-english.vnecdn.net/2026/11/03/c1-1793687820.png?w=500&h=300&q=100&dpr=1&fit=crop&s=lFr2LpZooyvpo9qZe3I6sg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-english.vnecdn.net/2026/11/03/smartphone17936036049202179360-8126-1481-1793693788.webp?w=500&h=300&q=100&dpr=1&fit=crop&s=TaB55pHRsmvqCLvUz2iaSg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-english.vnecdn.net/2026/11/03/haul-1793695764-6402-1793695996.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=ag3yrNsHp32eL4sZTA7Lgw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://s1.vnecdn.net/vnexpress/restruct/i/v9970/icons/ngoisao.svg",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-ngoisao.vnecdn.net/2026/11/03/885420932-n-1793701923-7585-1793702058.webp?w=500&h=300&q=100&dpr=1&fit=crop&s=9FGkGtoEZw7PYcPOv62sxw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-ngoisao.vnecdn.net/2026/11/03/top6-1793721856-1708-1793722233.jpg?w=500&h=300&q=100&dpr=1&fit=crop&s=RXyXhyEnmcv3EelY3dtNgA",
+      "reason": "Domain vnecdn.net not in allowlist"
+    },
+    {
+      "url": "https://i1-ngoisao.vnecdn.net/2026/11/03/smilingshopperinfreshproduceai-4199-7973-1793711112.png?w=500&h=300&q=100&dpr=1&fit=crop&s=b7isfSNpa6bu3leK_3Fpmw",
+      "reason": "Domain vnecdn.net not in allowlist"
+    }
+  ],
+  "observed_at": "2026-11-03T17:34:28.136008+00:00",
+  "profile": "P2",
+  "user_agent": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "js_enabled": true,
+  "ip_class": "vn_lab_ip",
+  "ip_class_verified": false,
+  "http_status": 200,
+  "status": "success",
+  "error": null,
+  "artifacts": {
+    "dom": "success",
+    "screenshot": "success"
+  }
+}

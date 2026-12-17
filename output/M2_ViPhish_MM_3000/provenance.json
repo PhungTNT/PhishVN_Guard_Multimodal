@@ -1,0 +1,18 @@
+{
+  "dataset_name": "ViPhish-MM_LocalM2",
+  "exported_at_utc": "2026-12-04T18:04:30.016434+00:00",
+  "total_unique_live_urls": 3004,
+  "phishing_unique_urls": 1004,
+  "benign_unique_urls": 2000,
+  "novel_urls_vs_m4_train": 2664,
+  "total_profile_captures": 3562,
+  "captures_by_profile": {
+    "P2": 3001,
+    "P1": 273,
+    "P3": 288
+  },
+  "cloaking_pairs_evaluated": 301,
+  "cloaking_detected_count": 59,
+  "missing_file_anomalies": 0,
+  "target_3000_met": true
+}

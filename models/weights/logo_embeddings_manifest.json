@@ -1,0 +1,1254 @@
+{
+  "architecture": "Phishpedia Deep Metric Learning Logo Matcher",
+  "reference": "Lin et al., USENIX Security 2021",
+  "license": "Research and Non-commercial Safety Evaluation",
+  "model_version": "phishpedia-deep-vn100-v2.0",
+  "total_brands": 100,
+  "embedding_dim": 256,
+  "metric": "cosine_similarity",
+  "similarity_threshold": 0.7,
+  "backbone_weights": "models/weights/deep_visual_backbone.pt",
+  "embeddings_joblib": "models/weights/logo_embeddings.joblib",
+  "brands": [
+    {
+      "id": "vietcombank",
+      "name": "Vietcombank",
+      "category": "banking",
+      "official_domains": [
+        "vietcombank.com.vn",
+        "vcb.com.vn"
+      ],
+      "logo_file": "vietcombank.png",
+      "sha256": "9c7cdc296a96e78d517c29e0293614943981f4ac1e6a2e6b7dae4ce8fad73fa9",
+      "file_size_bytes": 5528,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "bidv",
+      "name": "BIDV",
+      "category": "banking",
+      "official_domains": [
+        "bidv.com.vn"
+      ],
+      "logo_file": "bidv.png",
+      "sha256": "f205ad6d7b17941e3923be0326821637db99454b1b353bd0707b24e4e38d6635",
+      "file_size_bytes": 3742,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vietinbank",
+      "name": "VietinBank",
+      "category": "banking",
+      "official_domains": [
+        "vietinbank.vn",
+        "vietinbank.com.vn"
+      ],
+      "logo_file": "vietinbank.png",
+      "sha256": "257b4e55b7d94266a46d3e6a5da490963c1a57da613af8b97e01bebf8ab856d1",
+      "file_size_bytes": 4577,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "agribank",
+      "name": "Agribank",
+      "category": "banking",
+      "official_domains": [
+        "agribank.com.vn"
+      ],
+      "logo_file": "agribank.png",
+      "sha256": "ea4016b6ceacfdc8ed5bd993072b11f6805c79b3e08ae1198ad5cc3744833909",
+      "file_size_bytes": 5627,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "techcombank",
+      "name": "Techcombank",
+      "category": "banking",
+      "official_domains": [
+        "techcombank.com",
+        "techcombank.com.vn"
+      ],
+      "logo_file": "techcombank.png",
+      "sha256": "865ad9029022787d2c9507c6a434c08da104ad5d19c6c9501c54986a06940949",
+      "file_size_bytes": 5383,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "mbbank",
+      "name": "MB Bank",
+      "category": "banking",
+      "official_domains": [
+        "mbbank.com.vn"
+      ],
+      "logo_file": "mbbank.png",
+      "sha256": "ddf84c777f973c819f875fd08481386c708191f4e22cbe3cb9fdeb0354828389",
+      "file_size_bytes": 4338,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vpbank",
+      "name": "VPBank",
+      "category": "banking",
+      "official_domains": [
+        "vpbank.com.vn",
+        "neo.vpbank.com.vn"
+      ],
+      "logo_file": "vpbank.png",
+      "sha256": "51d2dfe5c0757f9ccfb4f0bf6c975b4969bd0e9b0b91144b91b8c40409a27043",
+      "file_size_bytes": 5025,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "acb",
+      "name": "ACB",
+      "category": "banking",
+      "official_domains": [
+        "acb.com.vn"
+      ],
+      "logo_file": "acb.png",
+      "sha256": "39bb3c63eda771cf740a58a8381ca037cd4b2744e261e820b21fd70b044fd373",
+      "file_size_bytes": 4872,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tpbank",
+      "name": "TPBank",
+      "category": "banking",
+      "official_domains": [
+        "tpb.vn",
+        "tpbank.com.vn"
+      ],
+      "logo_file": "tpbank.png",
+      "sha256": "e43087cdcbad8dffed9fcda18496da3649e26515122bb10fc75ddf5e07165bde",
+      "file_size_bytes": 4005,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "sacombank",
+      "name": "Sacombank",
+      "category": "banking",
+      "official_domains": [
+        "sacombank.com.vn",
+        "sacombank.com"
+      ],
+      "logo_file": "sacombank.png",
+      "sha256": "e83991c7ea568a68d45e940edb0ac5e16158da66b9c50fbe54ac119caae1a5e6",
+      "file_size_bytes": 6717,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "hdbank",
+      "name": "HDBank",
+      "category": "banking",
+      "official_domains": [
+        "hdbank.com.vn"
+      ],
+      "logo_file": "hdbank.png",
+      "sha256": "ecd6260a6cc542382cd0eedfa7c440eeaa9f9724d8f8da1b1e11025a70ba13c6",
+      "file_size_bytes": 3981,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vib",
+      "name": "VIB",
+      "category": "banking",
+      "official_domains": [
+        "vib.com.vn"
+      ],
+      "logo_file": "vib.png",
+      "sha256": "50b34169f01ccc036bcd21d89e93746084a50902849bf33cf67db17be7d16c74",
+      "file_size_bytes": 3790,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "shb",
+      "name": "SHB",
+      "category": "banking",
+      "official_domains": [
+        "shb.com.vn"
+      ],
+      "logo_file": "shb.png",
+      "sha256": "4d0b35ea4176d99fac6079d78067d3c3b8a2e54d185d6311002f4f26a2dc561b",
+      "file_size_bytes": 4324,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "msb",
+      "name": "MSB",
+      "category": "banking",
+      "official_domains": [
+        "msb.com.vn"
+      ],
+      "logo_file": "msb.png",
+      "sha256": "d1e20ddefb3efb5be8fc99b93595398551842ea41106061bf7bd4cf3135e0e80",
+      "file_size_bytes": 5345,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "ocb",
+      "name": "OCB",
+      "category": "banking",
+      "official_domains": [
+        "ocb.com.vn"
+      ],
+      "logo_file": "ocb.png",
+      "sha256": "1e3d520c00b989581c45c691e237b0a8c95c5dc4d9ed7d3b4b493dd56e343db6",
+      "file_size_bytes": 4961,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "seabank",
+      "name": "SeABank",
+      "category": "banking",
+      "official_domains": [
+        "seabank.com.vn"
+      ],
+      "logo_file": "seabank.png",
+      "sha256": "645846aa80f0f255372ecc21fecfb0a1dfd968e9fbd6f41cd9b4b99197034af6",
+      "file_size_bytes": 5805,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "namabank",
+      "name": "Nam A Bank",
+      "category": "banking",
+      "official_domains": [
+        "namabank.com.vn"
+      ],
+      "logo_file": "namabank.png",
+      "sha256": "f43fbaba4ecda8997e7c817f95dba5f2577df643ae5a1a83dd6c1ccf91c59c7f",
+      "file_size_bytes": 5393,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "bacabank",
+      "name": "Bac A Bank",
+      "category": "banking",
+      "official_domains": [
+        "baca-bank.vn",
+        "bacabank.com.vn"
+      ],
+      "logo_file": "bacabank.png",
+      "sha256": "77a1fac2a2fe81526dcf1bdbe7245d32a24e63319fcbf08cc81501a5eb2207e4",
+      "file_size_bytes": 4944,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vietcapital",
+      "name": "BVBank",
+      "category": "banking",
+      "official_domains": [
+        "bvbank.net.vn",
+        "vietcapitalbank.com.vn"
+      ],
+      "logo_file": "vietcapital.png",
+      "sha256": "0227ac42e95e805ed6f83cb5b4254f20d8a8ea88a38bcfeaebff51ae78ff1dbd",
+      "file_size_bytes": 4275,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "lpbank",
+      "name": "LPBank",
+      "category": "banking",
+      "official_domains": [
+        "lpbank.com.vn",
+        "lienvietpostbank.com.vn"
+      ],
+      "logo_file": "lpbank.png",
+      "sha256": "5a6bea1418966cf18dea73c20f4af939f7b18cce2b620b1f6edb6074b250e123",
+      "file_size_bytes": 4128,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "kienlongbank",
+      "name": "Kienlongbank",
+      "category": "banking",
+      "official_domains": [
+        "kienlongbank.com"
+      ],
+      "logo_file": "kienlongbank.png",
+      "sha256": "69f16e708f9bd6325b57633999def53e2b5a61cc35916a045fddfe44edcb1490",
+      "file_size_bytes": 5133,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "baovietbank",
+      "name": "BAOVIET Bank",
+      "category": "banking",
+      "official_domains": [
+        "baovietbank.com.vn"
+      ],
+      "logo_file": "baovietbank.png",
+      "sha256": "627f900f8896897d86b4e3cc0208e93c802274acc4c7088f3f7111a48999bddc",
+      "file_size_bytes": 5097,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "pvcombank",
+      "name": "PVcomBank",
+      "category": "banking",
+      "official_domains": [
+        "pvcombank.com.vn"
+      ],
+      "logo_file": "pvcombank.png",
+      "sha256": "f99e198d85d4cc5bb6025e157b66a061cacfa3914029910acd2e37e089af07da",
+      "file_size_bytes": 6094,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "saigonbank",
+      "name": "Saigonbank",
+      "category": "banking",
+      "official_domains": [
+        "saigonbank.com.vn"
+      ],
+      "logo_file": "saigonbank.png",
+      "sha256": "fc16722db3318bd9c9642699d5f7138649ea4d7abc1bcb1319db13be9cefbb84",
+      "file_size_bytes": 5774,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "pgbank",
+      "name": "PG Bank",
+      "category": "banking",
+      "official_domains": [
+        "pgbank.com.vn"
+      ],
+      "logo_file": "pgbank.png",
+      "sha256": "52de196583892983b03a54ef6031af9e2fb07f4481bd8498a9b576e69cc53713",
+      "file_size_bytes": 4516,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "ncb",
+      "name": "NCB",
+      "category": "banking",
+      "official_domains": [
+        "ncb-bank.vn"
+      ],
+      "logo_file": "ncb.png",
+      "sha256": "af2dc64b9989b18f0327f1dad21ee8e5e5ceeec2432ec09c770346901a6e73cb",
+      "file_size_bytes": 4578,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "shinhanbank",
+      "name": "Shinhan Bank VN",
+      "category": "banking",
+      "official_domains": [
+        "shinhan.com.vn"
+      ],
+      "logo_file": "shinhanbank.png",
+      "sha256": "c3b779870fe3ca33f90e675e680746d17ace4e7ce4185fa55f9026ee2d8ea0eb",
+      "file_size_bytes": 6264,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "wooribank",
+      "name": "Woori Bank VN",
+      "category": "banking",
+      "official_domains": [
+        "woori.com.vn"
+      ],
+      "logo_file": "wooribank.png",
+      "sha256": "c366e6e7e9b30cbfb828bda0174151bb13a9beeb3c2f97351b62bb24617ab703",
+      "file_size_bytes": 6512,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC Vietnam",
+      "category": "banking",
+      "official_domains": [
+        "hsbc.com.vn"
+      ],
+      "logo_file": "hsbc.png",
+      "sha256": "25a8514a191de291296496f86f05f530371e5ea588d12829d281bf8a4ad80587",
+      "file_size_bytes": 5682,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "standardchartered",
+      "name": "Standard Chartered VN",
+      "category": "banking",
+      "official_domains": [
+        "sc.com"
+      ],
+      "logo_file": "standardchartered.png",
+      "sha256": "e161d7dff9c6147931d761ff7fd01751be73b88585480490db3143297e5abd45",
+      "file_size_bytes": 6204,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "uob",
+      "name": "UOB Vietnam",
+      "category": "banking",
+      "official_domains": [
+        "uob.com.vn"
+      ],
+      "logo_file": "uob.png",
+      "sha256": "e066baab92b8599dc7c12ccda699691eca4c2f5549351c158f0deefd11aa3b02",
+      "file_size_bytes": 5605,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "scb",
+      "name": "SCB Bank",
+      "category": "banking",
+      "official_domains": [
+        "scb.com.vn"
+      ],
+      "logo_file": "scb.png",
+      "sha256": "803728517250640e943646df7733c48e456220c7cd85ba87ebac66589b9d7aa4",
+      "file_size_bytes": 5364,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "dongabank",
+      "name": "DongA Bank",
+      "category": "banking",
+      "official_domains": [
+        "dongabank.com.vn"
+      ],
+      "logo_file": "dongabank.png",
+      "sha256": "ea41f8c6531dfe5e88a71c2d6031393299336342c15eafce201f3a7a15684c56",
+      "file_size_bytes": 5467,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "momo",
+      "name": "MoMo",
+      "category": "fintech",
+      "official_domains": [
+        "momo.vn"
+      ],
+      "logo_file": "momo.png",
+      "sha256": "dbbb11d76a44da2f4b7730b38eae638355a60486bea4d372273b3518ff25c75d",
+      "file_size_bytes": 3750,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "zalopay",
+      "name": "ZaloPay",
+      "category": "fintech",
+      "official_domains": [
+        "zalopay.vn"
+      ],
+      "logo_file": "zalopay.png",
+      "sha256": "f6cbce09b90ae1f61097d338fccd143761e0733c9326cca3bb127f911db11fff",
+      "file_size_bytes": 4246,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vnpay",
+      "name": "VNPay",
+      "category": "fintech",
+      "official_domains": [
+        "vnpay.vn",
+        "vnpayqr.vn"
+      ],
+      "logo_file": "vnpay.png",
+      "sha256": "f8d8476c1f3569a29ed20a79abcd1e1d25c198e971779dbb955cd2cdab0322af",
+      "file_size_bytes": 4766,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "viettelmoney",
+      "name": "Viettel Money",
+      "category": "fintech",
+      "official_domains": [
+        "viettelmoney.vn",
+        "viettelpay.vn"
+      ],
+      "logo_file": "viettelmoney.png",
+      "sha256": "2bf44b497d36b57ea6511af3ee9d780d763163c070748f8f0c070f6fd4ed385a",
+      "file_size_bytes": 4808,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "shopeepay",
+      "name": "ShopeePay",
+      "category": "fintech",
+      "official_domains": [
+        "shopeepay.vn",
+        "airpay.vn"
+      ],
+      "logo_file": "shopeepay.png",
+      "sha256": "b7166418a8316d2392f74a0309573dda6d19802eafa24e6eb70d874d1e2f37e8",
+      "file_size_bytes": 5834,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "moca",
+      "name": "Moca",
+      "category": "fintech",
+      "official_domains": [
+        "moca.vn"
+      ],
+      "logo_file": "moca.png",
+      "sha256": "f7cab19456a2ff77a66bc7bc59bfdc8a46bd0a6b04980559386044f80e1e26d5",
+      "file_size_bytes": 4829,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "payoo",
+      "name": "Payoo",
+      "category": "fintech",
+      "official_domains": [
+        "payoo.vn"
+      ],
+      "logo_file": "payoo.png",
+      "sha256": "8a7fef7f766d753852340cc2c71da64015042e9fb643cdf00b998cd1e74f701d",
+      "file_size_bytes": 4320,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vnptmoney",
+      "name": "VNPT Money",
+      "category": "fintech",
+      "official_domains": [
+        "vnptmoney.vn",
+        "vnptpay.vn"
+      ],
+      "logo_file": "vnptmoney.png",
+      "sha256": "9b40963bc1fe5db82e5c05061ade7f124e56a1bcce10c9a57e4475acc2d218ad",
+      "file_size_bytes": 5177,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vimo",
+      "name": "VIMO",
+      "category": "fintech",
+      "official_domains": [
+        "vimo.vn"
+      ],
+      "logo_file": "vimo.png",
+      "sha256": "670164f87031891cdbf707b766cebc1c5c2a0893e1d8e34fcce448cd6949ac60",
+      "file_size_bytes": 4055,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "gpay",
+      "name": "G-Pay",
+      "category": "fintech",
+      "official_domains": [
+        "g-pay.vn"
+      ],
+      "logo_file": "gpay.png",
+      "sha256": "10bfab084c23cc42e4cd796bd746acd09c00550af2428ec83e9c07ac42e603eb",
+      "file_size_bytes": 4642,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "smartpay",
+      "name": "SmartPay",
+      "category": "fintech",
+      "official_domains": [
+        "smartpayvn.com"
+      ],
+      "logo_file": "smartpay.png",
+      "sha256": "81b07657b3a7910ade3d5bf9730863f40cb3eaacfbb2a0e3c1463ed78c651ee2",
+      "file_size_bytes": 5320,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "appotapay",
+      "name": "AppotaPay",
+      "category": "fintech",
+      "official_domains": [
+        "appotapay.com"
+      ],
+      "logo_file": "appotapay.png",
+      "sha256": "e676f3a76dba0ea23c70d3f5791c4a04a298149334d853400af924b4511c6c7d",
+      "file_size_bytes": 4903,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "ninepay",
+      "name": "9Pay",
+      "category": "fintech",
+      "official_domains": [
+        "9pay.vn"
+      ],
+      "logo_file": "ninepay.png",
+      "sha256": "f1fcae9fee0f920890ec31e7788239fccf7953dcafca2cdecd9fef32012f24ca",
+      "file_size_bytes": 3761,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "timo",
+      "name": "Timo",
+      "category": "fintech",
+      "official_domains": [
+        "timo.vn"
+      ],
+      "logo_file": "timo.png",
+      "sha256": "824810c453550fa323756d6cde7accf54649026f7da15dfc7ed240c9ab7b46ae",
+      "file_size_bytes": 3116,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "cake",
+      "name": "Cake by VPBank",
+      "category": "fintech",
+      "official_domains": [
+        "cake.vn"
+      ],
+      "logo_file": "cake.png",
+      "sha256": "dde0c19d322b2c6f0e6b198621f8169e278b36abf8f26b1888863c097981e896",
+      "file_size_bytes": 6428,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tnex",
+      "name": "TNEX",
+      "category": "fintech",
+      "official_domains": [
+        "tnex.com.vn"
+      ],
+      "logo_file": "tnex.png",
+      "sha256": "1de36c910867d01f26b09b463504fadc225a08cc1aa95291d5b08a6e558d9599",
+      "file_size_bytes": 3373,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "finhay",
+      "name": "Finhay",
+      "category": "fintech",
+      "official_domains": [
+        "finhay.com.vn"
+      ],
+      "logo_file": "finhay.png",
+      "sha256": "ae7b6ac080391f8e16002b8f3695afbd1dd96bc2dea9ad9a3aca9972fbf9136b",
+      "file_size_bytes": 3523,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tikop",
+      "name": "Tikop",
+      "category": "fintech",
+      "official_domains": [
+        "tikop.vn"
+      ],
+      "logo_file": "tikop.png",
+      "sha256": "323d98992650ae531595e09dba3b77412282a66d57532bed9ad4e79418e203a3",
+      "file_size_bytes": 3460,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "infina",
+      "name": "Infina",
+      "category": "fintech",
+      "official_domains": [
+        "infina.vn"
+      ],
+      "logo_file": "infina.png",
+      "sha256": "819d39c1ae573632428e6a5d1b819450bb934b619f5d282d44c96cbecabd67b4",
+      "file_size_bytes": 3092,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vietqr",
+      "name": "VietQR",
+      "category": "fintech",
+      "official_domains": [
+        "vietqr.vn",
+        "napas.com.vn"
+      ],
+      "logo_file": "vietqr.png",
+      "sha256": "92bc55929abc52b822303d447dc0f0252bd90a5b6748b45e294a68875f00b4ef",
+      "file_size_bytes": 4374,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "shopee",
+      "name": "Shopee",
+      "category": "ecommerce",
+      "official_domains": [
+        "shopee.vn"
+      ],
+      "logo_file": "shopee.png",
+      "sha256": "060d4c09cbd7072c98a9ccf3290e4d8ef7c1281edd7646c6f87c3817bd77ba8c",
+      "file_size_bytes": 4874,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "lazada",
+      "name": "Lazada",
+      "category": "ecommerce",
+      "official_domains": [
+        "lazada.vn"
+      ],
+      "logo_file": "lazada.png",
+      "sha256": "5b0b9026117b466f222f4a02f11464fc17a0a57439333cb769e267e628bc26a5",
+      "file_size_bytes": 3940,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tiki",
+      "name": "Tiki",
+      "category": "ecommerce",
+      "official_domains": [
+        "tiki.vn"
+      ],
+      "logo_file": "tiki.png",
+      "sha256": "35f78e61e11a81456e88a94fd406b58bcc2d7d91e2b7476394baf9bfbfdca923",
+      "file_size_bytes": 3017,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "sendo",
+      "name": "Sendo",
+      "category": "ecommerce",
+      "official_domains": [
+        "sendo.vn"
+      ],
+      "logo_file": "sendo.png",
+      "sha256": "2599a1f9594020e5acc732183bc6a680ea010c21121d626ae690268919e51f9c",
+      "file_size_bytes": 4556,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tiktokshop",
+      "name": "TikTok Shop",
+      "category": "ecommerce",
+      "official_domains": [
+        "tiktok.com"
+      ],
+      "logo_file": "tiktokshop.png",
+      "sha256": "53c8a72bd832a17049eca6632e57762dfb761ddb90163c6b975f78d0387bed0c",
+      "file_size_bytes": 4353,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "thegioididong",
+      "name": "The Gioi Di Dong",
+      "category": "retail",
+      "official_domains": [
+        "thegioididong.com"
+      ],
+      "logo_file": "thegioididong.png",
+      "sha256": "71da9bb747a6621770c376da52c0effd590d2b6b05b3fa76cac93407927bdee5",
+      "file_size_bytes": 4699,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "dienmayxanh",
+      "name": "Dien May Xanh",
+      "category": "retail",
+      "official_domains": [
+        "dienmayxanh.com"
+      ],
+      "logo_file": "dienmayxanh.png",
+      "sha256": "f19520002e75d1ecd64186ed5478c01873931fecf02fdb1527f07b008a7288ff",
+      "file_size_bytes": 5714,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "fptshop",
+      "name": "FPT Shop",
+      "category": "retail",
+      "official_domains": [
+        "fptshop.com.vn",
+        "fpt.com.vn"
+      ],
+      "logo_file": "fptshop.png",
+      "sha256": "ae7bb74c5fd89ade602b96cc7d5680b779bcbb7ea24af2b192fded57cd035601",
+      "file_size_bytes": 4400,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "cellphones",
+      "name": "CellphoneS",
+      "category": "retail",
+      "official_domains": [
+        "cellphones.com.vn"
+      ],
+      "logo_file": "cellphones.png",
+      "sha256": "244121f28783985adf399d08fd02ab03a258e4e0f9fd3b9ed7c68e6c85ff9015",
+      "file_size_bytes": 4910,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "viettelstore",
+      "name": "Viettel Store",
+      "category": "retail",
+      "official_domains": [
+        "viettelstore.vn"
+      ],
+      "logo_file": "viettelstore.png",
+      "sha256": "fb83de5795a3b37740bddde9419bbfe905c9625ab3f81adea21532ee765c42ee",
+      "file_size_bytes": 5110,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "hoanghamobile",
+      "name": "Hoang Ha Mobile",
+      "category": "retail",
+      "official_domains": [
+        "hoanghamobile.com"
+      ],
+      "logo_file": "hoanghamobile.png",
+      "sha256": "d43ad803a43f3db53fb28a3b2cea4a3899e6877c2e8e1326e0bc1b117d9f1d07",
+      "file_size_bytes": 4830,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "bachhoaxanh",
+      "name": "Bach Hoa Xanh",
+      "category": "retail",
+      "official_domains": [
+        "bachhoaxanh.com"
+      ],
+      "logo_file": "bachhoaxanh.png",
+      "sha256": "2e2c17834bd7f0f7dd307a4d1d53889ea10098a67ff1b58dbc79a9f6d62be1a4",
+      "file_size_bytes": 5290,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "winmart",
+      "name": "WinMart",
+      "category": "retail",
+      "official_domains": [
+        "winmart.vn"
+      ],
+      "logo_file": "winmart.png",
+      "sha256": "5517961d1606228d024c0eeb066aada609cc5abf07338128fc035845edb97059",
+      "file_size_bytes": 4528,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "hasaki",
+      "name": "Hasaki",
+      "category": "retail",
+      "official_domains": [
+        "hasaki.vn"
+      ],
+      "logo_file": "hasaki.png",
+      "sha256": "2785e059c1a084479acd6569b5269b384dd674eafaf60476d1e70bef6afd8aca",
+      "file_size_bytes": 4319,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "concung",
+      "name": "Con Cung",
+      "category": "retail",
+      "official_domains": [
+        "concung.com"
+      ],
+      "logo_file": "concung.png",
+      "sha256": "42cda489c01f3e1d32f6ec2c051931ab2cea2268fdd2bc4617561ffc15597974",
+      "file_size_bytes": 4164,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "zalo",
+      "name": "Zalo",
+      "category": "social",
+      "official_domains": [
+        "zalo.me",
+        "id.zalo.me",
+        "chat.zalo.me"
+      ],
+      "logo_file": "zalo.png",
+      "sha256": "5172f6893ad8c004cc85ebc701c4c0e7a80e11cd0db329937d9552ee1d60c60c",
+      "file_size_bytes": 4234,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "category": "social",
+      "official_domains": [
+        "telegram.org",
+        "t.me",
+        "web.telegram.org"
+      ],
+      "logo_file": "telegram.png",
+      "sha256": "f3c13be6e103ace668024e704f502160425993c92eb4f2684842b3a60d93f534",
+      "file_size_bytes": 3639,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "category": "social",
+      "official_domains": [
+        "facebook.com",
+        "fb.com",
+        "m.facebook.com"
+      ],
+      "logo_file": "facebook.png",
+      "sha256": "366006abad03737eaa2211c306664637f98834d52efd8a1c38599d622189dbb0",
+      "file_size_bytes": 5467,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "category": "platform",
+      "official_domains": [
+        "google.com",
+        "google.com.vn",
+        "accounts.google.com"
+      ],
+      "logo_file": "google.png",
+      "sha256": "d6087163850f5eb94da02edce1090ac2b69fc3e3895fea3108973452005aa068",
+      "file_size_bytes": 5061,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "category": "platform",
+      "official_domains": [
+        "apple.com",
+        "icloud.com",
+        "appleid.apple.com"
+      ],
+      "logo_file": "apple.png",
+      "sha256": "1508175726307bd73d8f07aa2f1850e4ff86f9f71b924b204cbaa02ee3003ed7",
+      "file_size_bytes": 4010,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "category": "platform",
+      "official_domains": [
+        "microsoft.com",
+        "live.com",
+        "login.microsoftonline.com"
+      ],
+      "logo_file": "microsoft.png",
+      "sha256": "0ecd54a3071bc89625aac2527a68383cd8f716f9e0634efdfca018a209cd8cb6",
+      "file_size_bytes": 5049,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "category": "social",
+      "official_domains": [
+        "tiktok.com"
+      ],
+      "logo_file": "tiktok.png",
+      "sha256": "97b4db6da62b30d4c7edbf5ba23f66d07786df17605e34641959b81388db18d6",
+      "file_size_bytes": 3422,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "dichvucong",
+      "name": "Cổng Dịch vụ công Quốc gia",
+      "category": "government",
+      "official_domains": [
+        "dichvucong.gov.vn"
+      ],
+      "logo_file": "dichvucong.png",
+      "sha256": "b8edd4fd640d4b0527d40d30f35892d727d47aa923a6703558d3747dd3d823a2",
+      "file_size_bytes": 5947,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vneid",
+      "name": "VNeID (Bộ Công An)",
+      "category": "government",
+      "official_domains": [
+        "vneid.gov.vn",
+        "bocongan.gov.vn"
+      ],
+      "logo_file": "vneid.png",
+      "sha256": "39f31c20df180b95b56451b65d97db95441b1cc9515b1595d146a7df24e16dbb",
+      "file_size_bytes": 6623,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "chinhphu",
+      "name": "Cổng Thông tin Chính phủ",
+      "category": "government",
+      "official_domains": [
+        "chinhphu.vn",
+        "baochinhphu.vn"
+      ],
+      "logo_file": "chinhphu.png",
+      "sha256": "41351c1a0d42e0a030e5244d12b30144b4eaea3ea2cc93a18935d4b8ab929a72",
+      "file_size_bytes": 4467,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "thuedientu",
+      "name": "Thuế điện tử (Tổng cục Thuế)",
+      "category": "government",
+      "official_domains": [
+        "thuedientu.gdt.gov.vn",
+        "gdt.gov.vn"
+      ],
+      "logo_file": "thuedientu.png",
+      "sha256": "17302bfb8504a2c0f12fe160867803e14aba1c789ac2f563847fd0cedb372f50",
+      "file_size_bytes": 4436,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "baohiemxahoi",
+      "name": "Bảo hiểm Xã hội VN (VssID)",
+      "category": "government",
+      "official_domains": [
+        "baohiemxahoi.gov.vn",
+        "vssid.baohiemxahoi.gov.vn"
+      ],
+      "logo_file": "baohiemxahoi.png",
+      "sha256": "9e05cff779618700a27a799d67f6c7ba7639490bb55f294fe209256fdc602f11",
+      "file_size_bytes": 5521,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "bocongan",
+      "name": "Bộ Công An",
+      "category": "government",
+      "official_domains": [
+        "bocongan.gov.vn"
+      ],
+      "logo_file": "bocongan.png",
+      "sha256": "c010bf11f6efc0a6b262d668f9fadbdcfdcc26df70de1b4f34c0bc80622b4b31",
+      "file_size_bytes": 5492,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "mic",
+      "name": "Bộ Thông tin và Truyền thông",
+      "category": "government",
+      "official_domains": [
+        "mic.gov.vn",
+        "ais.gov.vn",
+        "chongluadao.vn"
+      ],
+      "logo_file": "mic.png",
+      "sha256": "2baa0e29cba8c819df5611ec9ac5b832ccb81a4c5882fd5c8a2469feb47c231e",
+      "file_size_bytes": 4513,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "moh",
+      "name": "Bộ Y tế",
+      "category": "government",
+      "official_domains": [
+        "moh.gov.vn"
+      ],
+      "logo_file": "moh.png",
+      "sha256": "0a26ab87fa0dcf5ef4bdf92837f2ac3a83ca1643e165c8b6c957f2872d8eda03",
+      "file_size_bytes": 4327,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "qltt",
+      "name": "Tổng cục Quản lý Thị trường",
+      "category": "government",
+      "official_domains": [
+        "dms.gov.vn"
+      ],
+      "logo_file": "qltt.png",
+      "sha256": "4684116cc1bcef303b99b9539d1f2ccfb2feab0d71a351a6fc0a0fc5d0a1d090",
+      "file_size_bytes": 5823,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "evn",
+      "name": "Tập đoàn Điện lực Việt Nam (EVN)",
+      "category": "utility",
+      "official_domains": [
+        "evn.com.vn",
+        "cskh.evnhcmc.vn",
+        "cskh.evnhanoi.vn",
+        "cskh.evnspc.vn",
+        "cskh.evnnpc.vn",
+        "cskh.evncpc.vn"
+      ],
+      "logo_file": "evn.png",
+      "sha256": "11b6b25ab333b2b335ac50c8e7a2393d49b3abc0e9d0104d4dfbc57ddcc67bec",
+      "file_size_bytes": 5099,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vnpt",
+      "name": "Tập đoàn Bưu chính Viễn thông (VNPT)",
+      "category": "telecom",
+      "official_domains": [
+        "vnpt.com.vn",
+        "vinaphone.com.vn"
+      ],
+      "logo_file": "vnpt.png",
+      "sha256": "f01244dd401c3c27d4fe0eb1450b5da3fca3c4a90b0845c1898fe59a3501191c",
+      "file_size_bytes": 4027,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "viettel",
+      "name": "Tập đoàn Viettel",
+      "category": "telecom",
+      "official_domains": [
+        "viettel.vn",
+        "vietteltelecom.vn"
+      ],
+      "logo_file": "viettel.png",
+      "sha256": "7c7ba9cb94f10764ca91c13b6d1c0f92ddca070d06bb1d4db211af3c8bc7e3cb",
+      "file_size_bytes": 4130,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "mobifone",
+      "name": "Tổng công ty Mobifone",
+      "category": "telecom",
+      "official_domains": [
+        "mobifone.vn"
+      ],
+      "logo_file": "mobifone.png",
+      "sha256": "3ed7d22071a6b78f7db5247507b5e5a17771cfdbcc46a24cb1398d4ae8efe5ca",
+      "file_size_bytes": 4915,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vietnamobile",
+      "name": "Vietnamobile",
+      "category": "telecom",
+      "official_domains": [
+        "vietnamobile.com.vn"
+      ],
+      "logo_file": "vietnamobile.png",
+      "sha256": "4a89d830cc6c89a145e937e7f94c40c6e5e19fe285ba617125abf76176978555",
+      "file_size_bytes": 4851,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "ssi",
+      "name": "Chứng khoán SSI",
+      "category": "securities",
+      "official_domains": [
+        "ssi.com.vn"
+      ],
+      "logo_file": "ssi.png",
+      "sha256": "ee324bf745f015cd50a60db97869ae832e5421aed4f265c44f6efef0b050403b",
+      "file_size_bytes": 7161,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vndirect",
+      "name": "Chứng khoán VNDIRECT",
+      "category": "securities",
+      "official_domains": [
+        "vndirect.com.vn"
+      ],
+      "logo_file": "vndirect.png",
+      "sha256": "55b9511cdcfb6db98cba715d815544eaa8cae0136fdd5fc9ae71f7b2c4e0ae50",
+      "file_size_bytes": 6800,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "vps",
+      "name": "Chứng khoán VPS",
+      "category": "securities",
+      "official_domains": [
+        "vps.com.vn"
+      ],
+      "logo_file": "vps.png",
+      "sha256": "078ea79c118b1dbd7abb930e15508c92acda8b570968755441d621cd72a269b9",
+      "file_size_bytes": 7493,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "tcbs",
+      "name": "Techcom Securities (TCBS)",
+      "category": "securities",
+      "official_domains": [
+        "tcbs.com.vn"
+      ],
+      "logo_file": "tcbs.png",
+      "sha256": "fae47e8d8b067399b3357108d3808e95e16ce03da9c8522ed02ab868c3e675db",
+      "file_size_bytes": 5698,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "mbs",
+      "name": "Chứng khoán MB (MBS)",
+      "category": "securities",
+      "official_domains": [
+        "mbs.com.vn"
+      ],
+      "logo_file": "mbs.png",
+      "sha256": "c17b8d137585cc93d9015f8c09b9f0f13bfc534ef9e2a7825fa8a20bf3dde60f",
+      "file_size_bytes": 7054,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "hsc",
+      "name": "Chứng khoán TP.HCM (HSC)",
+      "category": "securities",
+      "official_domains": [
+        "hsc.com.vn"
+      ],
+      "logo_file": "hsc.png",
+      "sha256": "b2491a8671bd3dab48540176a47527f43c26c90a8a516826ab20a24a8917deb5",
+      "file_size_bytes": 6366,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "baoviet",
+      "name": "Tập đoàn Bảo Việt",
+      "category": "insurance",
+      "official_domains": [
+        "baoviet.com.vn"
+      ],
+      "logo_file": "baoviet.png",
+      "sha256": "a59e740ec2d658ddc251832486fc3bf43d8b4a95faf37b5a3a8ea7812671d153",
+      "file_size_bytes": 6034,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "prudential",
+      "name": "Prudential Vietnam",
+      "category": "insurance",
+      "official_domains": [
+        "prudential.com.vn"
+      ],
+      "logo_file": "prudential.png",
+      "sha256": "fb56d16eeb6a39c3e0ca0370525f2230510fb8cecc56b5ad388decd83cba609b",
+      "file_size_bytes": 5160,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "manulife",
+      "name": "Manulife Vietnam",
+      "category": "insurance",
+      "official_domains": [
+        "manulife.com.vn"
+      ],
+      "logo_file": "manulife.png",
+      "sha256": "c9e549fca600e65f764c0c9f610b76a60b02d0eac76d768bf3995cd5883b8962",
+      "file_size_bytes": 5297,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "daiichi",
+      "name": "Dai-ichi Life Vietnam",
+      "category": "insurance",
+      "official_domains": [
+        "dai-ichi-life.com.vn"
+      ],
+      "logo_file": "daiichi.png",
+      "sha256": "bd75028f551c988dde4a601ff0b349b0e41d1d7aa50673f255f6a05c4201d94e",
+      "file_size_bytes": 4900,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    },
+    {
+      "id": "sunlife",
+      "name": "Sun Life Vietnam",
+      "category": "insurance",
+      "official_domains": [
+        "sunlife.com.vn"
+      ],
+      "logo_file": "sunlife.png",
+      "sha256": "2c9fb60cd6e1df043a9d4d646d8aa16349d689228897dfeb4008539b98d8a970",
+      "file_size_bytes": 5645,
+      "provenance": "PhishVN Verified Vietnam Brand Knowledge Base (M4 AI)"
+    }
+  ]
+}

@@ -1,0 +1,1307 @@
+- id: vietcombank
+  name: Vietcombank
+  category: bank
+  official_domains:
+  - vietcombank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietcombank
+  - vcbdigibank
+  - vcb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 60 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietinbank
+  name: VietinBank
+  category: bank
+  official_domains:
+  - vietinbank.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietinbank
+  - viettinbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 21 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: bidv
+  name: BIDV
+  category: bank
+  official_domains:
+  - bidv.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - bidv
+  logos: []
+  source_note: 'PhishVN v3.1.0: 22 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: agribank
+  name: Agribank
+  category: bank
+  official_domains:
+  - agribank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - agribank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 13 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: techcombank
+  name: Techcombank
+  category: bank
+  official_domains:
+  - techcombank.com
+  - techcombank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - techcombank
+  - tcb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 36 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: mbbank
+  name: MB Bank
+  category: bank
+  official_domains:
+  - mbbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - mbbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 16 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vpbank
+  name: VPBank
+  category: bank
+  official_domains:
+  - vpbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vpbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 22 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: acb
+  name: ACB
+  category: bank
+  official_domains:
+  - acb.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - acb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 55 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: sacombank
+  name: Sacombank
+  category: bank
+  official_domains:
+  - sacombank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - sacombank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 26 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: tpbank
+  name: TPBank
+  category: bank
+  official_domains:
+  - tpb.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - tpbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 34 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vib
+  name: VIB
+  category: bank
+  official_domains:
+  - vib.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vib
+  logos: []
+  source_note: 'PhishVN v3.1.0: 37 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: shb
+  name: SHB
+  category: bank
+  official_domains:
+  - shb.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - shb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 7 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: hdbank
+  name: HDBank
+  category: bank
+  official_domains:
+  - hdbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - hdbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 40 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: ocb
+  name: OCB
+  category: bank
+  official_domains:
+  - ocb.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - ocb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 5 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: msb
+  name: MSB
+  category: bank
+  official_domains:
+  - msb.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - msb
+  - maritimebank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: seabank
+  name: SeABank
+  category: bank
+  official_domains:
+  - seabank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - seabank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: eximbank
+  name: Eximbank
+  category: bank
+  official_domains:
+  - eximbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - eximbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 5 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: lpbank
+  name: LPBank
+  category: bank
+  official_domains:
+  - lpbank.com.vn
+  - lienvietpostbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - lpbank
+  - lienvietpostbank
+  - lienviet
+  logos: []
+  source_note: 'PhishVN v3.1.0: 6 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: scb
+  name: SCB
+  category: bank
+  official_domains:
+  - scb.com.vn
+  related_domains:
+  - scb.co.th
+  official_suffixes: []
+  keywords:
+  - scb
+  logos: []
+  source_note: 'PhishVN v3.1.0: 40 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: abbank
+  name: ABBANK
+  category: bank
+  official_domains:
+  - abbank.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - abbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: bacabank
+  name: BAC A BANK
+  category: bank
+  official_domains:
+  - baca-bank.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - bacabank
+  - baca-bank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: namabank
+  name: Nam A Bank
+  category: bank
+  official_domains:
+  - namabank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - namabank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: pvcombank
+  name: PVcomBank
+  category: bank
+  official_domains:
+  - pvcombank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - pvcombank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietabank
+  name: VietABank
+  category: bank
+  official_domains:
+  - vietabank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietabank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: kienlongbank
+  name: KienlongBank
+  category: bank
+  official_domains:
+  - kienlongbank.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - kienlongbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: saigonbank
+  name: Saigonbank
+  category: bank
+  official_domains:
+  - saigonbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - saigonbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: ncb
+  name: NCB
+  category: bank
+  official_domains:
+  - ncb-bank.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - ncbbank
+  - ncb-bank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 3 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: baovietbank
+  name: BAOVIET Bank
+  category: bank
+  official_domains:
+  - baovietbank.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - baovietbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietbank
+  name: Vietbank
+  category: bank
+  official_domains:
+  - vietbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: bvbank
+  name: BVBank
+  category: bank
+  official_domains:
+  - bvbank.net.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - bvbank
+  - vietcapitalbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: pgbank
+  name: PGBank
+  category: bank
+  official_domains:
+  - pgbank.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - pgbank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: cake
+  name: Cake by VPBank
+  category: bank
+  official_domains:
+  - cake.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - cakebank
+  - cake-bank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: timo
+  name: Timo
+  category: bank
+  official_domains:
+  - timo.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - timobank
+  - timo-bank
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: shinhan
+  name: Shinhan Bank Việt Nam
+  category: bank
+  official_domains:
+  - shinhan.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - shinhan
+  logos: []
+  source_note: 'PhishVN v3.1.0: 50 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: hsbc
+  name: HSBC Việt Nam
+  category: bank
+  official_domains:
+  - hsbc.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - hsbc
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: uob
+  name: UOB Việt Nam
+  category: bank
+  official_domains:
+  - uob.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - uob
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: napas
+  name: NAPAS
+  category: bank
+  official_domains:
+  - napas.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - napas
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: sbv
+  name: Ngân hàng Nhà nước
+  category: gov
+  official_domains:
+  - sbv.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - sbv
+  - nganhangnhanuoc
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: momo
+  name: MoMo
+  category: wallet
+  official_domains:
+  - momo.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - momo
+  logos: []
+  source_note: 'PhishVN v3.1.0: 41 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: zalopay
+  name: ZaloPay
+  category: wallet
+  official_domains:
+  - zalopay.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - zalopay
+  logos: []
+  source_note: 'PhishVN v3.1.0: 11 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: vnpay
+  name: VNPAY
+  category: wallet
+  official_domains:
+  - vnpay.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vnpay
+  logos: []
+  source_note: 'PhishVN v3.1.0: 16 tên miền lừa đảo khớp từ khoá; 4 tên miền hợp lệ
+    khác khớp'
+- id: shopeepay
+  name: ShopeePay
+  category: wallet
+  official_domains:
+  - shopeepay.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - shopeepay
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: viettelmoney
+  name: Viettel Money
+  category: wallet
+  official_domains:
+  - viettelmoney.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - viettelmoney
+  - viettelpay
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: vnptmoney
+  name: VNPT Money
+  category: wallet
+  official_domains:
+  - vnptmoney.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vnptmoney
+  - vnptpay
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: fecredit
+  name: FE CREDIT
+  category: wallet
+  official_domains:
+  - fecredit.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - fecredit
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: homecredit
+  name: Home Credit
+  category: wallet
+  official_domains:
+  - homecredit.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - homecredit
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: f88
+  name: F88
+  category: wallet
+  official_domains:
+  - f88.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - f88
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: dichvucong
+  name: Cổng Dịch vụ công quốc gia
+  category: gov
+  official_domains:
+  - dichvucong.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - dichvucong
+  - dvcqg
+  logos: []
+  source_note: 'PhishVN v3.1.0: 12 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vneid
+  name: VNeID
+  category: gov
+  official_domains:
+  - vneid.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - vneid
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: bocongan
+  name: Bộ Công an
+  category: gov
+  official_domains:
+  - bocongan.gov.vn
+  related_domains:
+  - congan.com.vn
+  - conganbacgiang.vn
+  - conganbackan.vn
+  - congandaitu.vn
+  - conganquangnam.vn
+  - conganquangninh.vn
+  - conganthanhhoa.vn
+  - conganvinhphuc.vn
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - bocongan
+  - congan
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 8 tên miền hợp lệ
+    khác khớp'
+- id: thue
+  name: Thuế (Bộ Tài chính)
+  category: gov
+  official_domains:
+  - gdt.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - thuedientu
+  - tongcucthue
+  - gdt
+  - hoantienthue
+  - hoanthue
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: bhxh
+  name: Bảo hiểm xã hội Việt Nam
+  category: gov
+  official_domains:
+  - baohiemxahoi.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - baohiemxahoi
+  - bhxh
+  - vssid
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 2 tên miền hợp lệ
+    khác khớp'
+- id: chinhphu
+  name: Cổng TTĐT Chính phủ
+  category: gov
+  official_domains:
+  - chinhphu.vn
+  related_domains:
+  - baochinhphu.vn
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - chinhphu
+  logos: []
+  source_note: 'PhishVN v3.1.0: 5 tên miền lừa đảo khớp từ khoá; 2 tên miền hợp lệ
+    khác khớp'
+- id: csgt
+  name: Cục CSGT
+  category: gov
+  official_domains:
+  - csgt.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - csgt
+  - phatnguoi
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: dangkiem
+  name: Cục Đăng kiểm Việt Nam
+  category: gov
+  official_domains:
+  - vr.org.vn
+  related_domains:
+  - dangkiemquangngai.com.vn
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - dangkiem
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: xuatnhapcanh
+  name: Cục Quản lý xuất nhập cảnh
+  category: gov
+  official_domains:
+  - xuatnhapcanh.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - xuatnhapcanh
+  - evisa
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: haiquan
+  name: Hải quan Việt Nam
+  category: gov
+  official_domains:
+  - customs.gov.vn
+  related_domains:
+  - haiquanonline.com.vn
+  - truonghaiquan.edu.vn
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - haiquan
+  - customs
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 3 tên miền hợp lệ
+    khác khớp'
+- id: toaan
+  name: Toà án nhân dân
+  category: gov
+  official_domains:
+  - toaan.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - toaan
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 2 tên miền hợp lệ
+    khác khớp'
+- id: vksndtc
+  name: Viện kiểm sát nhân dân tối cao
+  category: gov
+  official_domains:
+  - vksndtc.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - vksndtc
+  - vienkiemsat
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: boyte
+  name: Bộ Y tế
+  category: gov
+  official_domains:
+  - moh.gov.vn
+  related_domains: []
+  official_suffixes:
+  - gov.vn
+  keywords:
+  - boyte
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: shopee
+  name: Shopee
+  category: ecommerce
+  official_domains:
+  - shopee.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - shopee
+  logos: []
+  source_note: 'PhishVN v3.1.0: 288 tên miền lừa đảo khớp từ khoá; 6 tên miền hợp
+    lệ khác khớp'
+- id: lazada
+  name: Lazada
+  category: ecommerce
+  official_domains:
+  - lazada.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - lazada
+  logos: []
+  source_note: 'PhishVN v3.1.0: 179 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp
+    lệ khác khớp'
+- id: tiki
+  name: Tiki
+  category: ecommerce
+  official_domains:
+  - tiki.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - tiki
+  logos: []
+  source_note: 'PhishVN v3.1.0: 48 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: tiktok
+  name: TikTok
+  category: social
+  official_domains:
+  - tiktok.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - tiktok
+  - tiktokshop
+  logos: []
+  source_note: 'PhishVN v3.1.0: 18 tên miền lừa đảo khớp từ khoá; 5 tên miền hợp lệ
+    khác khớp'
+- id: sendo
+  name: Sendo
+  category: ecommerce
+  official_domains:
+  - sendo.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - sendo
+  logos: []
+  source_note: 'PhishVN v3.1.0: 14 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: thegioididong
+  name: Thế Giới Di Động
+  category: ecommerce
+  official_domains:
+  - thegioididong.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - thegioididong
+  - tgdd
+  logos: []
+  source_note: 'PhishVN v3.1.0: 6 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: dienmayxanh
+  name: Điện Máy Xanh
+  category: ecommerce
+  official_domains:
+  - dienmayxanh.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - dienmayxanh
+  logos: []
+  source_note: 'PhishVN v3.1.0: 63 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: fptshop
+  name: FPT Shop
+  category: ecommerce
+  official_domains:
+  - fptshop.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - fptshop
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: bachhoaxanh
+  name: Bách Hoá Xanh
+  category: ecommerce
+  official_domains:
+  - bachhoaxanh.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - bachhoaxanh
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: winmart
+  name: WinMart
+  category: ecommerce
+  official_domains:
+  - winmart.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - winmart
+  - vinmart
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: coopmart
+  name: Co.opmart
+  category: ecommerce
+  official_domains:
+  - co-opmart.com.vn
+  related_domains:
+  - coopmart.vn
+  official_suffixes: []
+  keywords:
+  - coopmart
+  - co-opmart
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: ghn
+  name: Giao Hàng Nhanh
+  category: delivery
+  official_domains:
+  - ghn.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - ghn
+  - giaohangnhanh
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: ghtk
+  name: Giao Hàng Tiết Kiệm
+  category: delivery
+  official_domains:
+  - ghtk.vn
+  related_domains:
+  - giaohangtietkiem.vn
+  official_suffixes: []
+  keywords:
+  - ghtk
+  - giaohangtietkiem
+  logos: []
+  source_note: 'PhishVN v3.1.0: 16 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: viettelpost
+  name: Viettel Post
+  category: delivery
+  official_domains:
+  - viettelpost.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - viettelpost
+  - vtpost
+  - vtp
+  logos: []
+  source_note: 'PhishVN v3.1.0: 3 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: vnpost
+  name: Bưu điện Việt Nam
+  category: delivery
+  official_domains:
+  - vnpost.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vnpost
+  - buudien
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: jtexpress
+  name: J&T Express
+  category: delivery
+  official_domains:
+  - jtexpress.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - jtexpress
+  - jnt
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: ninjavan
+  name: Ninja Van
+  category: delivery
+  official_domains:
+  - ninjavan.co
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - ninjavan
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: be
+  name: Be
+  category: transport
+  official_domains:
+  - be.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - begroup
+  - be-group
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: viettel
+  name: Viettel
+  category: telecom
+  official_domains:
+  - viettel.vn
+  - vietteltelecom.vn
+  - viettel.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - viettel
+  logos: []
+  source_note: 'PhishVN v3.1.0: 11 tên miền lừa đảo khớp từ khoá; 12 tên miền hợp
+    lệ khác khớp'
+- id: vinaphone
+  name: VinaPhone
+  category: telecom
+  official_domains:
+  - vinaphone.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vinaphone
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: mobifone
+  name: MobiFone
+  category: telecom
+  official_domains:
+  - mobifone.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - mobifone
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 3 tên miền hợp lệ
+    khác khớp'
+- id: vnpt
+  name: VNPT
+  category: telecom
+  official_domains:
+  - vnpt.com.vn
+  - vnpt.vn
+  related_domains:
+  - vnpt.hatinh.vn
+  official_suffixes: []
+  keywords:
+  - vnpt
+  logos: []
+  source_note: 'PhishVN v3.1.0: 0 tên miền lừa đảo khớp từ khoá; 6 tên miền hợp lệ
+    khác khớp'
+- id: fpttelecom
+  name: FPT Telecom
+  category: telecom
+  official_domains:
+  - fpt.vn
+  related_domains:
+  - fpt.edu.vn
+  official_suffixes: []
+  keywords:
+  - fpttelecom
+  - fpt
+  logos: []
+  source_note: 'PhishVN v3.1.0: 9 tên miền lừa đảo khớp từ khoá; 3 tên miền hợp lệ
+    khác khớp'
+- id: evn
+  name: EVN
+  category: utility
+  official_domains:
+  - evn.com.vn
+  - evnhcmc.vn
+  - evnhanoi.vn
+  - evnspc.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - evn
+  - dienluc
+  - tiendien
+  logos: []
+  source_note: 'PhishVN v3.1.0: 11 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietnamairlines
+  name: Vietnam Airlines
+  category: transport
+  official_domains:
+  - vietnamairlines.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietnamairlines
+  - vnairlines
+  logos: []
+  source_note: 'PhishVN v3.1.0: 3 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietjet
+  name: Vietjet Air
+  category: transport
+  official_domains:
+  - vietjetair.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietjet
+  logos: []
+  source_note: 'PhishVN v3.1.0: 6 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vinfast
+  name: VinFast
+  category: transport
+  official_domains:
+  - vinfastauto.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vinfast
+  logos: []
+  source_note: 'PhishVN v3.1.0: 11 tên miền lừa đảo khớp từ khoá; 3 tên miền hợp lệ
+    khác khớp'
+- id: vinhomes
+  name: Vinhomes
+  category: ecommerce
+  official_domains:
+  - vinhomes.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vinhomes
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: garena
+  name: Garena (Free Fire
+  category: entertainment
+  official_domains:
+  - garena.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - garena
+  - freefire
+  - lienquan
+  logos: []
+  source_note: 'PhishVN v3.1.0: 491 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp
+    lệ khác khớp'
+- id: vng
+  name: VNG / Zing
+  category: entertainment
+  official_domains:
+  - vng.com.vn
+  - zing.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - zingplay
+  - zingid
+  - vng
+  logos: []
+  source_note: 'PhishVN v3.1.0: 8 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vietlott
+  name: Vietlott
+  category: entertainment
+  official_domains:
+  - vietlott.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vietlott
+  logos: []
+  source_note: 'PhishVN v3.1.0: 4 tên miền lừa đảo khớp từ khoá; 1 tên miền hợp lệ
+    khác khớp'
+- id: prudential
+  name: Prudential Việt Nam
+  category: insurance
+  official_domains:
+  - prudential.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - prudential
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: baoviet
+  name: Bảo Việt
+  category: insurance
+  official_domains:
+  - baoviet.com.vn
+  related_domains:
+  - ibaoviet.vn
+  official_suffixes: []
+  keywords:
+  - baoviet
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 2 tên miền hợp lệ
+    khác khớp'
+- id: ssi
+  name: SSI
+  category: securities
+  official_domains:
+  - ssi.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - ssi
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: vndirect
+  name: VNDIRECT
+  category: securities
+  official_domains:
+  - vndirect.com.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - vndirect
+  logos: []
+  source_note: 'PhishVN v3.1.0: 1 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: facebook
+  name: Facebook
+  category: social
+  official_domains:
+  - facebook.com
+  - fb.com
+  - meta.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - facebook
+  logos: []
+  source_note: 'PhishVN v3.1.0: 47 tên miền lừa đảo khớp từ khoá; 2 tên miền hợp lệ
+    khác khớp'
+- id: zalo
+  name: Zalo
+  category: social
+  official_domains:
+  - zalo.me
+  - zalo.vn
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - zalo
+  logos: []
+  source_note: 'PhishVN v3.1.0: 11 tên miền lừa đảo khớp từ khoá; 0 tên miền hợp lệ
+    khác khớp'
+- id: google
+  name: Google
+  category: social
+  official_domains:
+  - google.com
+  - google.com.vn
+  - gmail.com
+  - googleapis.com
+  - googleusercontent.com
+  - googlevideo.com
+  - googletagmanager.com
+  - googlesyndication.com
+  - googleadservices.com
+  - google-analytics.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - google
+  - gmail
+  logos: []
+  source_note: 'PhishVN v3.1.0: 10 tên miền lừa đảo khớp từ khoá; 28 tên miền hợp
+    lệ khác khớp'
+- id: apple
+  name: Apple (iCloud)
+  category: social
+  official_domains:
+  - apple.com
+  - icloud.com
+  related_domains: []
+  official_suffixes: []
+  keywords:
+  - icloud
+  - appleid
+  logos: []
+  source_note: 'PhishVN v3.1.0: 10 tên miền lừa đảo khớp từ khoá; 4 tên miền hợp lệ
+    khác khớp'
+- id: microsoft
+  name: Microsoft
+  category: social
+  official_domains:
+  - microsoft.com
+  - live.com
+  - office.com
+  related_domains:
+  - microsoft-int.com
+  official_suffixes: []
+  keywords:
+  - microsoft
+  - outlook
+  - office365
+  logos: []
+  source_note: 'PhishVN v3.1.0: 2 tên miền lừa đảo khớp từ khoá; 4 tên miền hợp lệ
+    khác khớp'
